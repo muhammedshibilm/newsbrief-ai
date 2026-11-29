@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "updated_at": "2026-11-28T18:37:32.222317+00:00",
+  "updated_at": "2026-11-29T00:07:01.984824+00:00",
   "ai_engine": {
     "enabled": true,
     "type": "mathematical_ml",
@@ -157,6 +157,23 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
+      "id": "f768feecff891cd8",
+      "title": "MCC society in Keralam’s Kannur wins national award",
+      "summary": "KANNUR The Malabar Cancer Care Society (MCCS), based in Keralam’s Kannur, has won the first place at the National Cancer Conclave held in Mumbai for its outstanding contribution to comprehensive cancer care. MCCS emerged first among over 100 voluntary organisations and institutions involved in cancer care in the country. A five-member jury selected the society based on its scientific poster presentation highlighting its comprehensive cancer control initiatives. The recognition comes as the society completes 40 years of service in cancer awareness, prevention, early detection, and care.",
+      "url": "https://www.thehindu.com/news/national/kerala/mcc-society-in-keralams-kannur-wins-national-award/article71754255.ece",
+      "source": "The Hindu Kerala",
+      "category": "general",
+      "published_at": "2026-11-28T21:59:17+00:00",
+      "importance": 8,
+      "personal_score": 8.25,
+      "entities": [
+        "MCC",
+        "Keralam",
+        "Kannur"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
       "id": "7d05c0830563ebba",
       "title": "Methil Radhakrishnan receives Ezhuthachan Award, Keralam’s highest literary honour",
       "summary": "Kozhikode Methil Radhakrishnan introduced an experimental form of writing in Malayalam by easily blending science and philosophy with literature, Chief Minister V.D. Radhakrishnan, one of the torch-bearers of post-modernism in Malayalam literature, proved that it was possible without the reader even noticing the process, the Chief Minister said. Radhakrishnan had also been a keen observer of nature, unlike many others, which get reflected in his writing as well. Radhakrishnan said in his acceptance speech that the father of modern Malayalam language had been a formative influence on his literary career.",
@@ -173,6 +190,22 @@
         "Radhakrishnan",
         "Keralam CM Satheesan",
         "Kozhikode"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "4da2232c35ef4155",
+      "title": "Outdated courses could leave graduates jobless, warns CM",
+      "summary": "MALAPPURAM With artificial intelligence and other emerging technologies reshaping the job market, universities cannot afford to continue with outdated courses and syllabuses, Chief Minister V.D. He was inaugurating the opening session of the graduation ceremony of Darul Huda Islamic University at Chemmad near Tirurangadi in Malappuram on Saturday. To track these changes, the government has set up a ‘global job watch’, bringing together academic experts from 12 sectors to study global employment trends and suggest changes to academic curricula. The government has decided to introduce new courses and academic programmes in collaboration with industries to prepare students for emerging job opportunities, he added.",
+      "url": "https://www.thehindu.com/news/national/kerala/outdated-courses-could-leave-graduates-jobless-warns-cm/article71754905.ece",
+      "source": "The Hindu Kerala",
+      "category": "general",
+      "published_at": "2026-11-28T14:32:01+00:00",
+      "importance": 8,
+      "personal_score": 8.25,
+      "entities": [
+        "Outdated",
+        "CM Satheesan"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
@@ -201,18 +234,18 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "4da2232c35ef4155",
-      "title": "Outdated courses could leave graduates jobless, warns CM",
-      "summary": "MALAPPURAM With artificial intelligence and other emerging technologies reshaping the job market, universities cannot afford to continue with outdated courses and syllabuses, Chief Minister V.D. He was inaugurating the opening session of the graduation ceremony of Darul Huda Islamic University at Chemmad near Tirurangadi in Malappuram on Saturday. To track these changes, the government has set up a ‘global job watch’, bringing together academic experts from 12 sectors to study global employment trends and suggest changes to academic curricula. The government has decided to introduce new courses and academic programmes in collaboration with industries to prepare students for emerging job opportunities, he added.",
-      "url": "https://www.thehindu.com/news/national/kerala/outdated-courses-could-leave-graduates-jobless-warns-cm/article71754905.ece",
+      "id": "131f40a675c35746",
+      "title": "Prisoner allegedly attacked at Kannur Central Jail",
+      "summary": "KANNUR A 42-year-old prisoner sustained injuries after being allegedly attacked by two fellow prisoners with an iron rod at the Kannur Central Jail. Vinodan, suffered fractures to his leg and injuries to his knee. on November 24, following an argument between the inmates. The Kannur Town police registered a case on Friday against the two prisoners — Abdul Jabir, 40, and Arshad, 35 — on a complaint lodged by the jail superintendent.",
+      "url": "https://www.thehindu.com/news/national/kerala/prisoner-allegedly-attacked-at-kannur-central-jail/article71753838.ece",
       "source": "The Hindu Kerala",
       "category": "general",
-      "published_at": "2026-11-28T14:32:01+00:00",
-      "importance": 8,
-      "personal_score": 8.25,
+      "published_at": "2026-11-28T20:30:22+00:00",
+      "importance": 7,
+      "personal_score": 7.25,
       "entities": [
-        "Outdated",
-        "CM Satheesan"
+        "Prisoner",
+        "Kannur Central Jail"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
@@ -258,23 +291,6 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "1bf3d5891bcd47a3",
-      "title": "Four injured as wall collapses near Tirur in Keralam",
-      "summary": "MALAPPURAM Four workers were injured when a wall collapsed on them during construction work at Padinjarekkara near Tirur in Malappuram on Saturday. The men were working in the courtyard of a house when the wall, made of granite stones, suddenly collapsed and buried them under the debris. The injured were identified as Rashid and Ashraf, both from Keralam, and two workers from Tamil Nadu. The workers were trapped under the stones and soil for some time before they were pulled out.",
-      "url": "https://www.thehindu.com/news/national/kerala/four-injured-as-wall-collapses-near-tirur-in-keralam/article71754774.ece",
-      "source": "The Hindu Kerala",
-      "category": "general",
-      "published_at": "2026-11-28T15:46:17+00:00",
-      "importance": 6,
-      "personal_score": 6.25,
-      "entities": [
-        "Four",
-        "Tirur",
-        "Keralam The"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
       "id": "ab7a2e20128e9ad5",
       "title": "സ്വർണവില 50,000ത്തിലേക്ക് അല്ല..പവൻ വില 1.75 ലക്ഷത്തിലേക്ക്..സാമ്പത്തിക വിദഗ്ധ പറയുന്നു",
       "summary": "ഇതോടെ സ്വർണവില ഇനിയും കുറഞ്ഞേക്കുമെന്നും പവന് 70,000 രൂപ വരെ എത്തിയേക്കുമെന്നുമുള്ള പ്രവചനങ്ങൾ സജീവമായി.എന്നാൽ സമീപകാലത്ത് വില കുറഞ്ഞാലും ദീർഘകാലാടിസ്ഥാനത്തിൽ സ്വർണത്തിൻ്റെ കുതിപ്പ് മുകളിലേക്ക് തന്നെയാണെന്നാണ് പ്രമുഖ ബുള്യൻ ട്രേഡർ ആയ സബീന പറയുന്നത്. വായിക്കാംഅന്താരാഷ്ട്ര വിപണിയിൽ സ്വർണവില കുറഞ്ഞു എന്നത് കൊണ്ട് മാത്രം സ്വർണത്തിൻ്റെ വില ഒറ്റയടിക്ക് ഇല്ലാതാകുകയോ സ്വർണത്തിൻ്റെ പ്രസക്തി നഷ്ടമാകുകയോ ചെയ്യില്ല. ഫിനാൻഷ്യൽ ഫാക്ടേഴ്സ് ആണ് ഇതിനെ കൂടുതലായി സ്വാധീനിക്കുക.ഈ സമീപകാലത്ത് സ്വർണവില കുറയാൻ കാരണമായത് യു.എസ് കേന്ദ്രബാങ്കായ ഫെഡറൽ റിസർവിൻ്റെ ഒരു വായ്പ്പ അവലോകന യോഗം ഉണ്ടായിരുന്നു. അതിനിടയിൽ തന്നെ നിരക്ക് ഉയർത്തുമെന്ന ഭീതിയിൽ നിക്ഷേപകർ സ്വർണം വിറ്റഴിക്കുകയാണ്.എന്തായാലും ഉപ്പോഴത്തെ സാഹചര്യത്തിൽ സ്വർണവിലയിൽ തിരുത്തലുകൾ ഉണ്ടാകാം.",
@@ -299,6 +315,23 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
+      "id": "1bf3d5891bcd47a3",
+      "title": "Four injured as wall collapses near Tirur in Keralam",
+      "summary": "MALAPPURAM Four workers were injured when a wall collapsed on them during construction work at Padinjarekkara near Tirur in Malappuram on Saturday. The men were working in the courtyard of a house when the wall, made of granite stones, suddenly collapsed and buried them under the debris. The injured were identified as Rashid and Ashraf, both from Keralam, and two workers from Tamil Nadu. The workers were trapped under the stones and soil for some time before they were pulled out.",
+      "url": "https://www.thehindu.com/news/national/kerala/four-injured-as-wall-collapses-near-tirur-in-keralam/article71754774.ece",
+      "source": "The Hindu Kerala",
+      "category": "general",
+      "published_at": "2026-11-28T15:46:17+00:00",
+      "importance": 6,
+      "personal_score": 6.25,
+      "entities": [
+        "Four",
+        "Tirur",
+        "Keralam The"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
       "id": "b25b422e494ef5d9",
       "title": "Keralam govt. examines demand for action against doctors prescribing unsafe creams",
       "summary": "MALAPPURAM A skin specialist’s decision to prescribe the controversial F-Tune fairness cream to patients as a medicine has triggered a row, with the State government examining a demand for strict action against doctors who recommend unapproved cosmetic products. Mercury in products The controversy has intensified after a 17-year-old girl from Areekode was diagnosed with a kidney disease allegedly linked to the prolonged use of the fairness cream containing mercury. In a video that surfaced amid the controversy, he claimed to have prescribed the cream for nearly 10 years and said he had also been using it himself for the past two years. He claimed it was prescribed for a limited period, with instructions not to use it without medical advice, and that he had acted in good faith, keeping patients’ interests and safety in mind.",
@@ -315,24 +348,30 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "3a8c53abf95e0570",
-      "title": "Plan approach paper reflects Keralam UDF govt.’s Sangh Parivar agenda: Pinarayi Vijayan",
-      "summary": "THIRUVANANTHAPURAM The recently-published approach paper for Keralam’s 15th Five-Year Plan reflects a “Sangh Parivar agenda” and signals the Congress-led United Democratic Front (UDF) government’s intention to surrender public wealth to market forces and corporates, Leader of the Opposition Pinarayi Vijayan said here on Saturday (November 28, 2026). Keralam’s 15th Five Year Plan: Approach Paper sets down broad contours for ‘partnership economy’ storyline 1 https://www.thehindu.com/topic/united-democratic-front/ Pinarayi Vijayan’s political career timeline storyline 1 Sunny Joseph meets Kharge as factional feud continues to convulse Congress in Keralam Sunny Joseph meets Kharge as factional feud continues to convulse Congress in Keralam KPCC president says his meeting with the AICC president has set the ball rolling on organisational restructuring in the State. Factional feuding in Congress in Keralam escalates, this time over Oommen Chandy’s political legacy Factional feuding in Congress in Keralam escalates, this time over Oommen Chandy’s political legacy AICC member and Kasaragod MP Rajmohan Unnithan has emerged as the public face of what appears to be a bitter struggle for the ‘A group’ mantle, a faction associated with the late former Chief Minister Factional feuding in Congress in Keralam escalates, this time over Oommen Chandy’s political legacy storyline 1 The plan process itself is being surrendered to the private sector. Allocations With emphasis on pleasing the private sector and corporates, the allocations to agriculture, social justice, welfare of scheduled castes, scheduled tribes, minorities and backward classes, health and education will be drastically cut, the Opposition leader said.",
-      "url": "https://www.thehindu.com/news/national/kerala/plan-approach-paper-reflects-keralam-udf-govts-sangh-parivar-agenda-pinarayi-vijayan/article71754439.ece",
-      "source": "The Hindu Kerala",
+      "id": "ed5f6c455c285887",
+      "title": "കുഞ്ഞിനെയും മറന്നു, ഓർമയിൽ ചാക്കോ മാത്രം; അഞ്ചുവർഷത്തെ പോരാട്ടത്തിനൊടുവിൽ രണ്ട് കോടി നഷ്ടപരിഹാരം | Kerala Court Orders Rs 2 Crore Compensation for Road Accident Victim - Mathrubhumi",
+      "summary": "കുഞ്ഞിനെയും മറന്നു, ഓർമയിൽ ചാക്കോ മാത്രം; അഞ്ചുവർഷത്തെ പോരാട്ടത്തിനൊടുവിൽ രണ്ട് കോടി നഷ്ടപരിഹാരം | Kerala Court Orders Rs 2 Crore Compensation for Road Accident Victim Mathrubhumi",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYS1BYjB4RGNqMmJwNzE4RU5QaDVERmE2c0RDSDVmTENtNGxONk04XzFYak1Gc2lRZTMzY094aHBiMGlTRnV2Q2R5Zi1FSHhhU1Z6X002dTlGaG5zWEl3SHZRTDh1R1k5RFNWb2cyTVF0NE1mZzVTeFRTUjhKNFNMc0pNTnVoTTc2bDN1b0gwVXBCMmc3TnFIMFF5Ny1Bal9rbFcyUHVvNWRHUEUyaHdISFhVRndQaVNL0gG-AUFVX3lxTE1fdGRVYXRjSWFXeDYtdDU2YWdsZDRRWDZJSk5yZXlFZVYwdXZhZ2F6cktTdFlmdHR0Q0VxUklpNkVwUmtrTFdRSERtaGkwZ1ZpRzFnYTZZMExkRU50alFuNGNnOGNmOVdrSzZ0aEUtWDBQUW51UWNOZk5sZmxNTm1SVEdKNUdCOVljT0FPZllwb3BiNDQ4bVpaa0UzZm5XZGJ0cnpQTDZGaFM1alRzT0J2bncwaExUbTlRNjQycXc?oc=5",
+      "source": "Mathrubhumi",
       "category": "general",
-      "published_at": "2026-11-28T13:56:17+00:00",
-      "importance": 6,
-      "personal_score": 6.25,
+      "published_at": "2026-11-28T11:51:35+00:00",
+      "importance": 5,
+      "personal_score": 5.25,
       "entities": [
-        "Plan",
-        "Keralam UDF",
-        "Sangh Parivar",
-        "Pinarayi Vijayan Keralam Leader",
-        "Opposition",
-        "Congress-led United Democratic Front"
+        "കുഞ്ഞിനെയും",
+        "മറന്നു",
+        "ഓർമയിൽ",
+        "ചാക്കോ",
+        "മാത്രം",
+        "അഞ്ചുവർഷത്തെ",
+        "പോരാട്ടത്തിനൊടുവിൽ",
+        "രണ്ട്",
+        "കോടി",
+        "നഷ്ടപരിഹാരം",
+        "Kerala Court Orders Rs",
+        "Crore Compensation"
       ],
-      "summary_method": "tfidf_extractive_full_article"
+      "summary_method": "rss_fallback"
     },
     {
       "id": "406ff7478a5bc05c",
@@ -377,6 +416,24 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
+      "id": "2d01eb7d0696a024",
+      "title": "Over 900 old voter ID cards found abandoned in sack in Keralam’s Kozhikode",
+      "summary": "KOZHIKODE As many as 926 voter identity cards were found stuffed in a sack and abandoned at a private property at Pantheerankavu here on Saturday, the police said. The matter came to light after a compound wall of the property collapsed, exposing the sack containing the identity cards. It is suspected that the cards were discarded without being properly destroyed after booth-level officers replaced them with new ones, officials said. The Pantheerankavu village officer will hand over the cards to the district administration after completing the verification and enumeration process, officials added.",
+      "url": "https://www.thehindu.com/news/national/kerala/over-900-old-voter-id-cards-found-abandoned-in-sack-in-keralams-kozhikode/article71755545.ece",
+      "source": "The Hindu Kerala",
+      "category": "general",
+      "published_at": "2026-11-28T20:29:58+00:00",
+      "importance": 4,
+      "personal_score": 4.25,
+      "entities": [
+        "Over",
+        "Keralam",
+        "Kozhikode According",
+        "Olavanna"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
       "id": "1a516bf6c8e807a1",
       "title": "KERALA BUDGET 2026: ആരോഗ്യ മേഖലയെ മെച്ചപ്പെടുത്തും; കേരള ഹെൽത്ത് ആൻഡ് ലൈഫ് സയൻസ് സിറ്റിക്ക് 100 കോടി - Samayam Malayalam",
       "summary": "KERALA BUDGET 2026: ആരോഗ്യ മേഖലയെ മെച്ചപ്പെടുത്തും; കേരള ഹെൽത്ത് ആൻഡ് ലൈഫ് സയൻസ് സിറ്റിക്ക് 100 കോടി Samayam Malayalam",
@@ -403,37 +460,34 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "9c41f5bd1369edce",
-      "title": "വൈറ്റില ഹബ്ബിൽ ലോക എയ്ഡ്സ് ദിനാചരണം - Mathrubhumi",
-      "summary": "വൈറ്റില ഹബ്ബിൽ ലോക എയ്ഡ്സ് ദിനാചരണം Mathrubhumi",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXBGUm42eC04RXZZemFDT212RGgzMHRieUgtSjZPcUltWU5PNnV1OVlBSTE2aEVxenpHYm44OGdrMWZTN0lPR1hHejhEdnN3TU5Xa2FteXJRMFRwSHFSZDF2X1pHdGhiRFEzVDRmbUMyZFlsQk1ZZmJUSjl3blBOeGJCd2dTaDdvUDY4cTY1emtXcmJFVjRJYk9TOEpqRl9wZTdF0gGoAUFVX3lxTE9wSTQxcUtEWDMyRGhWVGJmbWdCRE1IRTk5NXN6M1FXM0k2a2ZQVWI3QldfMlR2VVRUVzBLZXlpMDFFRTA1SnQyazVtXzdTRGFZdGtTcjA2VlJ1RzZNM1Z5Y3ctbHROWnVsNXJ5OWlvOUtGNV9MUXlmZmxiQ2Y5cV9rdVlkWldYVVVnSG1pSkRXeWVPUTQ0dUQ3NEx3bE9UdFRmMUs2ejlsbg?oc=5",
-      "source": "Mathrubhumi",
-      "category": "general",
-      "published_at": "2026-11-28T18:10:50+00:00",
-      "importance": 4,
-      "personal_score": 4.25,
-      "entities": [
-        "വൈറ്റില",
-        "ഹബ്ബിൽ",
-        "ലോക",
-        "എയ്ഡ്സ്",
-        "ദിനാചരണം",
-        "Mathrubhumi"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "830cf964f96e05ca",
-      "title": "Keralam govt sanctions ₹2,029.15 crore as second installment of development funds for local bodies",
-      "summary": "The funds will enable local bodies to implement development scheme in a time-bound manner, strengthen basic facilities, and improve the effectiveness of service delivery, Chief Minister V.D. The funds were then sanctioned in the wake of strong criticism from the Opposition Left Democratic Front (LDF) of starving local bodies of Plan funds. The LDF had organised protests, including in the State capital, alleging that the United Democratic Front (UDF) government had slashed the Plan fund allocation for local bodies, knowing fully well that local bodies could not function without timely release of funds for developmental and welfare schemes, particularly those aimed at vulnerable sections of society. The Opposition had also raised the funds cuts to local bodies as an Adjournment Motion in the Assembly, saying that the local bodies were facing a serious crisis as the Revised Budget has not made allocations for spillover projects for the previous year.",
-      "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-sanctions-202915-crore-as-second-installment-of-development-funds-for-local-bodies/article71753972.ece",
+      "id": "3a7531c6d69fa1f3",
+      "title": "Former village official sentenced to jail for accepting bribe",
+      "summary": "MALAPPURAM A former village field assistant at the Ozhur village office in Malappuram was sentenced to three years of rigorous imprisonment and fined ₹50,000 for accepting a bribe of ₹500 to facilitate the payment of land tax. The case dates back to 2021, when a resident of Omachapuzha applied to the Ozhur village office to pay land tax on property registered in his father’s name. Girish Kumar, who was then the village field assistant, demanded ₹500, saying that he needed to inspect the property before accepting the tax payment. Vigilance director Manoj Abraham has urged the public to report corruption through the toll-free number 1064, phone number 85929-00900 or WhatsApp number 94477-89100.",
+      "url": "https://www.thehindu.com/news/national/kerala/former-village-official-sentenced-to-jail-for-accepting-bribe/article71754755.ece",
       "source": "The Hindu Kerala",
       "category": "general",
-      "published_at": "2026-11-28T10:08:10+00:00",
+      "published_at": "2026-11-28T20:34:15+00:00",
       "importance": 4,
       "personal_score": 4.25,
       "entities": [
-        "Keralam"
+        "Former"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "00ee01449edec7e2",
+      "title": "Keralam govt. issues order reconstituting endosulfan cell",
+      "summary": "An order reconstituting the cell was issued in the wake of decisions taken during the talks held in Kasaragod on November 20 by Chief Minister V.D. The endosulfan survivors alleged that they had lost a platform to voice their grievances in the absence of the meetings of the cell. The delay in reconstituting the cell despite the United Democratic Front (UDF) government assuming power in May had caused a lot of concern. In June this year, the District Collector had written to the new UDF government urging it to reconstitute the cell.",
+      "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-issues-order-reconstituting-endosulfan-cell/article71754926.ece",
+      "source": "The Hindu Kerala",
+      "category": "general",
+      "published_at": "2026-11-28T15:34:02+00:00",
+      "importance": 4,
+      "personal_score": 4.25,
+      "entities": [
+        "Keralam",
+        "Chief Minister V.D. Satheesan",
+        "Kasaragod"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
@@ -456,38 +510,27 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "e3d9659169f428a9",
-      "title": "Palakkad ticket wins ₹12 crore first prize of Pooja Bumper Lottery in Keralam",
-      "summary": "THIRUVANANTHAPURAM The ₹12 crore first prize of the Pooja Bumper Lottery operated by Keralam’s State Lotteries Directorate went to ticket no. According to the directorate, all 45 lakh tickets that were printed were sold out. The draw was held in Thiruvananthapuram on Saturday (November 28) afternoon. The second prize carried ₹50 lakh each to ten winners, and the third prize ₹5 lakh each to ten winners.",
-      "url": "https://www.thehindu.com/news/national/kerala/palakkad-ticket-wins-12-crore-first-prize-of-pooja-bumper-lottery-in-keralam/article71754121.ece",
-      "source": "The Hindu Kerala",
+      "id": "a9aa233705557f13",
+      "title": "ഇത് അവസാന ബസ്, ഇതുകൂടി നഷ്ടമായാൽ?; മണ്ഡലപുനർനിർണയം യോഗംചേർന്ന് ഇന്ത്യാസഖ്യം - Manorama Online",
+      "summary": "ഇത് അവസാന ബസ്, ഇതുകൂടി നഷ്ടമായാൽ?; മണ്ഡലപുനർനിർണയം യോഗംചേർന്ന് ഇന്ത്യാസഖ്യം Manorama Online",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZHA0Y1E0V1Bpd0gxZ0ZlOEhsVDBqR0s0b0V6X3NWZ3Z2elR6ZW4tcVZmWEFsR2d3OG8wamhmN3VmeWJkdTNFckdLdEh2eWZDSmJ3ZDRNM3BUbDZ5U1FHSHdpNm1XZEFsYXBnRnh4RjBtd0o5Zmp5aXViU1B1YzR2QTE4QlpHWGhxTkk1ZkpOcS15MGozam9wbW5UbFMxZ2pfNHAxalpfRktfc1VS?oc=5",
+      "source": "Manorama Online",
       "category": "general",
-      "published_at": "2026-11-28T12:00:28+00:00",
+      "published_at": "2026-11-28T20:37:54+00:00",
       "importance": 4,
       "personal_score": 4.25,
       "entities": [
-        "Palakkad",
-        "Pooja Bumper Lottery",
-        "Keralam"
+        "ഇത്",
+        "അവസാന",
+        "ബസ്",
+        "ഇതുകൂടി",
+        "നഷ്ടമായാൽ",
+        "മണ്ഡലപുനർനിർണയം",
+        "യോഗംചേർന്ന്",
+        "ഇന്ത്യാസഖ്യം",
+        "Manorama Online"
       ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "00ee01449edec7e2",
-      "title": "Keralam govt. issues order reconstituting endosulfan cell",
-      "summary": "An order reconstituting the cell was issued in the wake of decisions taken during the talks held in Kasaragod on November 20 by Chief Minister V.D. The endosulfan survivors alleged that they had lost a platform to voice their grievances in the absence of the meetings of the cell. The delay in reconstituting the cell despite the United Democratic Front (UDF) government assuming power in May had caused a lot of concern. In June this year, the District Collector had written to the new UDF government urging it to reconstitute the cell.",
-      "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-issues-order-reconstituting-endosulfan-cell/article71754926.ece",
-      "source": "The Hindu Kerala",
-      "category": "general",
-      "published_at": "2026-11-28T15:34:02+00:00",
-      "importance": 4,
-      "personal_score": 4.25,
-      "entities": [
-        "Keralam",
-        "Chief Minister V.D. Satheesan",
-        "Kasaragod"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
+      "summary_method": "rss_fallback"
     },
     {
       "id": "2625ca2f63fdcec6",
@@ -576,211 +619,74 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "650a4f031af4be75",
-      "title": "കറപിടിച്ച പാത്രങ്ങൾ കഴുകാൻ ഇനി സോപ്പിന് പകരം വാളൻപുളി മതി, എങ്ങനെയെന്നല്ലേ.. അറിയാം",
-      "summary": "എന്നാൽ ഇതൊന്നുമല്ലാതെ അടുക്കള വൃത്തിയാക്കാനും പാത്രങ്ങൾ വൃത്തിയാക്കാനും വാളൻപുളി ഉപയോഗിക്കാം എന്ന് പറഞ്ഞാൽ വിശ്വസിക്കുമോ?വാളൻപുളിയിൽ പ്രകൃതിദത്ത ആസിഡുകൾ അടങ്ങിയിട്ടുണ്ട്. മാത്രമല്ല അതിന്റെ ചെറിയ തരികളുളള പൾപ്പ് ഭാഗം കൊണ്ട് പാത്രങ്ങളും മറ്റും മൃദുവായി ഉരച്ച് കഴുകാനും സഹായിക്കും.സ്റ്റെയിൻലെസ് സ്റ്റീൽ പാത്രങ്ങളിലെ കറ മാറ്റാനും മങ്ങിയതോ കറുത്തതോ ആയ ചെമ്പ് പാത്രങ്ങൾ വൃത്തിയാക്കാനും വാളൻപുളി ഉപയോഗിക്കാം. കുറച്ചു സമയം വെച്ച ശേഷം സ്പോഞ്ച് കൊണ്ട് പതുക്കെ ഉരച്ച് കഴുകുക.പിച്ചള പാത്രങ്ങൾക്കും, കണ്ടെയ്നറുകൾക്കും, വീട്ടിലെ അലങ്കാര വസ്തുക്കൾക്കും തിളക്കം നൽകാനും ഇത് പോലെ വാളൻപുളി പേസ്റ്റ് കൊണ്ട് വൃത്തിയാക്കിയാൽ മതി. ലളിതമായ വഴികളിതാ വാളൻപുളിയിൽ ആസിഡ് ഉളളതിനാൽ ഒരിക്കലും കൂടുതൽ നേരം പാത്രങ്ങളിൽ വെച്ചിരിക്കരുത്.",
-      "url": "https://malayalam.oneindia.com/lifestyle/no-more-soap-for-cleaning-stained-kitchen-utensils-tamarind-is-all-you-need-heres-how-it-works-605601.html",
-      "source": "Oneindia Malayalam",
+      "id": "d87608f7d397be42",
+      "title": "11കാരിക്ക് പീഡനം: പ്രതിക്ക് 72 വർഷം കഠിനതടവ് - Kerala Kaumudi",
+      "summary": "11കാരിക്ക് പീഡനം: പ്രതിക്ക് 72 വർഷം കഠിനതടവ് Kerala Kaumudi",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QanhTUWRvajAwLXo1YWo5VUdXbWRnVHFRcUNvTGNReWxNZk90ZmRid2VBUHctalhmMXFfTDl3em5YTUZWYUNvNC1naWNEdnMydUc3Y0Y3VW1fbF90TTVydWt6M2pTSHl2cmRMdElIbw?oc=5",
+      "source": "Kerala Kaumudi",
       "category": "general",
-      "published_at": "2026-11-28T18:20:21+00:00",
+      "published_at": "2026-11-28T20:16:59+00:00",
       "importance": 3,
       "personal_score": 3.25,
       "entities": [
-        "കറപിടിച്ച",
-        "പാത്രങ്ങൾ",
-        "കഴുകാൻ",
-        "ഇനി",
-        "സോപ്പിന്",
-        "പകരം",
-        "വാളൻപുളി",
-        "മതി",
-        "എങ്ങനെയെന്നല്ലേ",
-        "അറിയാം",
-        "No More Soap",
-        "Cleaning Stained Kitchen Utensils"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "83b8659d22b2e760",
-      "title": "ഹൂസ്റ്റണിൽ വർണാഭമായി വേൾഡ് മലയാളി കൗൺസിൽ ദക്ഷിൺ ഫെസ്റ്റ് 2026; വനിതാ ശാക്തീകരണത്തിനും സാംസ്‌കാരിക സമന്വയത്തിനും വേദിയായി - Vachakam News",
-      "summary": "ഹൂസ്റ്റണിൽ വർണാഭമായി വേൾഡ് മലയാളി കൗൺസിൽ ദക്ഷിൺ ഫെസ്റ്റ് 2026; വനിതാ ശാക്തീകരണത്തിനും സാംസ്‌കാരിക സമന്വയത്തിനും വേദിയായി Vachakam News",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNY1lzdjBnZHBBS1VlNDFUTEExeU80Zk5uRVNndndQUGdZZ0dZdjZLQndINzNIV3BqMC1rcDdvclQ1X083NUtoaTBvRXBGNmtBLXY5ODZNQ09kNXN4OE4weVZ5Zm9OZ3NsdTZjdWhBX3luU3REdWo4QUlmT3pCQ1F6d3hHd3Q4eFFYSzdSQTd4a1h0c0MyaUREYUVJcUZMMVV0SXN2S0RORHVtMHQ0Y0U3MmlST1o3U3M3SlRKZUZnVnBYbHRIOWlXdGdvNm9NbkpBdV82eFVkX1hURkh1MkZ2WTRiSXB5dnVkdWF6V0Y1d2JfLUNNSC1BZEw5UEtXTnhSV0xFdQ?oc=5",
-      "source": "Vachakam News",
-      "category": "general",
-      "published_at": "2026-11-28T18:24:27+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "ഹൂസ്റ്റണിൽ",
-        "വർണാഭമായി",
-        "വേൾഡ്",
-        "മലയാളി",
-        "കൗൺസിൽ",
-        "ദക്ഷിൺ",
-        "ഫെസ്റ്റ്",
-        "വനിതാ",
-        "ശാക്തീകരണത്തിനും",
-        "സാംസ്",
-        "കാരിക",
-        "സമന്വയത്തിനും"
+        "കാരിക്ക്",
+        "പീഡനം",
+        "പ്രതിക്ക്",
+        "വർഷം",
+        "കഠിനതടവ്",
+        "Kerala Kaumudi"
       ],
       "summary_method": "rss_fallback"
     },
     {
-      "id": "9fccad511ff62ed8",
-      "title": "കേരള മാരിടൈം ബോഡിൽ ജോലി ഒഴിവ്; ഈ യോഗ്യത ഉണ്ടെങ്കിൽ അപേക്ഷിക്കാം",
-      "summary": "തസ്തിക, യോഗ്യത, ശമ്പളം തുടങ്ങിയ വിശദാംശങ്ങൾ അറിയാംപോസ്റ്റ് ഓഫീസർഒരു ഒഴിവാണ് ഉള്ളത്.ഫോറിൻ ഗോയിംഗ് മാസ്റ്റേഴ്സ് സർട്ടിഫിക്കറ്റൂം ( കേന്ദ്രസർക്കാർ അംഗീകൃതമോ അല്ലെങ്കിൽ തത്തുല്യമോ ആയത്) ഒരു വർഷത്തെ കമാൻഡ് പരിചയവും. കൂടുതൽ വിവരങ്ങൾക്ക് https://cmd.kerala.gov.in/wp-content/uploads/2026/11/KMB-Notification-1.pdfമലിനീകരണ നിയന്ത്രണ ബോഡിൽ ജോലി നേടാം: കോഴിക്കോട് അവസരംകേരള സംസ്ഥാന മലിനീകരണ നിയന്ത്രണ ബോർഡിൽ ഗ്രാജുവേറ്റ് എഞ്ചിനീയറിങ് അപ്രന്റീസ് ആയി ജോലി നേടാം. യോഗ്യത ഉൾപ്പെടെയുള്ള വിശദാംശങ്ങൾ അറിയാംഅംഗീകൃത സർവകലാശാലയിൽ നിന്നും സിവിൽ / കെമിക്കൽ / എൻവയോൺമെന്റൽ എഞ്ചിനീയറിങ് വിഷയങ്ങളിൽ ഏതെങ്കിലും ഒന്നിൽ കുറഞ്ഞത് 50 ശതമാനം മാർക്കോടെ ബി ടെക് ബിരുദം ഉള്ളവർക്കാണ് അപേക്ഷിക്കാനാകുക. യോഗ്യരായ ഉദ്യോഗാർത്ഥികൾ അസ്സൽ വിദ്യാഭ്യാസ യോഗ്യത സർട്ടിഫിക്കറ്റുകൾ, ആധാർ കാർഡ് (സ്വയം സാക്ഷ്യപ്പെടുത്തിയ പകർപ്പുകൾ ഉൾപ്പെടെ), 6 മാസത്തിനുള്ളിൽ എടുത്ത പാസ്പോർട്ട് സൈസ് ഫോട്ടോ എന്നിവ സഹിതം കോഴിക്കോട് മെഡിക്കൽ കോളേജ് കാര്യാലയത്തിൽ (കേരള സംസ്ഥാന മലിനീകരണ നിയന്ത്രണ ബോർഡ്, മെഡിക്കൽ കോളേജ് കാര്യാലയം, മൂന്നാം നില, മെഡിക്കൽ കോളേജ് റോഡ്, കോഴിക്കോട്) നേരിട്ട് അഭിമുഖത്തിന് ഹാജരാകണം.",
-      "url": "https://malayalam.oneindia.com/jobs/kerala-maritime-board-job-vacancy-candidates-with-this-qualification-can-apply-605571.html",
-      "source": "Oneindia Malayalam",
+      "id": "ab0ccc18ec25099b",
+      "title": "ക്രിസ്റ്റ്ചർച്ച് ടെസ്റ്റ്: നാല് ക്യാച്ചുകൾ കൈവിട്ടത് ഇന്ത്യക്ക് വിനയാകുമോ? സ്ലിപ്പിൽ മാറ്റം അനിവാര്യം - myKhel malayalam",
+      "summary": "ക്രിസ്റ്റ്ചർച്ച് ടെസ്റ്റ്: നാല് ക്യാച്ചുകൾ കൈവിട്ടത് ഇന്ത്യക്ക് വിനയാകുമോ? സ്ലിപ്പിൽ മാറ്റം അനിവാര്യം myKhel malayalam",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZnA2dHpQcXlzZ0drSlZjVlFIWm0zS2RYMk4xSnNBOVRWRGk0RGR1Vkd0VVA0TlhfVjZmbks4c2RESllSR0lpeWk0X0lCMDJCTUZxMXp5N3VnZlJvSzV0OGVPWFNuYlVfQ2tTT1ZaMGU5SjVjODNGb0FLUlEtYXE4YjZmY3JNZTkxTjhSWGtnWUJfTVRGZGc2bEl0NWVRMFdsY05VMnVDUlpDZVBwMThubEEzN2FhUXZNT2RmV2xlemtCWlk?oc=5",
+      "source": "myKhel malayalam",
       "category": "general",
-      "published_at": "2026-11-28T11:11:52+00:00",
+      "published_at": "2026-11-28T23:53:10+00:00",
       "importance": 3,
       "personal_score": 3.25,
       "entities": [
-        "കേരള",
-        "മാരിടൈം",
-        "ബോഡിൽ",
-        "ജോലി",
-        "ഒഴിവ്",
-        "യോഗ്യത",
-        "ഉണ്ടെങ്കിൽ",
-        "അപേക്ഷിക്കാം",
-        "Kerala Maritime Board Job",
-        "Vacancy",
-        "Candidates",
-        "This Qualification Can Apply"
+        "ക്രിസ്റ്റ്ചർച്ച്",
+        "ടെസ്റ്റ്",
+        "നാല്",
+        "ക്യാച്ചുകൾ",
+        "കൈവിട്ടത്",
+        "ഇന്ത്യക്ക്",
+        "വിനയാകുമോ",
+        "സ്ലിപ്പിൽ",
+        "മാറ്റം",
+        "അനിവാര്യം"
       ],
-      "summary_method": "tfidf_extractive_full_article"
+      "summary_method": "rss_fallback"
     },
     {
-      "id": "827e228d904beb1e",
-      "title": "സുവർണ കേരളം ലോട്ടറി നറുക്കെടുപ്പ് ഫലം: RK 661942 എന്ന നമ്പരിന് ഒന്നാം സമ്മാനം 1 കോടി രൂപ | Suvarna Keralam Lottery Results - Manorama Online",
-      "summary": "സുവർണ കേരളം ലോട്ടറി നറുക്കെടുപ്പ് ഫലം: RK 661942 എന്ന നമ്പരിന് ഒന്നാം സമ്മാനം 1 കോടി രൂപ | Suvarna Keralam Lottery Results Manorama Online",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTldlOFktOEFwUEI2cUM1a2duQS15UkxjMEhMdi1TZkNoODFMVExseng4eXoyODI1T0hBWGllVGdaTHJDNmtGNW1TZ1VDa0VOd0t3eTdOYnB1SzNPaDdpU3J1WFlMMFRuSGxRY1gzZ19UQ1hJbGV3MWpTamgwSF8tTTEtU1hrdy1NY1VBTXFRTG1ULUdFSDZ0dW9WVGw3UThWTjlsV3NhZTlMR0hpaHlKN2JQVjNuSXFSa0hGT0xiOFd0QWd5dzlnX2twa0ExYi0zQXo5NHYtUXIyLWc2V1p2cnhwOWlFYWlmdWpQOW9XakZnZG5GdkhWd3NR?oc=5",
-      "source": "Manorama Online",
+      "id": "9c79e8b923809003",
+      "title": "കേരളത്തിൽ ഏഴ് പുതിയ വാഹനങ്ങൾ ഇറങ്ങുന്നതിൽ ഒന്ന് ഇലക്ട്രിക്; ഇ.വി. സ്‌റ്റേറ്റ് ആകാൻ കേരളം, മത്സരം യു.പിയോട് | കേരളത്തിൽ ഇലക്ട്രിക് വാഹന രജിസ്ട്രേഷനിൽ വൻ വർധന; ഏഴിൽ ഒന്ന് ഇവി | Kerala EV Registration S - Mathrubhumi",
+      "summary": "കേരളത്തിൽ ഏഴ് പുതിയ വാഹനങ്ങൾ ഇറങ്ങുന്നതിൽ ഒന്ന് ഇലക്ട്രിക്; ഇ.വി. സ്‌റ്റേറ്റ് ആകാൻ കേരളം, മത്സരം യു.പിയോട് | കേരളത്തിൽ ഇലക്ട്രിക് വാഹന രജിസ്ട്രേഷനിൽ വൻ വർധന; ഏഴിൽ ഒന്ന് ഇവി | Kerala EV Registration S Mathrubhumi",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzljT2xNNTR1b2c3NWYyMWY0dFM1UkU1Z0tZdDk1a3VCek40enlXZDV2ZGY1cE95V3NlbEl2UzIxcHFhTE1DWVEtRW9idjlxV19VRTdjNnRWaXF6MjNxVFpYM1F1bkRXWl90M09wR3pOWmQ0UUtySVhRaWJEZFN6QUNQYzRqWFhnWkRaTnM3eWh1ZnM0UzVoUFUxa3drdWh20gGmAUFVX3lxTE9iYkVhNGx0MmJIWFNBemZ1ZmZsREVhUWhCS0h6SFRtU2VPcUZsUEhZX2Z4Q29kOHpzTlc2LTRWbFZkZnhZcjJrOHlDQ3JDdm5BLXJCdzVFSE43Ymt4VzlQa0E0eTRNNXR2a0Z6T19IRl96Ny1Nc0VqNGZpblRYLTNlSGJ4bENEX29sWTQyS3NYbVJ4bl9ORlo0cmRFWjlNeDdPc3pyLXc?oc=5",
+      "source": "Mathrubhumi",
       "category": "general",
-      "published_at": "2026-11-27T09:36:07+00:00",
+      "published_at": "2026-11-28T05:36:46+00:00",
       "importance": 3,
       "personal_score": 3.25,
       "entities": [
-        "സുവർണ",
+        "കേരളത്തിൽ",
+        "ഏഴ്",
+        "പുതിയ",
+        "വാഹനങ്ങൾ",
+        "ഇറങ്ങുന്നതിൽ",
+        "ഒന്ന്",
+        "ഇലക്ട്രിക്",
+        "റ്റേറ്റ്",
+        "ആകാൻ",
         "കേരളം",
-        "ലോട്ടറി",
-        "നറുക്കെടുപ്പ്",
-        "ഫലം",
-        "എന്ന",
-        "നമ്പരിന്",
-        "ഒന്നാം",
-        "സമ്മാനം",
-        "കോടി",
-        "രൂപ",
-        "Suvarna Keralam Lottery Results"
+        "മത്സരം",
+        "പിയോട്"
       ],
       "summary_method": "rss_fallback"
-    },
-    {
-      "id": "be4304241b2f8b6a",
-      "title": "എംജി യൂണിവേഴ്‌സിറ്റിയില്‍ മെഡിക്കല്‍ ലാബ് ടെക്‌നോളജിസ്റ്റ് ഒഴിവുകള്‍; പരീക്ഷയില്ല, അഭിമുഖം മാത്രം",
-      "summary": "ഐഒസിഎല്‍ ഇന്ധന മീറ്ററുകളില്‍ ക്രമക്കേടെന്ന് കര്‍ണാടകരേഖകള്‍ പരിശോധിക്കുന്നതിനും അഭിമുഖത്തിനുമായി ഡിസംബര്‍ 10, രാവിലെ 10:00 മണിക്ക് (അഡ്മിനിസ്ട്രേഷന്‍ ബ്ലോക്കിലെ AD A 5 സെക്ഷനില്‍) ഹാജരാകണം. യോഗ്യതയുള്ള ഉദ്യോഗാര്‍ത്ഥികള്‍, നിശ്ചിത മാതൃകയിലുള്ള പൂരിപ്പിച്ച അപേക്ഷാ ഫോമും, ബന്ധപ്പെട്ട രേഖകളുടെ സ്വയം സാക്ഷ്യപ്പെടുത്തിയ പകര്‍പ്പുകളും, പരിശോധനയ്ക്കായി അസ്സല്‍ രേഖകളും സഹിതം അഭിമുഖത്തിന് ഹാജരാകേണ്ടതാണ്.സ്വര്‍ണമെല്ലാം വിറ്റഴിച്ച് റഷ്യ... സ്ഥാപനം/സര്‍വകലാശാലയും മാര്‍ക്ക് ശതമാനവും സഹിതം), അധിക യോഗ്യതകള്‍ ഉണ്ടെങ്കില്‍, പ്രവൃത്തിപരിചയം തുടങ്ങിയ വിവരങ്ങള്‍ കൃത്യമായി പൂരിപ്പിക്കുക.സ്ഥലവും തീയതിയും രേഖപ്പെടുത്തി, ഡിക്ലറേഷന്‍ ഭാഗത്ത് ഒപ്പിടുക. പ്രായം, വിദ്യാഭ്യാസ യോഗ്യത, പ്രവൃത്തിപരിചയം, ജാതി സര്‍ട്ടിഫിക്കറ്റ്, നോണ്‍-ക്രീമി ലെയര്‍ സര്‍ട്ടിഫിക്കറ്റ്, അധിക യോഗ്യതകള്‍ എന്നിവ തെളിയിക്കുന്നതിനുള്ള അസ്സല്‍ സര്‍ട്ടിഫിക്കറ്റുകളും അവയുടെ പകര്‍പ്പുകളും കൈവശം കരുതുക.",
-      "url": "https://malayalam.oneindia.com/jobs/kerala-jobs-medical-lab-technologist-vacancy-open-in-mahatma-gandhi-university-details-inside-605563.html",
-      "source": "Oneindia Malayalam",
-      "category": "general",
-      "published_at": "2026-11-28T09:30:22+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "എംജി",
-        "യൂണിവേഴ്",
-        "സിറ്റിയില്",
-        "മെഡിക്കല്",
-        "ലാബ്",
-        "ടെക്",
-        "നോളജിസ്റ്റ്",
-        "ഒഴിവുകള്",
-        "പരീക്ഷയില്ല",
-        "അഭിമുഖം",
-        "മാത്രം",
-        "കരാര്"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "9a39b5487b2f0324",
-      "title": "കാണാത്ത ലോകം കാണാം! നമ്മൾ ജീവിക്കുന്ന വീടുകൾക്കുള്ളിലെ ഞെട്ടിക്കുന്ന ജൈവവൈവിധ്യം വെളിപ്പെടുത്തി ഗവേഷകർ - Express Kerala",
-      "summary": "കാണാത്ത ലോകം കാണാം! നമ്മൾ ജീവിക്കുന്ന വീടുകൾക്കുള്ളിലെ ഞെട്ടിക്കുന്ന ജൈവവൈവിധ്യം വെളിപ്പെടുത്തി ഗവേഷകർ Express Kerala",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMlczZUlfVUliWUQzRUNIZU40UDgxZUxmUzdtZ3RwbUd2WFJzV2o4QkVUc19mVnFZbUUxSmJ0TFR4bzQxVXhRbFRQSGRQaVczVzg3Zlo5c0x4ei0xZnloRHNHZDhyNVd4M3NVYkVFa18zdlg4MXU5bHVmeGJPTW9vTWdRWC1tWFZIZGxBei1GWkd0V0pRR3RYVmpYY09BYkstazBySXdtQVhQdDVVdGthNDhnX295aDAtSkdWRG9wcmlqUVVCYkdvR1NuQXB6WTAzUkJYQnNVTFVTdlF1Y21zYXFDYklHZ3VI?oc=5",
-      "source": "Express Kerala",
-      "category": "general",
-      "published_at": "2026-11-28T12:51:13+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "കാണാത്ത",
-        "ലോകം",
-        "കാണാം",
-        "നമ്മൾ",
-        "ജീവിക്കുന്ന",
-        "വീടുകൾക്കുള്ളിലെ",
-        "ഞെട്ടിക്കുന്ന",
-        "ജൈവവൈവിധ്യം",
-        "വെളിപ്പെടുത്തി",
-        "ഗവേഷകർ",
-        "Express Kerala"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "fdc2f20250c0655e",
-      "title": "അതിർത്തി കാക്കാൻ അഞ്ചാമൻ എത്തുന്നു! പാകിസ്ഥാൻ അതിർത്തിയിൽ ഇന്ത്യ ഒരുക്കുന്നതെന്ത്; റഷ്യയുടെ എസ്-400 വിന്യസിക്കാൻ ഇന്ത്യ - Express Kerala",
-      "summary": "അതിർത്തി കാക്കാൻ അഞ്ചാമൻ എത്തുന്നു! പാകിസ്ഥാൻ അതിർത്തിയിൽ ഇന്ത്യ ഒരുക്കുന്നതെന്ത്; റഷ്യയുടെ എസ്-400 വിന്യസിക്കാൻ ഇന്ത്യ Express Kerala",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOWE1jR0VlWklOa045TUJQX2N1REd0YUU0ZDB3Z2dWWXpGdjZvR0gyT2Zkb29XSUxWSnBVNmdRb2VBVVRfUUVuU01QaUNMa2toUUtLSW45MExKNEsyblZlZFFnYl9aVEEzaXdBUUZlTUZmQjBjZ1dsakZ0WVl2NGVEMGZtbVRkSVVjcl9UUkhkSUFTY1VjcTN0bWt3VzlLSEJkdkY0clZjdEU5SF9DaGNubE5aOVZubHNKMTlyQk95V3lZUGt5Um1DT0RrdkhDYnBDNmUzZk9ERGZVTlpWQzlpT3lORXVocml4RDZXd0R1blJkdWZwTXVJUlJNWnJINDhYV1JtYm9PZXdrRFUtSV9Cc1V3?oc=5",
-      "source": "Express Kerala",
-      "category": "general",
-      "published_at": "2026-11-28T10:38:54+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "അതിർത്തി",
-        "കാക്കാൻ",
-        "അഞ്ചാമൻ",
-        "എത്തുന്നു",
-        "പാകിസ്ഥാൻ",
-        "അതിർത്തിയിൽ",
-        "ഇന്ത്യ",
-        "ഒരുക്കുന്നതെന്ത്",
-        "റഷ്യയുടെ",
-        "എസ്",
-        "വിന്യസിക്കാൻ",
-        "Express Kerala"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "3a85ba5df04c0a1a",
-      "title": "വില കുറയുന്നത് പണയ സ്വര്‍ണത്തിന്റെ മൂല്യം കുറയ്ക്കുന്നു.. പരിശോധനയ്ക്ക് ആര്‍ബിഐ",
-      "summary": "ഐഒസിഎല്‍ ഇന്ധന മീറ്ററുകളില്‍ ക്രമക്കേടെന്ന് കര്‍ണാടകസെന്‍ട്രല്‍ ബാങ്കിന്റെ സൂപ്പര്‍വൈസറി ഉദ്യോഗസ്ഥര്‍ സമ്മര്‍ദ്ദം, ആസ്തി ഗുണനിലവാരം, പണയം വച്ച സ്വര്‍ണത്തിനെതിരായ വായ്പാ തുകകള്‍ എന്നിവയുടെ ആദ്യകാല സൂചകങ്ങള്‍ അവലോകനം ചെയ്തിട്ടുണ്ടെന്ന് ഈ വിഷയവുമായി പരിചയമുള്ള ആളുകള്‍ പറഞ്ഞു. ബാങ്കുകള്‍ക്കും ബാങ്കിംഗ് ഇതര ധനകാര്യ കമ്പനികള്‍ക്കും പണയം വച്ച സ്വര്‍ണത്തിന്റെ മൂല്യത്തിന്റെ 85 ശതമാനം വരെ വായ്പ നല്‍കാന്‍ കഴിയും.വായ്പ നല്‍കുന്നവര്‍ ഈ പരിധി ലംഘിക്കുന്നുണ്ടോ എന്ന് ആര്‍ബിഐ പരിശോധിച്ചുവരികയാണ്, എന്നിരുന്നാലും ഇതുവരെ ലംഘനങ്ങളുടെ തെളിവുകളൊന്നും കണ്ടെത്തിയിട്ടില്ലെന്ന് റിപ്പോര്‍ട്ട് പറയുന്നു. സ്ഥിരമായ വിലയിടിവ് ഈടായി പണയം വച്ച സ്വര്‍ണത്തിന്റെ മൂല്യം ദുര്‍ബലപ്പെടുത്തുകയും ചില വായ്പകള്‍ക്ക് മതിയായ പിന്തുണ ലഭിക്കാതിരിക്കുകയും ചെയ്യും.ഇത് വായ്പയെടുത്തവരെ കൂടുതല്‍ സ്വര്‍ണം ഈടായി നല്‍കാനോ അല്ലെങ്കില്‍ നിലവിലുള്ള കടബാധ്യതയുടെ ഒരു ഭാഗം തിരിച്ചടയ്ക്കാനോ നിര്‍ബന്ധിതരാക്കിയേക്കാം. സെപ്റ്റംബര്‍ വരെയുള്ള കണക്കുകള്‍ പ്രകാരം, ഇന്ത്യയിലെ ബാങ്ക് വായ്പകളില്‍ ഏകദേശം 2.5 ശതമാനത്തോളം വരുന്നത് സ്വര്‍ണ വായ്പകളാണ്.അതിനാല്‍, വിശാലമായ സാമ്പത്തിക വ്യവസ്ഥയെ സംബന്ധിച്ചിടത്തോളം ഇതില്‍ നിന്നുള്ള ഉടനടിയുള്ള അപകടസാധ്യത കുറവാണ്.",
-      "url": "https://malayalam.oneindia.com/news/india/gold-loan-reserve-bank-keen-watching-gold-loan-amid-falling-prices-raise-collateral-risks-details-605567.html",
-      "source": "Oneindia Malayalam",
-      "category": "general",
-      "published_at": "2026-11-28T10:30:35+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "വില",
-        "കുറയുന്നത്",
-        "പണയ",
-        "സ്വര്",
-        "ണത്തിന്റെ",
-        "മൂല്യം",
-        "കുറയ്ക്കുന്നു",
-        "പരിശോധനയ്ക്ക്",
-        "ആര്",
-        "ബിഐ",
-        "പ്രധാന",
-        "വായ്പാ"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
     },
     {
       "id": "20720f2a93cfa077",
@@ -833,28 +739,54 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "8a9ba412feed9846",
-      "title": "'മണ്ഡല പുനര്‍നിര്‍ണയം ബിജെപിയുടെ അവസാനത്തെ ആയുധം', ഒരു രക്ഷാ പദ്ധതിയെന്ന് രാഹുൽ ഗാന്ധി",
-      "summary": "ബിജെപിക്ക് ഭരണം നിലനിര്‍ത്താനുളള അവസാനത്തെ ആയുധമാണ് മണ്ഡല പുനര്‍നിര്‍ണയമെന്നും പാര്‍ലമെന്റില്‍ നിര്‍ദേശിക്കുന്ന 850 സീറ്റുകള്‍ രാജ്യത്തെ ജനാധിപത്യത്തെ കൊല ചെയ്തതിന്റെ പ്രതീകമായി മാറുമെന്നും രാഹുല്‍ ഗാന്ധി തുറന്നടിച്ചു.33 ശതമാനം സ്ത്രീ സംവരണം എന്നത് മണ്ഡല പുനര്‍നിര്‍ണയവുമായി ബന്ധിപ്പിക്കാതെ തന്നെ സര്‍ക്കാരിന് നടപ്പിലാക്കാന്‍ സാധിക്കുന്നതാണ്. തെളിയിക്കപ്പെട്ട കുറ്റവാളിയെന്നാണ് വാര്‍ത്താ സമ്മേളനത്തില്‍ ഗ്യാനേഷ് കുമാറിനെ രാഹുല്‍ ഗാന്ധി വിശേഷിപ്പിച്ചത്.കോടികളുടെ മൂന്ന് ബമ്പറുകൾ ഒന്നാം സമ്മാനമടിച്ച് പാലക്കാട്ടെ ഈ ലോട്ടറി ഏജന്‍സി, അമ്പരപ്പിച്ച് ഹാട്രിക് നേട്ടം ഗ്യാനേഷ് കുമാറിനെ കൂടാതെ മണ്ഡല പുനര്‍നിര്‍ണയ കമ്മീഷനില്‍ ഉളള ബാക്കി അംഗങ്ങളെ മോദിയും അമിത് ഷായും ചേര്‍ന്ന് തിരഞ്ഞെടുക്കും. മുഖ്യ തിരഞ്ഞെടുപ്പ് കമ്മീഷണര്‍ അല്ലെങ്കില്‍ അദ്ദേഹം നിയോഗിക്കുന്ന മറ്റൊരു തിരഞ്ഞെടുപ്പ് കമ്മീഷണര്‍, അതത് സംസ്ഥാനത്തെ തിരഞ്ഞെടുപ്പ് കമ്മീഷണര്‍മാര്‍ എന്നിവര്‍ ആയിരിക്കും അംഗങ്ങള്‍.മണ്ഡലപുനര്‍നിര്‍ണയുമായി ബന്ധപ്പെട്ട രാഹുല്‍ ഗാന്ധിയുടെ വിമര്‍ശനങ്ങള്‍ക്ക് മറുപടിയുമായി ബിജെപി രംഗത്ത് എത്തി. കോണ്‍ഗ്രസ് സര്‍ക്കാരിന്റെ കാലത്ത് 3 തവണയാണ് മണ്ഡല പുനര്‍നിര്‍ണയം നടന്നത്, അന്ന് അത് ഏകാധിപത്യത്തിലേക്ക് നയിച്ചോ എന്നും രവിശങ്കര്‍ പ്രസാദ് വാര്‍ത്താ സമ്മേളനത്തില്‍ ചോദിച്ചു.",
-      "url": "https://malayalam.oneindia.com/news/india/delimitation-is-the-bjp-s-last-weapon-says-rahul-gandhi-calling-it-a-rescue-plan-605595.html",
-      "source": "Oneindia Malayalam",
+      "id": "44cc00aef48e5b67",
+      "title": "Pooja Bumper Kerala Lottery Results: പൂജാ ബംപർ നറുക്കെടുപ്പ്; ഒന്നാം സമ്മാനം JC 234427 എന്ന ടിക്കറ്റ് നമ്പരിന് - Indian Express Malayalam",
+      "summary": "Pooja Bumper Kerala Lottery Results: പൂജാ ബംപർ നറുക്കെടുപ്പ്; ഒന്നാം സമ്മാനം JC 234427 എന്ന ടിക്കറ്റ് നമ്പരിന് Indian Express Malayalam",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDhkNktxZHYyZlU0eHppbTRsOE1rQm83b2NHTXEtdmZGX0xMSURVcVBZdmpxT0RkTnB6Vm8wZVEzZG1LY3lUUDZpdFJGOEUycWVVWXBmX2RTakwwZzZSTGF5YktXZXJZSTNIdnVxekd2U2hJbmJuSUpXTUtiaE5GRUh1YzJFRE5TT0JDcTdRYnpqLU9fODNoaG12XzZ0Tk5CYWkyM1dBSHZtOTlZR0U3WjBKVdIBswFBVV95cUxNRDhkNktxZHYyZlU0eHppbTRsOE1rQm83b2NHTXEtdmZGX0xMSURVcVBZdmpxT0RkTnB6Vm8wZVEzZG1LY3lUUDZpdFJGOEUycWVVWXBmX2RTakwwZzZSTGF5YktXZXJZSTNIdnVxekd2U2hJbmJuSUpXTUtiaE5GRUh1YzJFRE5TT0JDcTdRYnpqLU9fODNoaG12XzZ0Tk5CYWkyM1dBSHZtOTlZR0U3WjBKVQ?oc=5",
+      "source": "Indian Express Malayalam",
       "category": "general",
-      "published_at": "2026-11-28T18:31:17+00:00",
+      "published_at": "2026-11-28T04:32:52+00:00",
       "importance": 3,
       "personal_score": 3.25,
       "entities": [
-        "മണ്ഡല",
-        "പുനര്",
-        "നിര്",
-        "ണയം",
-        "ബിജെപിയുടെ",
-        "അവസാനത്തെ",
-        "ആയുധം",
-        "ഒരു",
-        "രക്ഷാ",
-        "പദ്ധതിയെന്ന്",
-        "രാഹുൽ",
-        "ഗാന്ധി"
+        "പൂജാ",
+        "ബംപർ",
+        "നറുക്കെടുപ്പ്",
+        "ഒന്നാം",
+        "സമ്മാനം",
+        "എന്ന",
+        "ടിക്കറ്റ്",
+        "നമ്പരിന്",
+        "Pooja Bumper Kerala Lottery",
+        "Results",
+        "Indian Express Malayalam Pooja",
+        "Bumper Kerala Lottery Results"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "9fccad511ff62ed8",
+      "title": "കേരള മാരിടൈം ബോഡിൽ ജോലി ഒഴിവ്; ഈ യോഗ്യത ഉണ്ടെങ്കിൽ അപേക്ഷിക്കാം",
+      "summary": "തസ്തിക, യോഗ്യത, ശമ്പളം തുടങ്ങിയ വിശദാംശങ്ങൾ അറിയാംപോസ്റ്റ് ഓഫീസർഒരു ഒഴിവാണ് ഉള്ളത്.ഫോറിൻ ഗോയിംഗ് മാസ്റ്റേഴ്സ് സർട്ടിഫിക്കറ്റൂം ( കേന്ദ്രസർക്കാർ അംഗീകൃതമോ അല്ലെങ്കിൽ തത്തുല്യമോ ആയത്) ഒരു വർഷത്തെ കമാൻഡ് പരിചയവും. കൂടുതൽ വിവരങ്ങൾക്ക് https://cmd.kerala.gov.in/wp-content/uploads/2026/11/KMB-Notification-1.pdfമലിനീകരണ നിയന്ത്രണ ബോഡിൽ ജോലി നേടാം: കോഴിക്കോട് അവസരംകേരള സംസ്ഥാന മലിനീകരണ നിയന്ത്രണ ബോർഡിൽ ഗ്രാജുവേറ്റ് എഞ്ചിനീയറിങ് അപ്രന്റീസ് ആയി ജോലി നേടാം. യോഗ്യത ഉൾപ്പെടെയുള്ള വിശദാംശങ്ങൾ അറിയാംഅംഗീകൃത സർവകലാശാലയിൽ നിന്നും സിവിൽ / കെമിക്കൽ / എൻവയോൺമെന്റൽ എഞ്ചിനീയറിങ് വിഷയങ്ങളിൽ ഏതെങ്കിലും ഒന്നിൽ കുറഞ്ഞത് 50 ശതമാനം മാർക്കോടെ ബി ടെക് ബിരുദം ഉള്ളവർക്കാണ് അപേക്ഷിക്കാനാകുക. യോഗ്യരായ ഉദ്യോഗാർത്ഥികൾ അസ്സൽ വിദ്യാഭ്യാസ യോഗ്യത സർട്ടിഫിക്കറ്റുകൾ, ആധാർ കാർഡ് (സ്വയം സാക്ഷ്യപ്പെടുത്തിയ പകർപ്പുകൾ ഉൾപ്പെടെ), 6 മാസത്തിനുള്ളിൽ എടുത്ത പാസ്പോർട്ട് സൈസ് ഫോട്ടോ എന്നിവ സഹിതം കോഴിക്കോട് മെഡിക്കൽ കോളേജ് കാര്യാലയത്തിൽ (കേരള സംസ്ഥാന മലിനീകരണ നിയന്ത്രണ ബോർഡ്, മെഡിക്കൽ കോളേജ് കാര്യാലയം, മൂന്നാം നില, മെഡിക്കൽ കോളേജ് റോഡ്, കോഴിക്കോട്) നേരിട്ട് അഭിമുഖത്തിന് ഹാജരാകണം.",
+      "url": "https://malayalam.oneindia.com/jobs/kerala-maritime-board-job-vacancy-candidates-with-this-qualification-can-apply-605571.html",
+      "source": "Oneindia Malayalam",
+      "category": "general",
+      "published_at": "2026-11-28T11:11:52+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
+      "entities": [
+        "കേരള",
+        "മാരിടൈം",
+        "ബോഡിൽ",
+        "ജോലി",
+        "ഒഴിവ്",
+        "യോഗ്യത",
+        "ഉണ്ടെങ്കിൽ",
+        "അപേക്ഷിക്കാം",
+        "Kerala Maritime Board Job",
+        "Vacancy",
+        "Candidates",
+        "This Qualification Can Apply"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
@@ -885,52 +817,28 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "fa662e9b8dcccd8d",
-      "title": "KERALA GOLDRATE : കുതിപ്പിന് വീണ്ടും ഇടവേളയിട്ട് പൊന്ന് ; പവന് 400 രൂപ കുറഞ്ഞു - News18 Malayalam",
-      "summary": "KERALA GOLDRATE : കുതിപ്പിന് വീണ്ടും ഇടവേളയിട്ട് പൊന്ന് ; പവന് 400 രൂപ കുറഞ്ഞു News18 Malayalam",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaThLSlE3R3RzVUpRXzNCV2JTSGVyZ09CTHFGR19CMVZnaGhaaGpQZTRHekE2VVhEbEgxV2ZJUThMOTFIY04tUUpqbjlTQ2Eyc3Jvcnpsc291ZFY3NmFoMUVtZXo1cVFZZjZrOXZLcUZRVFFYLThNU05NN0F3bFhVRW5NdlExWGdSbERHRkdoekd6dzVCTjctMWdfMk1ocklSeG1XNGtQYzR4QVFVT0pGc3V5RnJWaGNQOUVn?oc=5",
-      "source": "News18 Malayalam",
+      "id": "be4304241b2f8b6a",
+      "title": "എംജി യൂണിവേഴ്‌സിറ്റിയില്‍ മെഡിക്കല്‍ ലാബ് ടെക്‌നോളജിസ്റ്റ് ഒഴിവുകള്‍; പരീക്ഷയില്ല, അഭിമുഖം മാത്രം",
+      "summary": "ഐഒസിഎല്‍ ഇന്ധന മീറ്ററുകളില്‍ ക്രമക്കേടെന്ന് കര്‍ണാടകരേഖകള്‍ പരിശോധിക്കുന്നതിനും അഭിമുഖത്തിനുമായി ഡിസംബര്‍ 10, രാവിലെ 10:00 മണിക്ക് (അഡ്മിനിസ്ട്രേഷന്‍ ബ്ലോക്കിലെ AD A 5 സെക്ഷനില്‍) ഹാജരാകണം. യോഗ്യതയുള്ള ഉദ്യോഗാര്‍ത്ഥികള്‍, നിശ്ചിത മാതൃകയിലുള്ള പൂരിപ്പിച്ച അപേക്ഷാ ഫോമും, ബന്ധപ്പെട്ട രേഖകളുടെ സ്വയം സാക്ഷ്യപ്പെടുത്തിയ പകര്‍പ്പുകളും, പരിശോധനയ്ക്കായി അസ്സല്‍ രേഖകളും സഹിതം അഭിമുഖത്തിന് ഹാജരാകേണ്ടതാണ്.സ്വര്‍ണമെല്ലാം വിറ്റഴിച്ച് റഷ്യ... സ്ഥാപനം/സര്‍വകലാശാലയും മാര്‍ക്ക് ശതമാനവും സഹിതം), അധിക യോഗ്യതകള്‍ ഉണ്ടെങ്കില്‍, പ്രവൃത്തിപരിചയം തുടങ്ങിയ വിവരങ്ങള്‍ കൃത്യമായി പൂരിപ്പിക്കുക.സ്ഥലവും തീയതിയും രേഖപ്പെടുത്തി, ഡിക്ലറേഷന്‍ ഭാഗത്ത് ഒപ്പിടുക. പ്രായം, വിദ്യാഭ്യാസ യോഗ്യത, പ്രവൃത്തിപരിചയം, ജാതി സര്‍ട്ടിഫിക്കറ്റ്, നോണ്‍-ക്രീമി ലെയര്‍ സര്‍ട്ടിഫിക്കറ്റ്, അധിക യോഗ്യതകള്‍ എന്നിവ തെളിയിക്കുന്നതിനുള്ള അസ്സല്‍ സര്‍ട്ടിഫിക്കറ്റുകളും അവയുടെ പകര്‍പ്പുകളും കൈവശം കരുതുക.",
+      "url": "https://malayalam.oneindia.com/jobs/kerala-jobs-medical-lab-technologist-vacancy-open-in-mahatma-gandhi-university-details-inside-605563.html",
+      "source": "Oneindia Malayalam",
       "category": "general",
-      "published_at": "2026-11-28T05:35:12+00:00",
+      "published_at": "2026-11-28T09:30:22+00:00",
       "importance": 2,
       "personal_score": 2.25,
       "entities": [
-        "കുതിപ്പിന്",
-        "വീണ്ടും",
-        "ഇടവേളയിട്ട്",
-        "പൊന്ന്",
-        "പവന്",
-        "രൂപ",
-        "കുറഞ്ഞു",
-        "KERALA GOLDRATE",
-        "News18 Malayalam KERALA GOLDRATE",
-        "News18 Malayalam"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "ea752e6398e03215",
-      "title": "വില കുറഞ്ഞതോടെ സ്വര്‍ണം വാങ്ങാന്‍ ജ്വല്ലറികളില്‍ തിരക്ക്... മുന്നില്‍ ഇന്ത്യയും ചൈനയും!",
-      "summary": "ഇന്ത്യയില്‍ വിലക്കുറവ് മുതലെടുക്കാന്‍ ആഗ്രഹിക്കുന്ന ഉപഭോക്താക്കളും നിക്ഷേപകരും വിപണിയിലേക്ക് എത്തിയപ്പോള്‍ ചൈനയില്‍ ശക്തമായ റീട്ടെയില്‍ വാങ്ങലുകള്‍ പ്രാദേശിക വിപണിയിലെ പ്രീമിയം നിരക്കുകള്‍ ഉയര്‍ന്ന നിലയില്‍ തന്നെ നിലനിര്‍ത്തി.ആരൊക്കെ കൂടെ നിന്നാലും ഇല്ലെങ്കിലും ഡീലിമിറ്റേഷന്‍ ബില്ലിനെ ഇന്ത്യാ സഖ്യം എതിര്‍ക്കും: രാഹുല്‍ ഗാന്ധിയുഎസിലെ പണപ്പെരുപ്പ നിരക്ക് സംബന്ധിച്ച കണക്കുകള്‍ പുറത്തുവന്നതോടെ ഫെഡറല്‍ റിസര്‍വ് പലിശ നിരക്കുകള്‍ ഉയര്‍ത്തുമെന്ന പ്രതീക്ഷ ശക്തമായി. വിലയിലുണ്ടായ ഈ ഇടിവ്, ഉപഭോക്താക്കള്‍ക്കിടയില്‍ ആഭരണങ്ങള്‍ വാങ്ങുന്ന പ്രവണത വര്‍ധിപ്പിക്കാനും നിക്ഷേപകര്‍ക്കിടയില്‍ സ്വര്‍ണ നാണയങ്ങള്‍ക്കും ബാറുകള്‍ക്കുമുള്ള ഡിമാന്‍ഡ് ഉയര്‍ത്താനും കാരണമായി, എന്ന് ഗുജറാത്ത് ആസ്ഥാനമായുള്ള അമ്രപാലി ഗ്രൂപ്പ് എന്ന സ്വര്‍ണ വ്യാപാര സ്ഥാപനത്തിന്റെ ചീഫ് എക്‌സിക്യൂട്ടീവ് ചിരാഗ് താക്കര്‍ പറഞ്ഞു.കുന്നോളം പണം കൈയിലെത്തും.. ഒപ്പം ഇട്ടുമൂടാനുള്ള പൊന്നും; 2027 ഈ രാശിക്കാരുടെ ഭാഗ്യവര്‍ഷം15% ഇറക്കുമതി തീരുവയും 3% വില്‍പ്പന നികുതിയും ഉള്‍പ്പെടെയുള്ള ഔദ്യോഗിക ആഭ്യന്തര വിലയ്ക്ക് മുകളില്‍, ഈ ആഴ്ച ഡീലര്‍മാര്‍ ഔണ്‍സിന് 19 ഡോളര്‍ വരെ പ്രീമിയം ഈടാക്കി. ഇതോടെ ജ്വല്ലറികള്‍ തങ്ങളുടെ സ്റ്റോക്കുകള്‍ വീണ്ടും നിറയ്ക്കാന്‍ തുടങ്ങിയെന്ന് മുംബൈയിലെ ബുള്ളിയന്‍ ഡീലര്‍ പറഞ്ഞു.ചൈനയില്‍, ആഗോള മാനദണ്ഡ വിലയേക്കാള്‍ ഔണ്‍സിന് 9 ഡോളര്‍ അധികം നല്‍കിയാണ് സ്വര്‍ണ വ്യാപാരം നടന്നത്.",
-      "url": "https://malayalam.oneindia.com/news/india/gold-buying-gold-demand-revives-in-india-china-after-yellow-metal-price-down-sharply-details-605531.html",
-      "source": "Oneindia Malayalam News",
-      "category": "general",
-      "published_at": "2026-11-28T04:46:19+00:00",
-      "importance": 2,
-      "personal_score": 2.25,
-      "entities": [
-        "വില",
-        "കുറഞ്ഞതോടെ",
-        "സ്വര്",
-        "വാങ്ങാന്",
-        "ജ്വല്ലറികളില്",
-        "തിരക്ക്",
-        "മുന്നില്",
-        "ഇന്ത്യയും",
-        "ചൈനയും",
-        "ജ്വല്ലറികള്",
-        "തങ്ങളുടെ",
-        "സ്റ്റോക്കുകള്"
+        "എംജി",
+        "യൂണിവേഴ്",
+        "സിറ്റിയില്",
+        "മെഡിക്കല്",
+        "ലാബ്",
+        "ടെക്",
+        "നോളജിസ്റ്റ്",
+        "ഒഴിവുകള്",
+        "പരീക്ഷയില്ല",
+        "അഭിമുഖം",
+        "മാത്രം",
+        "കരാര്"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
@@ -961,28 +869,130 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "160005c399eec986",
-      "title": "ലോകത്തിന്റെ നെറുകയിൽ നമ്മുടെ മാരുതി 800! വേൾഡ് വെഹിക്കിൾ ഹെറിറ്റേജ് പുരസ്‌കാരം നേടുന്ന ആദ്യ ഇന്ത്യൻ കാർ; ചരിത്രനേട്ടം - Express Kerala",
-      "summary": "ലോകത്തിന്റെ നെറുകയിൽ നമ്മുടെ മാരുതി 800! വേൾഡ് വെഹിക്കിൾ ഹെറിറ്റേജ് പുരസ്‌കാരം നേടുന്ന ആദ്യ ഇന്ത്യൻ കാർ; ചരിത്രനേട്ടം Express Kerala",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSmR4M3JBQUlrQmRzalN0RUV3QUZfQlJ2OG1MSzJEd0tXakplZVJHaVk3RUFkdWk3YTNkOFNwbXl3SC1nVjU2bmNhMXdaU3N0bXFLUVVRZmRFUEQzUzhmeUc2cTVqRjhtYjU2TzZ4ZU94TE1YSzBnQm81TXl4Y1kwRWgwZjh4U1p4eFplUzk3cF9raUdmOWtQeE1QLVh3bk9kd3dxQUVGRktpQldzTC1yMFFsd3F0WWxRdzUyVGxNWVZQdGw2Y2V3YnJFTDJiOGJhdmFzeTJGUjU5Y1I2bkExa3RBN0xnXzBqTmUzUmNR?oc=5",
-      "source": "Express Kerala",
+      "id": "3a85ba5df04c0a1a",
+      "title": "വില കുറയുന്നത് പണയ സ്വര്‍ണത്തിന്റെ മൂല്യം കുറയ്ക്കുന്നു.. പരിശോധനയ്ക്ക് ആര്‍ബിഐ",
+      "summary": "ഐഒസിഎല്‍ ഇന്ധന മീറ്ററുകളില്‍ ക്രമക്കേടെന്ന് കര്‍ണാടകസെന്‍ട്രല്‍ ബാങ്കിന്റെ സൂപ്പര്‍വൈസറി ഉദ്യോഗസ്ഥര്‍ സമ്മര്‍ദ്ദം, ആസ്തി ഗുണനിലവാരം, പണയം വച്ച സ്വര്‍ണത്തിനെതിരായ വായ്പാ തുകകള്‍ എന്നിവയുടെ ആദ്യകാല സൂചകങ്ങള്‍ അവലോകനം ചെയ്തിട്ടുണ്ടെന്ന് ഈ വിഷയവുമായി പരിചയമുള്ള ആളുകള്‍ പറഞ്ഞു. ബാങ്കുകള്‍ക്കും ബാങ്കിംഗ് ഇതര ധനകാര്യ കമ്പനികള്‍ക്കും പണയം വച്ച സ്വര്‍ണത്തിന്റെ മൂല്യത്തിന്റെ 85 ശതമാനം വരെ വായ്പ നല്‍കാന്‍ കഴിയും.വായ്പ നല്‍കുന്നവര്‍ ഈ പരിധി ലംഘിക്കുന്നുണ്ടോ എന്ന് ആര്‍ബിഐ പരിശോധിച്ചുവരികയാണ്, എന്നിരുന്നാലും ഇതുവരെ ലംഘനങ്ങളുടെ തെളിവുകളൊന്നും കണ്ടെത്തിയിട്ടില്ലെന്ന് റിപ്പോര്‍ട്ട് പറയുന്നു. സ്ഥിരമായ വിലയിടിവ് ഈടായി പണയം വച്ച സ്വര്‍ണത്തിന്റെ മൂല്യം ദുര്‍ബലപ്പെടുത്തുകയും ചില വായ്പകള്‍ക്ക് മതിയായ പിന്തുണ ലഭിക്കാതിരിക്കുകയും ചെയ്യും.ഇത് വായ്പയെടുത്തവരെ കൂടുതല്‍ സ്വര്‍ണം ഈടായി നല്‍കാനോ അല്ലെങ്കില്‍ നിലവിലുള്ള കടബാധ്യതയുടെ ഒരു ഭാഗം തിരിച്ചടയ്ക്കാനോ നിര്‍ബന്ധിതരാക്കിയേക്കാം. സെപ്റ്റംബര്‍ വരെയുള്ള കണക്കുകള്‍ പ്രകാരം, ഇന്ത്യയിലെ ബാങ്ക് വായ്പകളില്‍ ഏകദേശം 2.5 ശതമാനത്തോളം വരുന്നത് സ്വര്‍ണ വായ്പകളാണ്.അതിനാല്‍, വിശാലമായ സാമ്പത്തിക വ്യവസ്ഥയെ സംബന്ധിച്ചിടത്തോളം ഇതില്‍ നിന്നുള്ള ഉടനടിയുള്ള അപകടസാധ്യത കുറവാണ്.",
+      "url": "https://malayalam.oneindia.com/news/india/gold-loan-reserve-bank-keen-watching-gold-loan-amid-falling-prices-raise-collateral-risks-details-605567.html",
+      "source": "Oneindia Malayalam",
       "category": "general",
-      "published_at": "2026-11-23T01:35:54+00:00",
-      "importance": 1,
-      "personal_score": 1.25,
+      "published_at": "2026-11-28T10:30:35+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
       "entities": [
-        "ലോകത്തിന്റെ",
-        "നെറുകയിൽ",
-        "നമ്മുടെ",
-        "മാരുതി",
-        "വേൾഡ്",
-        "വെഹിക്കിൾ",
-        "ഹെറിറ്റേജ്",
-        "പുരസ്",
-        "കാരം",
-        "നേടുന്ന",
-        "ആദ്യ",
-        "ഇന്ത്യൻ"
+        "വില",
+        "കുറയുന്നത്",
+        "പണയ",
+        "സ്വര്",
+        "ണത്തിന്റെ",
+        "മൂല്യം",
+        "കുറയ്ക്കുന്നു",
+        "പരിശോധനയ്ക്ക്",
+        "ആര്",
+        "ബിഐ",
+        "പ്രധാന",
+        "വായ്പാ"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "ea752e6398e03215",
+      "title": "വില കുറഞ്ഞതോടെ സ്വര്‍ണം വാങ്ങാന്‍ ജ്വല്ലറികളില്‍ തിരക്ക്... മുന്നില്‍ ഇന്ത്യയും ചൈനയും!",
+      "summary": "ഇന്ത്യയില്‍ വിലക്കുറവ് മുതലെടുക്കാന്‍ ആഗ്രഹിക്കുന്ന ഉപഭോക്താക്കളും നിക്ഷേപകരും വിപണിയിലേക്ക് എത്തിയപ്പോള്‍ ചൈനയില്‍ ശക്തമായ റീട്ടെയില്‍ വാങ്ങലുകള്‍ പ്രാദേശിക വിപണിയിലെ പ്രീമിയം നിരക്കുകള്‍ ഉയര്‍ന്ന നിലയില്‍ തന്നെ നിലനിര്‍ത്തി.ആരൊക്കെ കൂടെ നിന്നാലും ഇല്ലെങ്കിലും ഡീലിമിറ്റേഷന്‍ ബില്ലിനെ ഇന്ത്യാ സഖ്യം എതിര്‍ക്കും: രാഹുല്‍ ഗാന്ധിയുഎസിലെ പണപ്പെരുപ്പ നിരക്ക് സംബന്ധിച്ച കണക്കുകള്‍ പുറത്തുവന്നതോടെ ഫെഡറല്‍ റിസര്‍വ് പലിശ നിരക്കുകള്‍ ഉയര്‍ത്തുമെന്ന പ്രതീക്ഷ ശക്തമായി. വിലയിലുണ്ടായ ഈ ഇടിവ്, ഉപഭോക്താക്കള്‍ക്കിടയില്‍ ആഭരണങ്ങള്‍ വാങ്ങുന്ന പ്രവണത വര്‍ധിപ്പിക്കാനും നിക്ഷേപകര്‍ക്കിടയില്‍ സ്വര്‍ണ നാണയങ്ങള്‍ക്കും ബാറുകള്‍ക്കുമുള്ള ഡിമാന്‍ഡ് ഉയര്‍ത്താനും കാരണമായി, എന്ന് ഗുജറാത്ത് ആസ്ഥാനമായുള്ള അമ്രപാലി ഗ്രൂപ്പ് എന്ന സ്വര്‍ണ വ്യാപാര സ്ഥാപനത്തിന്റെ ചീഫ് എക്‌സിക്യൂട്ടീവ് ചിരാഗ് താക്കര്‍ പറഞ്ഞു.കുന്നോളം പണം കൈയിലെത്തും.. ഒപ്പം ഇട്ടുമൂടാനുള്ള പൊന്നും; 2027 ഈ രാശിക്കാരുടെ ഭാഗ്യവര്‍ഷം15% ഇറക്കുമതി തീരുവയും 3% വില്‍പ്പന നികുതിയും ഉള്‍പ്പെടെയുള്ള ഔദ്യോഗിക ആഭ്യന്തര വിലയ്ക്ക് മുകളില്‍, ഈ ആഴ്ച ഡീലര്‍മാര്‍ ഔണ്‍സിന് 19 ഡോളര്‍ വരെ പ്രീമിയം ഈടാക്കി. ഇതോടെ ജ്വല്ലറികള്‍ തങ്ങളുടെ സ്റ്റോക്കുകള്‍ വീണ്ടും നിറയ്ക്കാന്‍ തുടങ്ങിയെന്ന് മുംബൈയിലെ ബുള്ളിയന്‍ ഡീലര്‍ പറഞ്ഞു.ചൈനയില്‍, ആഗോള മാനദണ്ഡ വിലയേക്കാള്‍ ഔണ്‍സിന് 9 ഡോളര്‍ അധികം നല്‍കിയാണ് സ്വര്‍ണ വ്യാപാരം നടന്നത്.",
+      "url": "https://malayalam.oneindia.com/news/india/gold-buying-gold-demand-revives-in-india-china-after-yellow-metal-price-down-sharply-details-605531.html",
+      "source": "Oneindia Malayalam News",
+      "category": "general",
+      "published_at": "2026-11-28T04:46:19+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
+      "entities": [
+        "വില",
+        "കുറഞ്ഞതോടെ",
+        "സ്വര്",
+        "വാങ്ങാന്",
+        "ജ്വല്ലറികളില്",
+        "തിരക്ക്",
+        "മുന്നില്",
+        "ഇന്ത്യയും",
+        "ചൈനയും",
+        "ജ്വല്ലറികള്",
+        "തങ്ങളുടെ",
+        "സ്റ്റോക്കുകള്"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "fa662e9b8dcccd8d",
+      "title": "KERALA GOLDRATE : കുതിപ്പിന് വീണ്ടും ഇടവേളയിട്ട് പൊന്ന് ; പവന് 400 രൂപ കുറഞ്ഞു - News18 Malayalam",
+      "summary": "KERALA GOLDRATE : കുതിപ്പിന് വീണ്ടും ഇടവേളയിട്ട് പൊന്ന് ; പവന് 400 രൂപ കുറഞ്ഞു News18 Malayalam",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaThLSlE3R3RzVUpRXzNCV2JTSGVyZ09CTHFGR19CMVZnaGhaaGpQZTRHekE2VVhEbEgxV2ZJUThMOTFIY04tUUpqbjlTQ2Eyc3Jvcnpsc291ZFY3NmFoMUVtZXo1cVFZZjZrOXZLcUZRVFFYLThNU05NN0F3bFhVRW5NdlExWGdSbERHRkdoekd6dzVCTjctMWdfMk1ocklSeG1XNGtQYzR4QVFVT0pGc3V5RnJWaGNQOUVn?oc=5",
+      "source": "News18 Malayalam",
+      "category": "general",
+      "published_at": "2026-11-28T05:35:12+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
+      "entities": [
+        "കുതിപ്പിന്",
+        "വീണ്ടും",
+        "ഇടവേളയിട്ട്",
+        "പൊന്ന്",
+        "പവന്",
+        "രൂപ",
+        "കുറഞ്ഞു",
+        "KERALA GOLDRATE",
+        "News18 Malayalam KERALA GOLDRATE",
+        "News18 Malayalam"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "6bf12c33000dc5e9",
+      "title": "Kerala Lottery Result: പൂജ ബംപർ ഭാഗ്യക്കുറി; ഒന്നാം സമ്മാനമായ 12 കോടി നേടിയ ഭാഗ്യശാലിയെ അറിയാം - News18 Malayalam",
+      "summary": "Kerala Lottery Result: പൂജ ബംപർ ഭാഗ്യക്കുറി; ഒന്നാം സമ്മാനമായ 12 കോടി നേടിയ ഭാഗ്യശാലിയെ അറിയാം News18 Malayalam",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDJaeWtRNF9Uejg2U24tU3JQdHhoRUk0NzhPSk1YbU8wb01UOGZOclBXZUpVT2JkSzk2MVRkZ2ZwNTJHN25FM1dtdmpCN1ltVWR4OExVeWF6UTRzWEhnZUxPTEphQmd5My1tNk9pT1NPaVBpS2FrZ1ZYSmlwb202MTRoeU1RZTVBaXFUUjlIel8xRUZidVBvU3J2RUVUUVl1Wlp6czRfd3BYMjlVN2wwbFlFM0Ntd1N4YjUxQTI5MlJWNGV1elRuUWRVZFFMdlhW?oc=5",
+      "source": "News18 Malayalam",
+      "category": "general",
+      "published_at": "2026-11-28T10:36:34+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
+      "entities": [
+        "പൂജ",
+        "ബംപർ",
+        "ഭാഗ്യക്കുറി",
+        "ഒന്നാം",
+        "സമ്മാനമായ",
+        "കോടി",
+        "നേടിയ",
+        "ഭാഗ്യശാലിയെ",
+        "അറിയാം",
+        "Kerala Lottery Result",
+        "News18 Malayalam Kerala Lottery",
+        "Result"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "827e228d904beb1e",
+      "title": "സുവർണ കേരളം ലോട്ടറി നറുക്കെടുപ്പ് ഫലം: RK 661942 എന്ന നമ്പരിന് ഒന്നാം സമ്മാനം 1 കോടി രൂപ | Suvarna Keralam Lottery Results - Manorama Online",
+      "summary": "സുവർണ കേരളം ലോട്ടറി നറുക്കെടുപ്പ് ഫലം: RK 661942 എന്ന നമ്പരിന് ഒന്നാം സമ്മാനം 1 കോടി രൂപ | Suvarna Keralam Lottery Results Manorama Online",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTldlOFktOEFwUEI2cUM1a2duQS15UkxjMEhMdi1TZkNoODFMVExseng4eXoyODI1T0hBWGllVGdaTHJDNmtGNW1TZ1VDa0VOd0t3eTdOYnB1SzNPaDdpU3J1WFlMMFRuSGxRY1gzZ19UQ1hJbGV3MWpTamgwSF8tTTEtU1hrdy1NY1VBTXFRTG1ULUdFSDZ0dW9WVGw3UThWTjlsV3NhZTlMR0hpaHlKN2JQVjNuSXFSa0hGT0xiOFd0QWd5dzlnX2twa0ExYi0zQXo5NHYtUXIyLWc2V1p2cnhwOWlFYWlmdWpQOW9XakZnZG5GdkhWd3NR?oc=5",
+      "source": "Manorama Online",
+      "category": "general",
+      "published_at": "2026-11-27T09:36:07+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
+      "entities": [
+        "സുവർണ",
+        "കേരളം",
+        "ലോട്ടറി",
+        "നറുക്കെടുപ്പ്",
+        "ഫലം",
+        "എന്ന",
+        "നമ്പരിന്",
+        "ഒന്നാം",
+        "സമ്മാനം",
+        "കോടി",
+        "രൂപ",
+        "Suvarna Keralam Lottery Results"
       ],
       "summary_method": "rss_fallback"
     },
@@ -1010,54 +1020,27 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "5aef00a0fd76b905",
-      "title": "കുട്ടികളുടെ ശബ്ദം കേൾക്കാം, അവകാശങ്ങൾ സംരക്ഷിക്കാം; ഇന്ന് ലോക ശിശുദിനം | World Children's Day - Times Kerala",
-      "summary": "കുട്ടികളുടെ ശബ്ദം കേൾക്കാം, അവകാശങ്ങൾ സംരക്ഷിക്കാം; ഇന്ന് ലോക ശിശുദിനം | World Children's Day Times Kerala",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aZlJjcXZCOER6TUhIejdicDdJLUNUT2RFNll5NW1qZ0JaemJNano0N1JQN1U4TkliQWFCbUxXQjBqV0d6T0RCRG1BV05QYWtmQjk5WTVQTlhoWFNmcWtz?oc=5",
-      "source": "Times Kerala",
+      "id": "a7f992ec0de6e113",
+      "title": "ഇക്കണോമിക് ടൈംസ് വേൾഡ് ലീഡേഴ്സ് ഫോറം 2026-ൽ നടത്തിയ പ്രസംഗത്തിന്റെ ദൃശ്യങ്ങൾ പങ്കുവെച്ച് പ്രധാനമന്ത്രി - PM India",
+      "summary": "ഇക്കണോമിക് ടൈംസ് വേൾഡ് ലീഡേഴ്സ് ഫോറം 2026-ൽ നടത്തിയ പ്രസംഗത്തിന്റെ ദൃശ്യങ്ങൾ പങ്കുവെച്ച് പ്രധാനമന്ത്രി PM India",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOM3FTRldVazNJQmlHV3YtQUZqbDVOeHMwVDlEa19vR0lGVDZoUEgtZlVQNGZSc3BxY0tXdkUxRm9PaTNCa2NRTGtfcjltTnR1SFk5NzdJZVNqU1RFd0o2YUVMaDJBTExvTVdNS0xjdlF3SjhWSS0wRmctbmRCSDhrRkJyS2FkYlBPaUgxUXhfdjNMbVc3NWtYTU1VV2ZUdUdWSW5RSk1rcndHNHFNVVRLbjA2ZzUwbVlIYTNhNEx2bzdMY0ZMTEtRWEpNRHBBNFM4SzFTQmNuaGZpOVUxbkpXalY1Rks0aFZoRkJ4Y05CbHZFMmVfRWUtbVFRYlY5MklaVFVpbU9uMTVhVm53WVBiN1VrbEdZUUF1dGRYc2hwVTRrVE15NkZFaEdvRF9KdUFHS09PeU1nb3BqSm8tS2V1aUlkSjlPVEJtWVlVR3F0a1NrSnhJeGVMaHF3?oc=5",
+      "source": "PM India",
       "category": "general",
-      "published_at": "2026-11-20T02:50:12+00:00",
+      "published_at": "2026-08-21T07:00:00+00:00",
       "importance": 1,
       "personal_score": 1.25,
       "entities": [
-        "കുട്ടികളുടെ",
-        "ശബ്ദം",
-        "കേൾക്കാം",
-        "അവകാശങ്ങൾ",
-        "സംരക്ഷിക്കാം",
-        "ഇന്ന്",
-        "ലോക",
-        "ശിശുദിനം",
-        "World Children",
-        "Day",
-        "Times Kerala",
-        "Day Times Kerala"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "a4d506c6a56f3756",
-      "title": "ഇന്ന് ലോക സിഒപിഡി ദിനം; ശ്വാസകോശ രോഗം നേരത്തേ തിരിച്ചറിയാം, ചികിത്സ വൈകിക്കരുത് | World COPD Day - Times Kerala",
-      "summary": "ഇന്ന് ലോക സിഒപിഡി ദിനം; ശ്വാസകോശ രോഗം നേരത്തേ തിരിച്ചറിയാം, ചികിത്സ വൈകിക്കരുത് | World COPD Day Times Kerala",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBERFBFRlYtcXBqZ3NjUGtHdS1MbmNObGxXT0tTY3RZdW5OSWE2a3piTVhhVnBVbkZJbXNtNGhkUFd0bnZDMWxrNzJLOW5UV096TVZ3NHdvcW0?oc=5",
-      "source": "Times Kerala",
-      "category": "general",
-      "published_at": "2026-11-18T08:00:00+00:00",
-      "importance": 1,
-      "personal_score": 1.25,
-      "entities": [
-        "ഇന്ന്",
-        "ലോക",
-        "സിഒപിഡി",
-        "ദിനം",
-        "ശ്വാസകോശ",
-        "രോഗം",
-        "നേരത്തേ",
-        "തിരിച്ചറിയാം",
-        "ചികിത്സ",
-        "വൈകിക്കരുത്",
-        "World COPD Day",
-        "Times Kerala"
+        "ഇക്കണോമിക്",
+        "ടൈംസ്",
+        "വേൾഡ്",
+        "ലീഡേഴ്സ്",
+        "ഫോറം",
+        "നടത്തിയ",
+        "പ്രസംഗത്തിന്റെ",
+        "ദൃശ്യങ്ങൾ",
+        "പങ്കുവെച്ച്",
+        "പ്രധാനമന്ത്രി",
+        "PM India"
       ],
       "summary_method": "rss_fallback"
     },
@@ -1164,22 +1147,21 @@
   ],
   "tech": [
     {
-      "id": "e3564fc94aa13dea",
-      "title": "On what legal basis has government blocked a Pakistani series on Netflix? | Explained",
-      "summary": "The story so far: The Pakistani series Jo Bachay Hain Sang Samait Lo, starring Fawad Khan, Hania Aamir, Mahira Khan, Sanam Saeed and Ahad Raza Mir, has become the target of an online furore. The show, which is marketed as Pakistan’s first Netflix original, has drawn ire from the All Indian Cine Workers Association (AICWA) and the Federation of Western India Cine Employees (FWICE), who seek a continuing ban on all Pakistani content in the aftermath of the 2025 Pahalgam terrorist attack and the ensuing conflict between Pakistan and India. The Ministry of Information and Broadcasting has told Netflix to avoid publishing Pakistani content. Shortly after the April 22, 2025 Pahalgam attack, which resulted in the deaths of 25 Indians and one Nepalese citizen, the Ministry of Information and Broadcasting on May 8 ordered all streaming platforms to pull down Pakistan-origin content, reasoning that the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, prevented streamers from putting out content that “threatens the unity, integrity, defence, security or sovereignty of India, friendly relations with foreign States, or public order.”",
-      "url": "https://www.thehindu.com/news/national/on-what-legal-basis-has-government-blocked-a-pakistani-series-on-netflix-explained/article71749245.ece",
+      "id": "a1d1c34e8f7d3594",
+      "title": "Why the Supreme Court wants red warning labels on unhealthy packaged foods | Explained",
+      "summary": "THE STORY SO FAR: Packaged food products high in sugar, saturated fat or salt could soon carry prominent red warning labels on the front of their packs, alerting consumers to their nutritional content. The Supreme Court, earlier this week, directed the Food Safety and Standards Authority of India (FSSAI) to introduce a single-phase front-of-pack nutrition labelling (FoPNL) regime and gave the regulator four months to finalise the draft regulations. The Court said that concerns relating to health and informed food choices cannot be left pending indefinitely while the regulator continues to deliberate. India has been debating how nutritional information should be displayed on packaged food products for several years.",
+      "url": "https://www.thehindu.com/sci-tech/health/why-the-supreme-court-wants-red-warning-labels-on-unhealthy-packaged-foods-explained/article71753487.ece",
       "source": "The Hindu Science and Technology",
       "category": "tech",
-      "published_at": "2026-11-27T05:40:24+00:00",
+      "published_at": "2026-11-28T05:42:18+00:00",
       "importance": 10,
       "personal_score": 10.0,
       "entities": [
-        "Pakistani",
-        "Netflix",
-        "Explained Jo Bachay Hain",
-        "Sang Samait Lo",
-        "Pakistani-origin",
-        "Indian"
+        "Why",
+        "Supreme Court",
+        "Explained The Supreme Court",
+        "FSSAI",
+        "FoPNL"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
@@ -1210,72 +1192,42 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "a1d1c34e8f7d3594",
-      "title": "Why the Supreme Court wants red warning labels on unhealthy packaged foods | Explained",
-      "summary": "THE STORY SO FAR: Packaged food products high in sugar, saturated fat or salt could soon carry prominent red warning labels on the front of their packs, alerting consumers to their nutritional content. The Supreme Court, earlier this week, directed the Food Safety and Standards Authority of India (FSSAI) to introduce a single-phase front-of-pack nutrition labelling (FoPNL) regime and gave the regulator four months to finalise the draft regulations. The Court said that concerns relating to health and informed food choices cannot be left pending indefinitely while the regulator continues to deliberate. India has been debating how nutritional information should be displayed on packaged food products for several years.",
-      "url": "https://www.thehindu.com/sci-tech/health/why-the-supreme-court-wants-red-warning-labels-on-unhealthy-packaged-foods-explained/article71753487.ece",
+      "id": "e3564fc94aa13dea",
+      "title": "On what legal basis has government blocked a Pakistani series on Netflix? | Explained",
+      "summary": "The story so far: The Pakistani series Jo Bachay Hain Sang Samait Lo, starring Fawad Khan, Hania Aamir, Mahira Khan, Sanam Saeed and Ahad Raza Mir, has become the target of an online furore. The show, which is marketed as Pakistan’s first Netflix original, has drawn ire from the All Indian Cine Workers Association (AICWA) and the Federation of Western India Cine Employees (FWICE), who seek a continuing ban on all Pakistani content in the aftermath of the 2025 Pahalgam terrorist attack and the ensuing conflict between Pakistan and India. The Ministry of Information and Broadcasting has told Netflix to avoid publishing Pakistani content. Shortly after the April 22, 2025 Pahalgam attack, which resulted in the deaths of 25 Indians and one Nepalese citizen, the Ministry of Information and Broadcasting on May 8 ordered all streaming platforms to pull down Pakistan-origin content, reasoning that the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, prevented streamers from putting out content that “threatens the unity, integrity, defence, security or sovereignty of India, friendly relations with foreign States, or public order.”",
+      "url": "https://www.thehindu.com/news/national/on-what-legal-basis-has-government-blocked-a-pakistani-series-on-netflix-explained/article71749245.ece",
       "source": "The Hindu Science and Technology",
       "category": "tech",
-      "published_at": "2026-11-28T05:42:18+00:00",
+      "published_at": "2026-11-27T05:40:24+00:00",
       "importance": 10,
       "personal_score": 10.0,
       "entities": [
-        "Why",
-        "Supreme Court",
-        "Explained The Supreme Court",
-        "FSSAI",
-        "FoPNL"
+        "Pakistani",
+        "Netflix",
+        "Explained Jo Bachay Hain",
+        "Sang Samait Lo",
+        "Pakistani-origin",
+        "Indian"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "9af7c888789850bd",
-      "title": "Software giant SAP confirms cyber incident amid reports of source code breach - The Record from Recorded Future News",
-      "summary": "Software giant SAP confirms cyber incident amid reports of source code breach The Record from Recorded Future News",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5UGViQ0RSR2xxVGZ0eXVrMFgzSVhDM0hsNjZ2RHljU2VhMXhGZGpvWmc0TTRBRTdYYjhySDVxQkluU21wcVhwOEFqTndSa1ZGdGFTTVp3eVVvS3ptbE9USG9ZaTA?oc=5",
-      "source": "The Record from Recorded Future News",
+      "id": "5ac3aa7c258e664b",
+      "title": "Microsoft warns of AI-powered ‘attack factories’ as vulnerability reports surge ninefold - Ynetnews",
+      "summary": "Microsoft warns of AI-powered ‘attack factories’ as vulnerability reports surge ninefold Ynetnews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmaUV5ZEFsamJIM3BDeXVCQXJ4OXp1cXhmWXRnLXMtN3NMYUFlSEdXaTMya1l4THdfZDNpNk9scGRBQXJFVk91dW1IcUZSOFhhekNPWEZfSk4wa3lXU1VmWW13UWpCWi15ZnlGS0Rn?oc=5",
+      "source": "Ynetnews",
       "category": "tech",
-      "published_at": "2026-11-27T13:23:33+00:00",
+      "published_at": "2026-11-28T17:52:01+00:00",
       "importance": 10,
       "personal_score": 10.0,
       "entities": [
-        "Software",
-        "SAP",
-        "The Record",
-        "Recorded Future News Software",
-        "Recorded Future News"
+        "Microsoft",
+        "AI-powered",
+        "Ynetnews Microsoft",
+        "Ynetnews"
       ],
       "summary_method": "rss_fallback"
-    },
-    {
-      "id": "05d3400350563527",
-      "title": "Spain strengthens election cybersecurity amid foreign interference threats - Beinsure",
-      "summary": "Spain strengthens election cybersecurity amid foreign interference threats Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2lVdUxLemJXYTZBdHVucmpHT3I1VUZKc0dhbFlSMkxmMnBmd2pESmJkTG9LdHRmazJSQUpXTFJWMml2MU51TFJ0NGlhQW5RZ0pNZ1o1QlZ3SGhnZko3UEc4b3lBMkxpM1pra0JjNlBQNGtVdnlONWk2QVY1cERFRmc2dXl3VWpOWmNpZTBUNXd4Zjg0YlZwdm9ueXZKSVlOT2dR?oc=5",
-      "source": "Beinsure",
-      "category": "tech",
-      "published_at": "2026-11-28T12:19:50+00:00",
-      "importance": 9,
-      "personal_score": 9.0,
-      "entities": [
-        "Spain",
-        "Beinsure Spain",
-        "Beinsure"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "8a6f0cae4370b7ba",
-      "title": "The changing scents of a warming world",
-      "summary": "In the 1980s, the Japanese popularised “shinrin-yoku” (forest bathing), which involved a quiet retreat into forests to soak in the air and listen to the life around you. More recently, the Forest Department of Uttarakhand has set up a forest healing centre near Ranikhet, where visitors are encouraged to leave their phones behind and absorb their natural surroundings. Be it in a forest or among the flowers in a garden, the air is enriched in volatile organic compounds (VOCs). Conifers such as cedars and pines are prodigious producers of VOCs, as are sal (‘shisham’ in Hindi; ‘chichamaram’ in Tamil) and the curry leaf tree (‘karivepillai’ in Tamil).",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece",
-      "source": "The Hindu Science and Technology",
-      "category": "tech",
-      "published_at": "2026-11-28T07:17:35+00:00",
-      "importance": 9,
-      "personal_score": 9.0,
-      "entities": [],
-      "summary_method": "tfidf_extractive_full_article"
     },
     {
       "id": "24022644f262df64",
@@ -1331,80 +1283,21 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "d423a334bb38914b",
-      "title": "NIT Warangal hosts international conference on cybersecurity - The Hans India",
-      "summary": "NIT Warangal hosts international conference on cybersecurity The Hans India",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRUxCblZjMHo1el9oSlk0eFFjMWVUaGpwYWVwdnVHVmFRQnJqLV9lTzBGbk91Q05GN0czeWJ3V1F0aFlXUjRQMnFPNlVaV3lVY1R3VVRqUXBPZUJ0VDY0aGpJUUFCX2drdU9uZS1CN1h5VGkyQ3BmTGFWNW9PaTZjMEc0blA4enI4cHh3aHZVT2ttLVU3ZjNLLXgxdTZjLVBsdXpGUG1oREwycHpad1U0SlM2VjNaYUhHRFHSAb8BQVVfeXFMTTdNemJhR2haczljVERaUjlMSUZzM2MwQzVKc1FQMjRzNjhmWFVnMVY3RFRwSFRBajJpOGltQzk0cGhaeTlzaWxNY1RaM3hBS2hpNVBDUXNyOEFzMGZIemxIQVEwQWtvbE5JWTVvT2dxYzdWYVVSaENpcElMNE13SVRRb0tral9uRG5rTVJzbUp5TTNSV2t5YVo0VnhNOEowYkdwbnFLY1lGWGRZX0FiMlpfZE1rYzhOeTVMY0tsNHM?oc=5",
-      "source": "The Hans India",
+      "id": "5267244926fb9b32",
+      "title": "Preinstalled Keenadu malware turns up on 220,000+ Android devices - Help Net Security",
+      "summary": "Preinstalled Keenadu malware turns up on 220,000+ Android devices Help Net Security",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY2cxaFpLaEtwWmZubFU3MFRqV3BoUXRQeV8zNkFOM3RzRGo5TGdHeGswUjlOeFJpRURZcVU2OHFOcC1VSnY0X253dUJ2bEtfYlZ3ZWxDV0txVVFfaVFnZ2ZrVEJWclQ4bWVGVC1OdVB2MkoySHBWRGo0Wm1RUmtYTQ?oc=5",
+      "source": "Help Net Security",
       "category": "tech",
-      "published_at": "2026-11-26T22:27:49+00:00",
+      "published_at": "2026-11-26T12:57:58+00:00",
       "importance": 8,
       "personal_score": 8.0,
       "entities": [
-        "NIT Warangal",
-        "The Hans India NIT",
-        "Warangal",
-        "The Hans India"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "56f24c6d97597c11",
-      "title": "What do lemurs and opera singers share?",
-      "summary": "“It’s the kind of fine-tuned coordination between voice and body that we usually associate with trained human singers, not with a lemur singing from the forest canopy.” This method is called vocal tract tuning (formant or resonance tuning), and it is the deliberate adjustment of the vocal tract’s shape via the jaw, tongue, lips, larynx, and pharynx to align its resonant frequencies with the sound harmonics produced by the vocal folds. The things we did today are the same trick that 70 million years ago, these lemurs were doing.” Humans and indris last shared a common ancestor approximately 74 million years ago, meaning the similarities in vocal production between the two species are likely the result of convergent evolution, the same solution arrived at independently across deep evolutionary time. Dr Chiara De Gregorio “I think it’s interesting also because we always wish that when we find something as interesting happening to these lemurs, and that can reach a big part of the population, it’s also a way to raise awareness of the species because it’s a threatened species. The things we did today are the same trick that 70 million years ago, these lemurs were doing.” Groundwork during research is something that you really need to try at least once in your life.",
-      "url": "https://www.thehindu.com/children/what-do-lemurs-and-opera-singers-share/article71689211.ece",
-      "source": "The Hindu Science",
-      "category": "tech",
-      "published_at": "2026-11-24T12:16:37+00:00",
-      "importance": 8,
-      "personal_score": 8.0,
-      "entities": [
-        "What",
-        "Recently",
-        "Dr Chiara De Gregorio",
-        "University",
-        "Warwick"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "ead6e1211f69eec8",
-      "title": "Cybersecurity's Customer Risk Extends Beyond the Data Breach - CX Today",
-      "summary": "Cybersecurity's Customer Risk Extends Beyond the Data Breach CX Today",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZXNfQkhhamlCelpIOUxTZU8wX0ZnMHdrUGN0VGFWSDZMblZNNGlYUTVPeTY2LTloM3l4a2k0UlJraHA2TzlTbEMxNy1HdnVkcFBiZ0t6N0lpLWZuOVdyUmU2R2JkOERtbnRKMUhDa3NpYnNKYzBaeU9iTjZJakxXLWNMaVNoZw?oc=5",
-      "source": "CX Today",
-      "category": "tech",
-      "published_at": "2026-11-28T12:03:31+00:00",
-      "importance": 8,
-      "personal_score": 8.0,
-      "entities": [
-        "Cybersecurity",
-        "Customer Risk Extends Beyond",
-        "Data Breach",
-        "CX Today Cybersecurity",
-        "Data Breach CX Today"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "d6ba21c8b31c0338",
-      "title": "Wave of Cyberattacks Hits Key US, European Systems; OpenAI Says Cybersecurity Market Far Bigger Than AI Coding - BigGo Finance",
-      "summary": "Wave of Cyberattacks Hits Key US, European Systems; OpenAI Says Cybersecurity Market Far Bigger Than AI Coding BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBETFVzbWxKcWlJOVNxd3RVckh2SjFDUmFtR0pEQ1lFWnhZLWg0Wno4WHFZUjVqb3ZDT0dBOGlzaGlvSnB0NllxanFXQ0NNZXl0ckpSaVJpeG1pOFdBVUhMMVdvZjEtd0lpT0htSHlKOFd4Y1dOVFE?oc=5",
-      "source": "BigGo Finance",
-      "category": "tech",
-      "published_at": "2026-11-28T03:05:00+00:00",
-      "importance": 8,
-      "personal_score": 8.0,
-      "entities": [
-        "Wave",
-        "Cyberattacks Hits Key US",
-        "European Systems",
-        "OpenAI Says Cybersecurity Market",
-        "Far Bigger Than AI",
-        "Coding",
-        "BigGo Finance Wave",
-        "Coding BigGo Finance"
+        "Preinstalled Keenadu",
+        "Android",
+        "Help Net Security Preinstalled",
+        "Keenadu",
+        "Help Net Security"
       ],
       "summary_method": "rss_fallback"
     },
@@ -1429,6 +1322,60 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
+      "id": "56f24c6d97597c11",
+      "title": "What do lemurs and opera singers share?",
+      "summary": "“It’s the kind of fine-tuned coordination between voice and body that we usually associate with trained human singers, not with a lemur singing from the forest canopy.” This method is called vocal tract tuning (formant or resonance tuning), and it is the deliberate adjustment of the vocal tract’s shape via the jaw, tongue, lips, larynx, and pharynx to align its resonant frequencies with the sound harmonics produced by the vocal folds. The things we did today are the same trick that 70 million years ago, these lemurs were doing.” Humans and indris last shared a common ancestor approximately 74 million years ago, meaning the similarities in vocal production between the two species are likely the result of convergent evolution, the same solution arrived at independently across deep evolutionary time. Dr Chiara De Gregorio “I think it’s interesting also because we always wish that when we find something as interesting happening to these lemurs, and that can reach a big part of the population, it’s also a way to raise awareness of the species because it’s a threatened species. The things we did today are the same trick that 70 million years ago, these lemurs were doing.” Groundwork during research is something that you really need to try at least once in your life.",
+      "url": "https://www.thehindu.com/children/what-do-lemurs-and-opera-singers-share/article71689211.ece",
+      "source": "The Hindu Science",
+      "category": "tech",
+      "published_at": "2026-11-24T12:16:37+00:00",
+      "importance": 8,
+      "personal_score": 8.0,
+      "entities": [
+        "What",
+        "Recently",
+        "Dr Chiara De Gregorio",
+        "University",
+        "Warwick"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "8a6f0cae4370b7ba",
+      "title": "The changing scents of a warming world",
+      "summary": "In the 1980s, the Japanese popularised “shinrin-yoku” (forest bathing), which involved a quiet retreat into forests to soak in the air and listen to the life around you. More recently, the Forest Department of Uttarakhand has set up a forest healing centre near Ranikhet, where visitors are encouraged to leave their phones behind and absorb their natural surroundings. Be it in a forest or among the flowers in a garden, the air is enriched in volatile organic compounds (VOCs). Conifers such as cedars and pines are prodigious producers of VOCs, as are sal (‘shisham’ in Hindi; ‘chichamaram’ in Tamil) and the curry leaf tree (‘karivepillai’ in Tamil).",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece",
+      "source": "The Hindu Science and Technology",
+      "category": "tech",
+      "published_at": "2026-11-28T07:17:35+00:00",
+      "importance": 8,
+      "personal_score": 8.0,
+      "entities": [],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "d6ba21c8b31c0338",
+      "title": "Wave of Cyberattacks Hits Key US, European Systems; OpenAI Says Cybersecurity Market Far Bigger Than AI Coding - BigGo Finance",
+      "summary": "Wave of Cyberattacks Hits Key US, European Systems; OpenAI Says Cybersecurity Market Far Bigger Than AI Coding BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBETFVzbWxKcWlJOVNxd3RVckh2SjFDUmFtR0pEQ1lFWnhZLWg0Wno4WHFZUjVqb3ZDT0dBOGlzaGlvSnB0NllxanFXQ0NNZXl0ckpSaVJpeG1pOFdBVUhMMVdvZjEtd0lpT0htSHlKOFd4Y1dOVFE?oc=5",
+      "source": "BigGo Finance",
+      "category": "tech",
+      "published_at": "2026-11-28T03:05:00+00:00",
+      "importance": 8,
+      "personal_score": 8.0,
+      "entities": [
+        "Wave",
+        "Cyberattacks Hits Key US",
+        "European Systems",
+        "OpenAI Says Cybersecurity Market",
+        "Far Bigger Than AI",
+        "Coding",
+        "BigGo Finance Wave",
+        "Coding BigGo Finance"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
       "id": "8869e8b49ea2f3fb",
       "title": "CERT-In Flags Five Cybersecurity Vulnerabilities In WhatsApp, Warns Of Data Exposure - Inc42",
       "summary": "CERT-In Flags Five Cybersecurity Vulnerabilities In WhatsApp, Warns Of Data Exposure Inc42",
@@ -1445,25 +1392,6 @@
         "Inc42 CERT-In Flags Five",
         "Cybersecurity Vulnerabilities In WhatsApp",
         "Inc42"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "5267244926fb9b32",
-      "title": "Preinstalled Keenadu malware turns up on 220,000+ Android devices - Help Net Security",
-      "summary": "Preinstalled Keenadu malware turns up on 220,000+ Android devices Help Net Security",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY2cxaFpLaEtwWmZubFU3MFRqV3BoUXRQeV8zNkFOM3RzRGo5TGdHeGswUjlOeFJpRURZcVU2OHFOcC1VSnY0X253dUJ2bEtfYlZ3ZWxDV0txVVFfaVFnZ2ZrVEJWclQ4bWVGVC1OdVB2MkoySHBWRGo0Wm1RUmtYTQ?oc=5",
-      "source": "Help Net Security",
-      "category": "tech",
-      "published_at": "2026-11-26T12:57:58+00:00",
-      "importance": 8,
-      "personal_score": 8.0,
-      "entities": [
-        "Preinstalled Keenadu",
-        "Android",
-        "Help Net Security Preinstalled",
-        "Keenadu",
-        "Help Net Security"
       ],
       "summary_method": "rss_fallback"
     },
@@ -1485,19 +1413,25 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "bd9515235e681d58",
-      "title": "What is open-source AI? A software engineering researcher explains - The Conversation",
-      "summary": "What is open-source AI? A software engineering researcher explains The Conversation",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM3Y4U2t5T2I0cDVaYzM1eHBxZ2RHZVV5SzR3bHR0WkFPLXFzMWRDSW40TW4tdEJ0S3BwVkkxVkZsMko1RTd0NTVsRlJmVjZOaDluS3UtVV9TRG82ZVNUQkhNT3RCTF9vUFhIaEozMXhPNGhjb3QyX0p1bGhobXlONEZXYkdXdkZnN1hXZUprMk9vUE54UzlZaWZwOXJLNEpUV3c?oc=5",
-      "source": "The Conversation",
+      "id": "8c32c4a4f12c3589",
+      "title": "LF Energy Research Finds Open Source Software Can Deliver 2-5x Greater Net Value for Grid Operators - Linux Foundation",
+      "summary": "LF Energy Research Finds Open Source Software Can Deliver 2-5x Greater Net Value for Grid Operators Linux Foundation",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM2t2UjRuMnVNZjVwNE5NYXh5d2FhV25nVjRUekdabkluYmk3eGZBV2NnRmFLemJEZ2VlakkydVFQNDRXUmZBbXBCMkM4M0x1bXhCVjRtelA4MEhCekcyeVJ3Wm1vMFZWNFI4LVAwU2d0cDlreGxqU2JvSndVYlFKRFlIMzhIUjNsYkswM25BOUZWdFNrUEtBYTllbFB6cnlodWZKZVllSkxZWmgzNDI1cDgxTzN1TXRLZkZIOW15bDdCcmt0UDlncU9iQXFLSHJuRjI40gHjAUFVX3lxTE5ZTE4xVFBMTGkzT1BYQ0ZqOFJneF9JaUJOOGJfckpEbVdXU2ZWTDBkV19sZkkwXzFVeXVTc3JTX0l3aElhdVRQOWU4ZVBwMzF2RzBlOVRxUWItZTRIT3ZqZW15cHFRWVhZMGhla2x1QllLcVFIWkxLZXl4SW9PZjlpYjNNV2ZDa3RQaFBTdU5idzBUQnlTNHR5UUhNeHoyRmd1azBzYWFuTV9kd19VSm1XV04yVFVpTVNhOWY3VjdETmJrUEZjT1l4ajNhaV81M1hUTDBJRmZWNGlTZFEtSURHamVN?oc=5",
+      "source": "Linux Foundation",
       "category": "tech",
-      "published_at": "2026-07-23T07:00:00+00:00",
+      "published_at": "2026-09-15T07:00:00+00:00",
       "importance": 8,
       "personal_score": 8.0,
       "entities": [
-        "What",
-        "The Conversation What",
-        "The Conversation"
+        "LF Energy Research Finds",
+        "Open Source Software Can",
+        "Deliver",
+        "Greater Net Value",
+        "Grid Operators",
+        "Linux Foundation LF Energy",
+        "Research Finds Open Source",
+        "Software Can Deliver",
+        "Grid Operators Linux Foundation"
       ],
       "summary_method": "rss_fallback"
     },
@@ -1556,19 +1490,21 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "0ff77be5777ddd89",
-      "title": "Gartner warns cheaper AI tokens may not cut enterprise bills - TechGig",
-      "summary": "Gartner warns cheaper AI tokens may not cut enterprise bills TechGig",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWk51bXVQNEFwT3dhaTBOVW82dmJvY3VrcXREd3RjQ2E2Qndmdk42STRBTW5Tc1BFRlB1LTZURWZCWUdJWWh3T0hRRGtJUjdFSlIxSDVmU1N4YkFaOXdRZGJnSFRxYzhtTGRoZjlaU01xSE5BQTVTRkNsU1Fqa3l6UEROaHhNLXM0SWFEYmJVRXpmR2dwNklDb21mWXN0aXM?oc=5",
-      "source": "TechGig",
+      "id": "1a25f00c7af354a3",
+      "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than standard model, runs up to 54% faster than llama.cpp - Tom's Hardware",
+      "summary": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than standard model, runs up to 54% faster than llama.cpp Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNdTRaOWlVMWExNUNmbG5PWFowU0JxZzM0ZGFMOTM0MFgwcjgyczd5clZCc1ZaSTJjVG1kRGNKRGlOSTFLZHVySGlnamNyTnVzNU1NQ25OTlVLalBfWWwxVXJ6VGdEZ1RSTXRqNzVaam1obUdTcUhpQU5tUjVFMEFQdll5dVM1eHBIX25xenB0OC00OTd0VGRPOTdqR3R5bWsxRlNyZnNiV2ZHekpnSlFITHRwOVc0eFJVY0FWRkZBV0J6b05saGhuWVg3SXFVc1dMT19JZFVVZzlPSjdDa0w3MHpfNC1pS21ubE1uZTNIMDFIMUtSUWN2eHA1T0F2MmlRVW1pRUNxRlVpRXh4WmdSOS1seThBaHN2bXZzUkNfbGZkdkJPd3RhTUV3LTc0cS1UdFF0UHY1ZFdOVnZ3X1dWMEl0MTFvTXE4SzhhcVVFUlJRX0VxcVBOaGx4SQ?oc=5",
+      "source": "Tom's Hardware",
       "category": "tech",
-      "published_at": "2026-11-27T23:44:49+00:00",
+      "published_at": "2026-11-28T12:00:00+00:00",
       "importance": 7,
       "personal_score": 7.0,
       "entities": [
-        "Gartner",
-        "TechGig Gartner",
-        "TechGig"
+        "Linux",
+        "Qwen3",
+        "Tom",
+        "Hardware AI",
+        "Hardware"
       ],
       "summary_method": "rss_fallback"
     },
@@ -1588,6 +1524,29 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
+      "id": "894df30a0f9d2049",
+      "title": "Government To Set Quality Standards For Cybersecurity Products Sold On GeM | What Changes? - Business Today",
+      "summary": "Government To Set Quality Standards For Cybersecurity Products Sold On GeM | What Changes? Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQzFkaFhYS3J2aUxJdTRyanVnSEs4NjkzeWFCdUVPN0xHTXZ1elFVdm1JcTEyc0dqbEpiOGNYM3VuN2lSZTBpMXVNYnpCMFFQeFhyakFJNWRjTURqYWZGcWc5UUktTUJRVlNDQTVGb0dHYVNaY3FCUm92Tlpja0lvQ0k0V1JTQ3BCLUJMb2Q0QVg4UUxYOTZMQ25NQ3JrYUt4YkF3MnUxdE03aVVBVXdnOUtIelpLN3drbDdtZEVoaE82eVprUnkzeXBCendSbTg1Z0FGNkNubTNITGJTMWo3RjM0dTFvMU0?oc=5",
+      "source": "Business Today",
+      "category": "tech",
+      "published_at": "2026-11-28T09:57:13+00:00",
+      "importance": 7,
+      "personal_score": 7.0,
+      "entities": [
+        "Government To Set Quality",
+        "Standards For Cybersecurity Products",
+        "Sold On GeM",
+        "What Changes",
+        "Business Today Government To",
+        "Set Quality Standards For",
+        "Cybersecurity Products Sold On",
+        "GeM",
+        "Business Today"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
       "id": "8ed41e70d3736847",
       "title": "COP31 and the unmet promises of climate action",
       "summary": "In Antalya, Türkiye, the 31st Conference of the Parties (COP31) to the United Nations Framework Convention on Climate Change (UNFCCC) closed two days behind schedule and without a cover decision after a deadlock over whether the final agreement should name ‘fossil fuels’. But the greater failure was its inability to turn the commitments made at the Baku and Belém talks into working machinery. At current emission levels, the world will exhaust its carbon budget for 1.5 degrees celsius of warming in about four years, according to the Global Carbon Budget 2025. Even if countries deliver on their current Nationally Determined Contributions, the Emissions Gap Report 2026 projected 2.6°C of warming this century.",
@@ -1602,28 +1561,6 @@
         "With"
       ],
       "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "77fd9ecbbdf6ba43",
-      "title": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War - The New York Times",
-      "summary": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORi1McEY4Z0s0WFpoM1JMenFlX1hiejdjbExuMkwyNlI4cWljR0V2V2pkcEV0NDRZYXM4Rzd2TFJjRnBJLW8tcWI5S0ZSX3lUcEpkaWs3X2J0MFpCd3BXZ2FZSm03WGV0WVlOdE8xSDhhR3R1Wk4ySGhaRkRPMk9mdm5XSV85QklC?oc=5",
-      "source": "The New York Times",
-      "category": "tech",
-      "published_at": "2026-11-27T18:01:19+00:00",
-      "importance": 7,
-      "personal_score": 7.0,
-      "entities": [
-        "Russia",
-        "Big Ambitions",
-        "A.I. Are Undercut",
-        "Constraints",
-        "War",
-        "The New York Times",
-        "War The New York",
-        "Times"
-      ],
-      "summary_method": "rss_fallback"
     },
     {
       "id": "03ed6c7f7cfb4b53",
@@ -1644,23 +1581,6 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "253b8ddf81049689",
-      "title": "Hyderabad’s air pollution puts focus on hospitals; doctors call for city-level health database",
-      "summary": "HYDERABAD With Hyderabad recording an Air Quality Index (AQI) of over 300 on Deepavali and many other days recording poor air quality earlier this year, doctors and public health experts have called for a coordinated effort by hospitals to track the health effects of pollution and build a city-level database that can help shape public policy. The issue came into focus during a panel discussion on ‘Impact of Mobility on Air Quality and Public Health’ at Cyberabad Moves, where doctors said that the effects of polluted air went beyond respiratory illnesses and were also linked to cardiovascular problems and strokes. Children face daily exposure Dr Shailaja Tetali of the Public Health Foundation of India said research into school travel patterns showed that around 80 per cent of children lived within two to three kilometres of their schools. Poor road design Orthopaedic surgeon Dr Gurava Reddy of KIMS-Sunshine Hospitals said poorly designed roads and junctions contributed to crashes, pointing to inadequate visibility, obstructed sightlines and sudden turning movements as factors that made roads dangerous.",
-      "url": "https://www.thehindu.com/news/national/telangana/hyderabads-air-pollution-puts-focus-on-hospitals-doctors-call-for-city-level-health-database/article71750758.ece",
-      "source": "The Hindu Science and Technology",
-      "category": "tech",
-      "published_at": "2026-11-27T16:59:10+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "Hyderabad",
-        "Hospitals",
-        "AQI"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
       "id": "0c9afc6837a45275",
       "title": "Sophos CEO links recent IT outages to preemptive cybersecurity hardening - MSSP Alert",
       "summary": "Sophos CEO links recent IT outages to preemptive cybersecurity hardening MSSP Alert",
@@ -1676,32 +1596,6 @@
         "MSSP Alert"
       ],
       "summary_method": "rss_fallback"
-    },
-    {
-      "id": "6c888908779227ae",
-      "title": "യുഎസ്-ഇറാൻ യുദ്ധം എണ്ണയിലും സ്വർണത്തിലും ഒതുങ്ങില്ല; എഐയിലും സ്വാധീനം, അടി കിട്ടിയത് ചാറ്റ്ജിപിടിക്ക്!",
-      "summary": "യുഎസ് പ്രതിരോധ വകുപ്പുമായി പ്രമുഖ ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ് സ്ഥാപനമായ ഓപ്പൺഎഐ സഹകരിച്ച തീരുമാനത്തിന് വലിയ വിമർശനമാണ് നേരിടുന്നത്.ഇത് സാമൂഹിക മാധ്യമങ്ങളിൽ ചർച്ചയാവുകയും ഉപയോക്താക്കൾ കമ്പനിയുടെ തീരുമാനത്തെ ചോദ്യം ചെയ്യുകയും ചെയ്‌തിരുന്നു. പ്രതിരോധ പ്രവർത്തനങ്ങളിൽ എഐ സാങ്കേതികവിദ്യയുടെ പങ്കാളിത്തം പലരിലും ആശങ്കയുണ്ടാക്കി.ചാറ്റ്ജിപിടി ഉപേക്ഷിച്ച് ഉപയോക്താക്കൾനിലവിലെ കണക്കുകൾ അനുസരിച്ച് കഴിഞ്ഞ മാസം അവസാനം വരെ മാത്രം ചാറ്റ്ജിപിടി ആപ്പിന്റെ അൺഇൻസ്‌റ്റാളേഷനുകളിൽ ഗണ്യമായ വർധനവ് രേഖപ്പെടുത്തി. അവർ ക്ലോഡിന്റെ സ്ക്രീൻഷോട്ടിനൊപ്പം ഹൃദയ ചിഹ്നവും പങ്കുവെച്ചത്, ആന്ത്രോപിക്കിന്റെ നിലപാടിനുള്ള പിന്തുണയായി പലരും ഇതിനെ വ്യാഖ്യാനിക്കുന്നുണ്ട്.സാം ആൾട്ട്മാന്റെ മറുപടി ഇങ്ങനെവിമർശനങ്ങൾക്ക് പിന്നാലെ, ഓപ്പൺഎഐ സിഇഒ സാം ആൾട്ട്മാൻ എക്‌സിൽ പ്രതികരണം അറിയിച്ചിട്ടുണ്ട്. ഓപ്പൺഎഐ ഇപ്പോൾ പെന്റഗണുമായുള്ള കരാർ പുതുക്കുകയും തങ്ങളുടെ പോളിസികൾ വ്യക്തമാക്കിയതായും ആൾട്ട്മാൻ പറഞ്ഞു.യുഎസ് പ്രതിരോധ വകുപ്പും എഐ വ്യവസായവും തമ്മിലുള്ള സംഘർഷം ഒഴിവാക്കുക എന്ന ലക്ഷ്യത്തോടെയായിരുന്നു പെട്ടെന്നെടുത്ത ഈ തീരുമാനമെന്നാണ് സാം ആൾട്ട്മാൻ പറഞ്ഞത്.",
-      "url": "https://malayalam.oneindia.com/artificial-intelligence/us-iran-war-will-not-be-limited-to-oil-and-gold-it-will-also-affect-ai-chatgpt-has-been-hit-570905.html",
-      "source": "Oneindia Artificial Intelligence",
-      "category": "tech",
-      "published_at": "2026-03-06T05:26:24+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "യുഎസ്",
-        "ഇറാൻ",
-        "യുദ്ധം",
-        "എണ്ണയിലും",
-        "സ്വർണത്തിലും",
-        "ഒതുങ്ങില്ല",
-        "എഐയിലും",
-        "സ്വാധീനം",
-        "അടി",
-        "കിട്ടിയത്",
-        "ചാറ്റ്ജിപിടിക്ക്",
-        "US Iran"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
     },
     {
       "id": "58e75ec1762ebe27",
@@ -1730,6 +1624,42 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
+      "id": "4017fb5cf2f3b7d2",
+      "title": "GitHub bets on multi-agent software development with Copilot overhaul - InfoWorld",
+      "summary": "GitHub bets on multi-agent software development with Copilot overhaul InfoWorld",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHJqVXdlMjNmeDM5N1dPWjROWGtyVWs3UmRYQ0o5ampyRkVOd0pXZ2tkeVA2NEtxWHYyVEY1b3AzMnFUZW15cnRHUUR6MG8yX1dWcGx2NThJS3J3R2pMcmRDRVYyNDN2cGhfN182NjI0RnJPbTVLU3lBRFhkck0wamtQaGVpRUpKMkJOa2pMUWZ6S1RqNmYzVWFJVjdtOVF6NEltTXJwNGVTZENEOUxzM2dwcUl5cnc?oc=5",
+      "source": "InfoWorld",
+      "category": "tech",
+      "published_at": "2026-10-30T07:00:00+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "GitHub",
+        "Copilot",
+        "InfoWorld GitHub",
+        "InfoWorld"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "b67d0ee40f8c4af0",
+      "title": "Banks risk software duplication as AI cheapens coding - Asian Banking & Finance",
+      "summary": "Banks risk software duplication as AI cheapens coding Asian Banking & Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMUJJekh6MUF0RVp6TnMtcHBRV3Y0anVYTURqdGd1c3I5VHRTYzdTM2VLQnl4WlM0OXBEN3ZwdFZTRnUwWFlHdnd3dzVZdXhKbUl6VEhDckppejhaajczYnBaSmdDc2RCaVN3TU9pcWItamc2eUE1NkZ5dkpuTl9lVUV5VmFkeV85eUhlcVF3b1V0QU11VWc0?oc=5",
+      "source": "Asian Banking & Finance",
+      "category": "tech",
+      "published_at": "2026-11-27T08:54:19+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "Banks",
+        "Asian Banking",
+        "Finance Banks",
+        "Finance"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
       "id": "cf55113a07f2d37b",
       "title": "Banks may use AI coding agents instead of hiring more software developers - bfsi.economictimes.indiatimes.com",
       "summary": "Banks may use AI coding agents instead of hiring more software developers bfsi.economictimes.indiatimes.com",
@@ -1745,20 +1675,149 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "f6c75855a9bfad1f",
-      "title": "Report: John Ternus pushing Craig Federighi to speed up Apple software engineering - 9to5Mac",
-      "summary": "Report: John Ternus pushing Craig Federighi to speed up Apple software engineering 9to5Mac",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb0tFbVh4RWcyMmN1UGhmTldkQnQ1clNEaE5wNHNmSzVUcGxteTluTFdoMlMxRURzWTQ0bEg2NnlVMWJjYm5aV0dOMnZBb3VuM202ZzdQSzZhVmZVb0I4TGJWbDZ3dXZnT0E0UUtReUcxZEttSnd6QzFnQXVJYkVGS05fTzdHY0Z5TVcxNG9yVkVnWkV6dm9GU1FUZm55LTE1SGNCWnR3?oc=5",
-      "source": "9to5Mac",
+      "id": "c76fedc9596db579",
+      "title": "Open-Source Licence Compliance And Software Copyright In India - Legal 500",
+      "summary": "Open-Source Licence Compliance And Software Copyright In India Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQUtveklvaTE0VlB5VE5CUXBWOFNlbmpLczZ5S1YwbEF1d3VpdzFnVjhZaVJ6WWgwSnRhX2ZTSVZoVUFacUhWdmlpdTZESDFkTTdXWDRLZzROSDFKYnlWM0hYd0N5RkJJUkIya01qWjBfbEJGeEZBWW1pd0NtUkliX0pGZTMxY2VQajlQZjN2YWNoeE5Oa3lvZ0Nzc3BLMlJVM1NLR1RQTXlSZmRQa0hmalJycTdURGhUUFd4b05XSUpMbmNrdWpv?oc=5",
+      "source": "Legal 500",
       "category": "tech",
-      "published_at": "2026-11-08T08:00:00+00:00",
+      "published_at": "2026-11-04T21:28:12+00:00",
       "importance": 6,
       "personal_score": 6.0,
       "entities": [
-        "Report",
-        "John Ternus",
-        "Craig Federighi",
-        "Apple"
+        "Open-Source Licence Compliance And",
+        "Software Copyright In India",
+        "Legal"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "bb569ba97d970480",
+      "title": "How AI changed the software development lifecycle in 2026 - People Matters - HR News",
+      "summary": "How AI changed the software development lifecycle in 2026 People Matters - HR News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM0ZvdlR1VkVHMldUdUZTZ2ZaT2VqSEJQSUtYa3FpUF9ReFpjdTdHdU9kdkk1eDJBMk43a0syM0RzZDRDNFVrNXgtLVd3VHBhNW1EVlYzVTVvNlJmekZpYkZ3TkhFVTRmS3M3VG1TTG1NbU82N0NtZkJ2QmNFdHIyWVo2YkMxUTR4emRrcXVaNUl5U2VZaWpVd3l3UWpONnRoOWl0QlRiVVBJblRUN1pmSlZVNzZEcF8ydEd6bnF3?oc=5",
+      "source": "People Matters - HR News",
+      "category": "tech",
+      "published_at": "2026-11-25T03:33:45+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "How AI",
+        "People Matters",
+        "HR News How AI",
+        "HR News"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "f41463e4cdcd04da",
+      "title": "Top 4 Open Source MDM Software - AIMultiple",
+      "summary": "Top 4 Open Source MDM Software AIMultiple",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wV2k1Wl9qYUIxcW1VS3o0S2J0eTdJUFVHOG9aZkRzcVBqaVBmVjRvX3V2YlJpMndWQ0hFNWJmeGtGZVB2ZXFtNHk1am1rVEc4S0s5bk55NVZqM00?oc=5",
+      "source": "AIMultiple",
+      "category": "tech",
+      "published_at": "2026-11-24T08:00:00+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "Top",
+        "Open Source MDM Software",
+        "AIMultiple Top",
+        "AIMultiple"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "700fe238a009e0f6",
+      "title": "The illusion of AI productivity in software development and what to measure instead - CIO",
+      "summary": "The illusion of AI productivity in software development and what to measure instead CIO",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLTZlVXRlRGpiWm1JQW5DUmVYa1R6ZDlZa05vdE9fRFFMT1dyTElkcWdBX2k2MmJwejFOS2tFRGQ4WXBzdW5rU2xPVEZuTzFqYUVJRXVkUlFldHBFM1RGSW1NOEZHd244UWZWNVV6VnlaRXdJX1ZQX085MnRjMmpEODJjblhhbk1HMERvYmhSSzhLaTNsbWduR0RJMENpR1RwYTliQ2tTMWlaM2NBM2NCQ2p6R1lqSElETF9WQjJKRzBNQQ?oc=5",
+      "source": "CIO",
+      "category": "tech",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "CIO The",
+        "CIO"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "45c3d3cce98f711a",
+      "title": "CodeRabbit scales agentic software development and ships 20x more - OpenAI",
+      "summary": "CodeRabbit scales agentic software development and ships 20x more OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YczhZVHM5azFwMHJqTnJfM25LNVo4Mm9lVnhTZS1nWWoyU1hEUnE5OGo0S1cxODlRd2tKTjV5LVdNc0RqVllhMFJRSWs5QzUzR1p3MFNBTWs3alhyZUw3Sg?oc=5",
+      "source": "OpenAI",
+      "category": "tech",
+      "published_at": "2026-11-09T08:00:00+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "CodeRabbit",
+        "OpenAI CodeRabbit",
+        "OpenAI"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "51aef5016590934e",
+      "title": "Guiding Principles on Open Source Software in Official Statistics - UNECE",
+      "summary": "Guiding Principles on Open Source Software in Official Statistics UNECE",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tbGlNY3o4MFU0a3A3Z0daX0hHUVhuMmhIaWJMcUdlS1d0NXFoM3RLMXRRREdBMVpYRXVRS3liSkh2VjM2blNhTjZXR2tGcUxMSGhpWGpPQVQ?oc=5",
+      "source": "UNECE",
+      "category": "tech",
+      "published_at": "2026-11-19T12:00:00+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "Guiding Principles",
+        "Open Source Software",
+        "Official Statistics",
+        "UNECE Guiding Principles",
+        "Official Statistics UNECE"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "536d587b81f44923",
+      "title": "AI Agents Could Drive the Next Open Source Software Revolution - HackerNoon",
+      "summary": "AI Agents Could Drive the Next Open Source Software Revolution HackerNoon",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNk1JTVVnQmI0SXF6MDk3cWlxdEluOGZwSnhFNHBGanFta0VpQk0xc2JIVU1wN0NTRDVkWTFwVFktNWUyNU14MGV2QUU1Q2lnUFBxTVpyTzNiOFgyei1uMmk0ZERmUTgwbVc4RzQtVWYzdllwamxXQjktWUZXWHBaZlozMnZKZVpYWDdtMEp3?oc=5",
+      "source": "HackerNoon",
+      "category": "tech",
+      "published_at": "2026-11-18T10:05:31+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "AI Agents Could Drive",
+        "Next Open Source Software",
+        "Revolution",
+        "HackerNoon AI Agents Could",
+        "Drive",
+        "Revolution HackerNoon"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "0f60e7887adf205c",
+      "title": "Major Banks Back OSERA to Deliver Industry Wide Remediation Standards and Fixes to Secure Open Source Software - Linux Foundation",
+      "summary": "Major Banks Back OSERA to Deliver Industry Wide Remediation Standards and Fixes to Secure Open Source Software Linux Foundation",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ0VmSDI3Znpkd3JOSHpldFNnQmc0RzV0YnBvSGtWVERENUFseFl0SXJlYnRVX3czdk1yUnVXVTRkOWFXRUtfek5yX19oYWhFX3doWGtYR3diZ1JPcXdTTXNzbXhYdG1veDdxUGtTbWplVXowWE84aDVnTURMTWJpN1pIdHdFdmZCY0lHMXkteDNNXzBMeEMwM0F1emdIWGFOU0pmcHNWOWFHZnh5TkwyZXo4Y2ZKRUlHdDdsRkFxSmF3OGFUUFQtc3J5OVVJZjZwQTVBWUpPR0N2TTItRTZrWWV30gHyAUFVX3lxTE5iS3dfM3lzNDdMMG13Nzl5dWhEQmR1LXFqWExNOEwydjEwa1k1WE1Pd3lSUFBPWWZmZkNDNnpWcGYyR2FxRkhMOEZ4Um5DaWIzVGxyMXFwZV96Q1B6UnhOM1JnWkt6dG9YTHZxTVh2X0xVREhjTHI2YXNaeXhfUkRYcGNQZE91dTEzLWRnSU1oLVdiTkNtSGU1SmRVaHJhdm9DSVh2bFVuczZFQkwxOVh6ZUFBUnAySjhRQ3JiT3lnR2o0dDUteWdRd0hxRU03UW9CVVp6Tm0zaTkxOEZzanp2dnpBeXAtdHB5d0d2UThnMHh3?oc=5",
+      "source": "Linux Foundation",
+      "category": "tech",
+      "published_at": "2026-10-07T07:00:00+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "Major Banks Back OSERA",
+        "Deliver Industry Wide Remediation",
+        "Standards",
+        "Fixes",
+        "Secure Open Source Software",
+        "Linux Foundation Major Banks",
+        "Back OSERA",
+        "Linux Foundation"
       ],
       "summary_method": "rss_fallback"
     },
@@ -1780,112 +1839,6 @@
         "Threats",
         "Linux Foundation Linux Foundation",
         "Threats Linux Foundation"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "700fe238a009e0f6",
-      "title": "The illusion of AI productivity in software development and what to measure instead - CIO",
-      "summary": "The illusion of AI productivity in software development and what to measure instead CIO",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLTZlVXRlRGpiWm1JQW5DUmVYa1R6ZDlZa05vdE9fRFFMT1dyTElkcWdBX2k2MmJwejFOS2tFRGQ4WXBzdW5rU2xPVEZuTzFqYUVJRXVkUlFldHBFM1RGSW1NOEZHd244UWZWNVV6VnlaRXdJX1ZQX085MnRjMmpEODJjblhhbk1HMERvYmhSSzhLaTNsbWduR0RJMENpR1RwYTliQ2tTMWlaM2NBM2NCQ2p6R1lqSElETF9WQjJKRzBNQQ?oc=5",
-      "source": "CIO",
-      "category": "tech",
-      "published_at": "2026-11-17T08:00:00+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "CIO The",
-        "CIO"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "c93c520fc1f53c79",
-      "title": "“Software is over”: Bold AI developer takes aim at Adobe with open source clones - Ars Technica",
-      "summary": "“Software is over”: Bold AI developer takes aim at Adobe with open source clones Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbnlQeEF0azJTVURrX1dtX3JUVjFRd0R0Z0t1S0hjQ1ZwSXh0TlhaVnFndEJHbzQtVU1PUFZVbmlzNGlCZmEyMGl6Wnc3NDFsMTdLVFQ0M0R0cHJDeWRGakJFUm93Vjh6ODVxTzR3MTJadGQyYnhXSnVwaUhsTzk1ZzFlVHJqa29rRlRmR3lOZUFWQ2p2Ymt5U3p6Ti1OQW5pclI5d3lycXBUZGYxSk53cWdiNA?oc=5",
-      "source": "Ars Technica",
-      "category": "tech",
-      "published_at": "2026-10-07T07:00:00+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "Software",
-        "Bold AI",
-        "Adobe",
-        "Ars Technica"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "96deb6250794aacf",
-      "title": "Preinstalled Android malware: what businesses need to know - Securelist",
-      "summary": "Preinstalled Android malware: what businesses need to know Securelist",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ01uTEVhZTg3NldiT0dnM1FvSlRQQzl5S0ZyaXRJRUJtNllnaWlFUVlkcUtPQmNrQ3VPaC1lRjNmaDl6ZERQSnJENGRheFpwdWJXa1JTWWZCWVpEeHhRV3BCMWNOVHlOU0JNWGNwTG1FZ09yTXE5QkVCeTV4MDZfV1FsaTByaVZMQU80ekFB?oc=5",
-      "source": "Securelist",
-      "category": "tech",
-      "published_at": "2026-11-25T09:00:35+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "Preinstalled Android",
-        "Securelist Preinstalled Android",
-        "Securelist"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "59c636bf414539ee",
-      "title": "Introducing the Elephant-Goldfish Model plugin: scaling design-driven AI software development - Google Open Source Blog",
-      "summary": "Introducing the Elephant-Goldfish Model plugin: scaling design-driven AI software development Google Open Source Blog",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNEVzQWlUWnd4ekJrMDcxZDZ0TmVRcS1TMmtWbkIwSTJqRnhTcGNRMWExSW1ZR1hPSUxIYkVzbXpzY2t6dDdNLTVmLWp3d201TGZ5bjM4VnZoRFZQalc5VUVsZkM3VHotaEpjcXhHc1J2YVdua25sU3hROXRZSW52R3N3MUlxZDVUT3B0WFRmMlJNcWs?oc=5",
-      "source": "Google Open Source Blog",
-      "category": "tech",
-      "published_at": "2026-10-22T07:00:00+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "Introducing",
-        "Elephant-Goldfish Model",
-        "Google Open Source Blog"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "320252b059a05ea6",
-      "title": "Reimagining Autonomous Software Development with Factory’s AI Agents - Wipro",
-      "summary": "Reimagining Autonomous Software Development with Factory’s AI Agents Wipro",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQejdUa3B1bjYxOWtEeHJGT3B4c2duaG9oVzVVWHdrazdHZ2xxOTBIcTlDTGs0YzZ3UF9Cb01wTVk5SzkxQlYzbmYxeVFIWThMa2x1eHQ2T0tBN004M2pyWXRTMkEwOVFUTzNvZzFWcV9LZzI3U3BHQmVMY1JYSk10SWV2VDdKNlhFcDRxeV93dlZ0QUNFNThNMmFmZjlpX3BXdm5iMmNOZUlkYy11QkdDSzZ3UVVlVXJv?oc=5",
-      "source": "Wipro",
-      "category": "tech",
-      "published_at": "2026-11-16T08:07:37+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "Reimagining Autonomous Software Development",
-        "Factory",
-        "AI Agents",
-        "Wipro Reimagining Autonomous Software",
-        "Development",
-        "AI Agents Wipro"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "4017fb5cf2f3b7d2",
-      "title": "GitHub bets on multi-agent software development with Copilot overhaul - InfoWorld",
-      "summary": "GitHub bets on multi-agent software development with Copilot overhaul InfoWorld",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHJqVXdlMjNmeDM5N1dPWjROWGtyVWs3UmRYQ0o5ampyRkVOd0pXZ2tkeVA2NEtxWHYyVEY1b3AzMnFUZW15cnRHUUR6MG8yX1dWcGx2NThJS3J3R2pMcmRDRVYyNDN2cGhfN182NjI0RnJPbTVLU3lBRFhkck0wamtQaGVpRUpKMkJOa2pMUWZ6S1RqNmYzVWFJVjdtOVF6NEltTXJwNGVTZENEOUxzM2dwcUl5cnc?oc=5",
-      "source": "InfoWorld",
-      "category": "tech",
-      "published_at": "2026-10-30T07:00:00+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "GitHub",
-        "Copilot",
-        "InfoWorld GitHub",
-        "InfoWorld"
       ],
       "summary_method": "rss_fallback"
     },
@@ -1925,56 +1878,97 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "bb569ba97d970480",
-      "title": "How AI changed the software development lifecycle in 2026 - People Matters - HR News",
-      "summary": "How AI changed the software development lifecycle in 2026 People Matters - HR News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM0ZvdlR1VkVHMldUdUZTZ2ZaT2VqSEJQSUtYa3FpUF9ReFpjdTdHdU9kdkk1eDJBMk43a0syM0RzZDRDNFVrNXgtLVd3VHBhNW1EVlYzVTVvNlJmekZpYkZ3TkhFVTRmS3M3VG1TTG1NbU82N0NtZkJ2QmNFdHIyWVo2YkMxUTR4emRrcXVaNUl5U2VZaWpVd3l3UWpONnRoOWl0QlRiVVBJblRUN1pmSlZVNzZEcF8ydEd6bnF3?oc=5",
-      "source": "People Matters - HR News",
+      "id": "59c636bf414539ee",
+      "title": "Introducing the Elephant-Goldfish Model plugin: scaling design-driven AI software development - Google Open Source Blog",
+      "summary": "Introducing the Elephant-Goldfish Model plugin: scaling design-driven AI software development Google Open Source Blog",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNEVzQWlUWnd4ekJrMDcxZDZ0TmVRcS1TMmtWbkIwSTJqRnhTcGNRMWExSW1ZR1hPSUxIYkVzbXpzY2t6dDdNLTVmLWp3d201TGZ5bjM4VnZoRFZQalc5VUVsZkM3VHotaEpjcXhHc1J2YVdua25sU3hROXRZSW52R3N3MUlxZDVUT3B0WFRmMlJNcWs?oc=5",
+      "source": "Google Open Source Blog",
       "category": "tech",
-      "published_at": "2026-11-25T03:33:45+00:00",
+      "published_at": "2026-10-22T07:00:00+00:00",
       "importance": 6,
       "personal_score": 6.0,
       "entities": [
-        "How AI",
-        "People Matters",
-        "HR News How AI",
-        "HR News"
+        "Introducing",
+        "Elephant-Goldfish Model",
+        "Google Open Source Blog"
       ],
       "summary_method": "rss_fallback"
     },
     {
-      "id": "fd6ae46236b220c3",
-      "title": "AI and Human Expertise: Redefining Software Development in 2026 - Nasscom",
-      "summary": "AI and Human Expertise: Redefining Software Development in 2026 Nasscom",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTVVVSUxOTDVrNUZVSFJualg4TDQyQzRQODJCRW03OHRiUm4tQ25QOEZ1eHRkQ25GMGlhcTJRdGhuOE82TTBoSUZkRkw1TlFyWGtPN0JqQzFjYmdqcWJlM2lkTUVHd2t6NGFFZzlwRHlVZHZhdFR1SGpyT3AxQmtkeGdUN01NM0NZcDJSSXYxOEVJVzhva0RYVWtlUlVpM0RtTjduQVp3?oc=5",
-      "source": "Nasscom",
+      "id": "b27085bc1923fe71",
+      "title": "How much does it cost to use open source software? - Google Open Source Blog",
+      "summary": "How much does it cost to use open source software? Google Open Source Blog",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkxVZlhiTW03djFoUjNQZF92aDF4eFBaMkZNYUZmVldPOHU5MmpFS1VCTHZjaFI5UVBxVE9jU3dJZ24tUnptV1pVNlVHX01VeVhwekNCWHlGT3c1c1pqLXJXb0xrZ2Fnb0xoRWNMdm4zdl9DeXF0Wk1pYXJCNHZyLUM5a3BodW9JTGRWVmc0UE1Tdzk2RThxSGpqWDA?oc=5",
+      "source": "Google Open Source Blog",
       "category": "tech",
-      "published_at": "2026-11-14T17:22:18+00:00",
+      "published_at": "2026-10-08T07:00:00+00:00",
       "importance": 6,
       "personal_score": 6.0,
       "entities": [
-        "Human Expertise",
-        "Redefining Software Development",
-        "Nasscom AI",
-        "Nasscom"
+        "How",
+        "Google Open Source Blog"
       ],
       "summary_method": "rss_fallback"
     },
     {
-      "id": "6b8d92eeaacc3c96",
-      "title": "The Future of Software Development Is Human + AI - Nasscom",
-      "summary": "The Future of Software Development Is Human + AI Nasscom",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb2hNUTE0Zk54bWtPV2l5LW5lYWNWYml5Ny1zUThkcGxmSXhNZTFIWk9pYVBKYksxSGFzRHhndGVnZFN5SHViQ0hHWUdQMGtaNWJRU1BoTmwyNFJWLU80ZzdjWXZ5V1QwM3lsdHkzWXRYZEo5WE04OTIyOUVzcnFUVzVhRTJ3TUE?oc=5",
-      "source": "Nasscom",
+      "id": "d95df5235003d1e9",
+      "title": "The Economic Value of Open Source Software Contributions - Linux Foundation",
+      "summary": "The Economic Value of Open Source Software Contributions Linux Foundation",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa1R1aThUVTFCRzhjdU5uelVMemJ2d2JEMEhIazNSdnRqdXZnV0Y3TzZLaElqWWtIWnV1UXJyWDJiX1JsNlIzRVNyaElfR2R0ZkRUczNNQlc4cTZVUFNCZXcyY1pZYnJSenBqSS1oanNOWHYxLVdSaEk4RGxJLTNTbVgxdFVVVjVCUG4zZEQ2dHRiU3F3c2VKQtIBqAFBVV95cUxOVTI0enQyWEJfVGZ5OXlkODJsSk5ENjJVRmV3NUNpNkEwS2pfbE9RbWdRd0czZUpEWnc3OWNJVjduaGw0eVU0NUxFXzVtUjZYVTd2c1ZmQUJSbXRTXzBHMGpmZjB6eUhjSXNjYTNBVkduRzJCM2tTNy1xcFVRZFZDNjVsdlNWZ3FZbWRsMTN3SlRKcmxJSzVIWkMyeWlpbUVjbkJXSlBfMEY?oc=5",
+      "source": "Linux Foundation",
       "category": "tech",
-      "published_at": "2026-11-13T11:13:12+00:00",
+      "published_at": "2026-03-26T07:00:00+00:00",
       "importance": 6,
       "personal_score": 6.0,
       "entities": [
-        "The Future",
-        "Software Development Is Human",
-        "Nasscom The Future",
-        "AI Nasscom"
+        "The Economic Value",
+        "Open Source Software Contributions",
+        "Linux Foundation The Economic",
+        "Value",
+        "Linux Foundation"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "0e4ba5081a2e4066",
+      "title": "Navigating Open Source Software Development in the Generative AI Era: Balancing Velocity and Community Health - Linux Foundation",
+      "summary": "Navigating Open Source Software Development in the Generative AI Era: Balancing Velocity and Community Health Linux Foundation",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOakJlTENZblVNZjZ3T2ZKandaNklINGp3eXIxeEZJR2xqTFg4aVJaYnNuV0NjZ1lvUHFWcTdTNG02dFR4V1lYQ21ybUJQVXZJMm55bS1fMW5CYXlOQXhWX3FpR1ltUkZJWmJzVjNTNkNrQXU3QVlOdlRBazVYSDV2ZTV2QzRHQXkyTjBvbUJpbVE4Y2drNHZrLVE0R3E0Z2ttRHpibFJrUUVmbzM1OUFHWl93WXdSWFdIano5LTlIdmNhV1ZIX3ZHWlplc2VSc0JYUzJXMkpMMDN1X2VmUHfSAe4BQVVfeXFMTmdPY2VUZzVjTTlHWjlzZEdXN2pSeUZqWDU0QkE5WHNta0duQUVxLXNETUFKLTE5SEk1WFNXLXJOcDdnVjdQVlpfRHB6YkFza0x3dVczZFhRQ2xFLTJzSGhRUjRKNDB3aGlrdzd2OGQ1aDNBSm9xX0F5c3pWb0Q5RUlMSG5PZlozdWNUV0R4T3I4T0ltendveXNIRDJiMkQ0Y1RTc1REaTMzY2tsTlVGWlNzZldmOHFsUkdSaVo3bm1DQlBuRkxPTjVFb2ZLeDFXeGtvRDh0RXg2Wmo4VTNyNlMxSnlWVWlyMU95RnBDQQ?oc=5",
+      "source": "Linux Foundation",
+      "category": "tech",
+      "published_at": "2026-10-26T07:00:00+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "Navigating Open Source Software",
+        "Development",
+        "Generative AI Era",
+        "Balancing Velocity",
+        "Community Health",
+        "Linux Foundation Navigating Open",
+        "Source Software Development",
+        "Community Health Linux Foundation"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "2303362e5e73b57e",
+      "title": "Navigating Open Source Software Development in the Generative AI Era - Linux Foundation",
+      "summary": "Navigating Open Source Software Development in the Generative AI Era Linux Foundation",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CZlBPRHZROEx0b1dpWjZNWG5OSGVsVFFIN0pjM205ODdYbzRhMFg0dG1Rc1RrNGxEbkl6cU1vMXY5Szg0Q2ZmXzc5Tm55ZUJyUmVlRXJqSHE5TjNnQ19ZMmRaT0tUNWhyNkRXMGpSM2hLaFd6d2tpWnlrVTU?oc=5",
+      "source": "Linux Foundation",
+      "category": "tech",
+      "published_at": "2026-10-20T12:32:07+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "Navigating Open Source Software",
+        "Development",
+        "Generative AI Era",
+        "Linux Foundation Navigating Open",
+        "Source Software Development",
+        "Generative AI Era Linux",
+        "Foundation"
       ],
       "summary_method": "rss_fallback"
     },
@@ -2025,23 +2019,6 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "8611d9de3c676c08",
-      "title": "Japan to revise AI law to introduce penalties - The Japan Times",
-      "summary": "Japan to revise AI law to introduce penalties The Japan Times",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaXpMcEdaaDRhWS1Jek1FNE1oLU9lNzFNc3h1REUxRlQ0aEZ2UC1CUi0wLUtoa29xVnNhcG5POXRZT3FDZE9qT1pVc0xydmZzd1A3bmVUZHVsUHoxM3pocUdWb0dHbUhkLTFFWk1PZG5IaUk3RVFQbHJnZ2dGcE53cW91Uk1oeGs0aDdPYU9DTVk0aC0t?oc=5",
-      "source": "The Japan Times",
-      "category": "tech",
-      "published_at": "2026-11-27T23:39:00+00:00",
-      "importance": 5,
-      "personal_score": 5.0,
-      "entities": [
-        "Japan",
-        "The Japan Times Japan",
-        "The Japan Times"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
       "id": "b2f16f4b4b3f998d",
       "title": "IndiaAI Mission-backed Chariot Artificial Intelligence unveils an 11-billion-parameter language model - Express Computer",
       "summary": "IndiaAI Mission-backed Chariot Artificial Intelligence unveils an 11-billion-parameter language model Express Computer",
@@ -2057,6 +2034,25 @@
         "Express Computer IndiaAI Mission-backed",
         "Chariot Artificial Intelligence",
         "Express Computer"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "a531c2bce56f1841",
+      "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round - Dark Reading",
+      "summary": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round Dark Reading",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTElseHVOU19KbkVsTVlfTVVzMXh6N1FySElESHg1UVo0bWVsdWFzajJndVRiVDNKaGlJTHg1NDhGdHR6TUxLcFdQU2thN1NKbHZmcS1qN3pHUVRGaEdCOHhWVmRSTTJlX0ZfaDR0azVWWjBoYXN1UDNHdERybjFGXzZYTDhJWXgzOVZmYl9PckZ6MXRLMHc?oc=5",
+      "source": "Dark Reading",
+      "category": "tech",
+      "published_at": "2026-11-27T16:15:05+00:00",
+      "importance": 4,
+      "personal_score": 4.0,
+      "entities": [
+        "Matters.AI Lands India",
+        "Largest Cybersecurity Pre-Series A",
+        "Round",
+        "Dark Reading Matters.AI Lands",
+        "Round Dark Reading"
       ],
       "summary_method": "rss_fallback"
     },
