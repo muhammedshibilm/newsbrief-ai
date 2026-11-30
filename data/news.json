@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "updated_at": "2026-11-29T22:56:21.081838+00:00",
+  "updated_at": "2026-11-30T03:50:17.759053+00:00",
   "ai_engine": {
     "enabled": true,
     "type": "mathematical_ml",
@@ -69,8 +69,8 @@
       "source": "The Hindu Kerala",
       "category": "general",
       "published_at": "2026-11-29T14:11:00+00:00",
-      "importance": 8,
-      "personal_score": 8.25,
+      "importance": 7,
+      "personal_score": 7.25,
       "entities": [
         "Local",
         "Kollam",
@@ -132,6 +132,66 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
+      "id": "a04104ea33686239",
+      "title": "'അനിയാ നിൽ'.. സ്റ്റാലിനെ മെരുക്കാൻ നേരിട്ടിറങ്ങി സോണിയയും ഖാർഗെയും..പവാറിനേയും കാണും",
+      "summary": "ലോക്സഭ പ്രതിപക്ഷ നേതാവും എംപിയുമായ രാഹുൽ ഗാന്ധി, തെലങ്കാന മുഖ്യമന്ത്രി രേവന്ത് റെഡ്ഡി, കർണാടക മുഖ്യമന്ത്രി ഡികെ ശിവകുമാർ, തൃണമൂൽ കോൺഗ്രസ് നേതാക്കളായ മമത ബാനർജി, അഭിഷേക് ബാനർജി, ആർജെഡി, സമാജ്‌വാദി പാർട്ടി പ്രതിനിധികൾ എന്നിവരും ചെന്നൈയിലേയും മുംബൈയിലേയും ചർച്ചകളിൽ പങ്കെടുക്കും. രണ്ട് പ്രത്യേക ചാർട്ടഡ് ഫ്ലൈറ്റിലായിരിക്കും നേതാക്കളുടെ യാത്ര.കൂടിക്കാഴ്ചയ്ക്ക് സ്റ്റാലിൻ സമ്മതം അറിയിച്ചിട്ടുണ്ടെങ്കിലും അദ്ദേഹം നിലപാടിൽ നിന്ന് പിന്നോട്ട് പോകാൻ സാധ്യതയില്ലെന്നാണ് പാർട്ടി വൃത്തങ്ങളെ ഉദ്ധരിച്ചുള്ള റിപ്പോർട്ടുകൾ പറയുന്നത്. എല്ലാ സംസ്ഥാനങ്ങളിലും സീറ്റുകളുടെ എണ്ണത്തില്‍ 50 ശതമാനം ഏകീകൃത വര്‍ധനവിന് ബില്‍ അനുമതി നല്‍കുന്നതിനാലാണ് തീരുമാനമെന്നും നേതാക്കൾ പറഞ്ഞു.ബിൽ നടപ്പായാൽ തമിഴ്നാട്ടിലെ ലോക്സഭ സീറ്റുകളുടെ എണ്ണം 39 ൽ നിന്ന് 51 ആയി വർധിക്കും. ലോക്സഭയിൽ ബില്ല് പരാജയപ്പെട്ടതോടെ രാജ്യസഭയിൽ ബില്ല് അവതരിപ്പിക്കേണ്ടി വന്നില്ല.വീണ്ടും ബില്ലുമായി എൻഡിഎ വരുമ്പോൾ പ്രതിപക്ഷത്തുള്ള രണ്ട് പ്രബല പാർട്ടികളെ തങ്ങൾക്കൊപ്പം നിർത്താനായി എന്നത് തന്നെയാണ് എൻഡിഎയുടെ ആത്മവിശ്വാസം ഉയർത്തുന്നത്.",
+      "url": "https://malayalam.oneindia.com/news/india/congress-makes-a-final-push-sonia-and-kharge-to-meet-stalin-and-sharad-pawar-605629.html",
+      "source": "Oneindia Malayalam News",
+      "category": "general",
+      "published_at": "2026-11-29T07:06:14+00:00",
+      "importance": 6,
+      "personal_score": 6.25,
+      "entities": [
+        "അനിയാ",
+        "നിൽ",
+        "സ്റ്റാലിനെ",
+        "മെരുക്കാൻ",
+        "നേരിട്ടിറങ്ങി",
+        "സോണിയയും",
+        "ഖാർഗെയും",
+        "പവാറിനേയും",
+        "കാണും",
+        "Congress",
+        "Sonia And",
+        "Stalin"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "3dfaacc7bd7578ce",
+      "title": "Cannanore Table Tennis Club sticks to ban on women players after 7 p.m.",
+      "summary": "Biji Varghese, a regular at the Club and a sportsperson who participates in district- and State-level competitions, had approached the High Court alleging that women members were barred from practising after 7 p.m. Saritha, the Club’s secretary, told The Hindu that the space, rented from the Kannur District Sports Council, would remain open only to men after 7 p.m. Saritha said she had introduced the new timings following complaints from parents of some women players that their daughters were returning home late after matches. Akhil said the council had no direct role in the running of the Club and that the issue was between the Club and one of its members.",
+      "url": "https://www.thehindu.com/news/national/kerala/cannanore-table-tennis-club-to-remain-closed-to-women-after-7-pm/article71757227.ece",
+      "source": "The Hindu Kerala",
+      "category": "general",
+      "published_at": "2026-11-29T18:35:41+00:00",
+      "importance": 6,
+      "personal_score": 6.25,
+      "entities": [
+        "Cannanore Table Tennis Club",
+        "Club",
+        "Kerala High Court"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "5b516690f33a9a38",
+      "title": "Keralam to map vulnerable children through survey, mentor them",
+      "summary": "KOCHI Keralam is planning to map and mentor juveniles who are vulnerable to criminal acts through a Family Well-being Survey as alarming trends of children committing serious crimes have emerged. The proposed survey, an initiative of the Women and Child Development department, will cover abandoned children, children of single parents and those whose parents have a history of substance abuse, alcoholism and a criminal track record. The data compiled by the State Crime Records Bureau on the crimes committed by juveniles showed an increasing trend, which had led to a demand for stricter laws including an amendment to the Juvenile Justice (Care and Protection of Children) Act. Those juveniles who are in need of care will also be mapped and social workers, especially youngsters and those pursuing educational programmes in social work, will be assigned the responsibility of monitoring these children, said Ms.",
+      "url": "https://www.thehindu.com/news/national/kerala/keralam-to-map-vulnerable-children-through-survey-mentor-them/article71757832.ece",
+      "source": "The Hindu Kerala",
+      "category": "general",
+      "published_at": "2026-11-29T14:56:08+00:00",
+      "importance": 6,
+      "personal_score": 6.25,
+      "entities": [
+        "Keralam",
+        "The Family Well-being Survey",
+        "They"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
       "id": "fdb8a2d47a7d4223",
       "title": "സ്വര്‍ണവില ഇടിവ് അവസാനിപ്പിക്കുന്നു! ഗ്രാം വില 33000 കടക്കും, പവന് 2.65 ലക്ഷം!",
       "summary": "സ്വര്‍ണത്തിന്റെ വിലയിടിവ് നവംബര്‍ 25-ഓടെ അവസാനിച്ചിരിക്കാമെന്നാണ് തോര്‍സന്റെ നിരീക്ഷണം.2025-ല്‍ സ്വര്‍ണവിലയിലുണ്ടായ കുത്തനെയുള്ള മുന്നേറ്റത്തിന് ശേഷം തുടര്‍ച്ചയായി വന്ന വിപണി ചക്രങ്ങളില്‍ കാണപ്പെടുന്ന വില വ്യതിയാനം അടിസ്ഥാനമാക്കിയാണ് അദ്ദേഹം ഇത്തരമൊരു നിഗമനത്തിലെത്തിയത്. സ്വര്‍ണവില ഏറ്റവും താഴ്ന്ന നിലയിലെത്തി എന്ന് ഇതിനര്‍ത്ഥമില്ല.സ്വർണം വാങ്ങാനും വിൽക്കാനും ആളുകൾക്ക് മടി, അനിശ്ചിതാവസ്ഥ, ആശങ്കയിൽ സ്വർണ വ്യാപാരികൾവിലയിലെ ഈ വീണ്ടെടുക്കല്‍ തുടരുമോ എന്നും, വിശാലമായ സാമ്പത്തിക സാഹചര്യങ്ങള്‍ സ്വര്‍ണത്തിനായുള്ള പുതിയ ഡിമാന്‍ഡിനെ പിന്തുണയ്ക്കുമോ എന്നും നിക്ഷേപകര്‍ ശ്രദ്ധിക്കേണ്ടതുണ്ട്. ജൂണ്‍ അവസാനത്തിലുണ്ടായ താഴ്ന്ന നിരക്കിന് ശേഷം കൃത്യം 104 ട്രേഡിംഗ് ദിവസങ്ങള്‍ക്ക് ശേഷം, നവംബര്‍ 25-ന് സ്വര്‍ണം അതിന്റെ അവസാന തിരുത്തല്‍ ഘട്ടത്തിലെ താഴ്ന്ന നിരക്കിലെത്തി.മണ്ഡല പുനര്‍നിര്‍ണയം ബിജെപിയുടെ അവസാനത്തെ ആയുധം, ഒരു രക്ഷാ പദ്ധതിയെന്ന് രാഹുൽ ഗാന്ധിഈ സമാനത, ദീര്‍ഘകാലം നീണ്ടുനിന്ന തിരുത്തല്‍ ഘട്ടം അവസാനിച്ചുവെന്നും, പുതിയൊരു മുന്നേറ്റം ആരംഭിക്കാന്‍ സാധ്യതയുണ്ടെന്നും സൂചിപ്പിക്കുന്നുവെന്ന് അദ്ദേഹം വാദിക്കുന്നു. 2008-ലെ സാമ്പത്തിക പ്രതിസന്ധിക്ക് ശേഷമുള്ള വിപണി ചക്രവുമായി താരതമ്യം ചെയ്യുമ്പോള്‍, 2026-ലെ ഈ തിരുത്തല്‍, ആറ് വര്‍ഷം നീണ്ടുനില്‍ക്കുന്ന ഒരു വലിയ ബുള്‍ മാര്‍ക്കറ്റിന്റെ പകുതി ഘട്ടത്തെയാകാം സൂചിപ്പിക്കുന്നതെന്ന് തോര്‍സണ്‍ കരുതുന്നു.2030-ഓടെ സ്വര്‍ണ വില ഔണ്‍സിന് 10,000 ഡോളറോ അതില്‍ കൂടുതലോ ആകുമെന്ന് അദ്ദേഹം പ്രതീക്ഷിക്കുന്നു.",
@@ -158,113 +218,33 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "a04104ea33686239",
-      "title": "'അനിയാ നിൽ'.. സ്റ്റാലിനെ മെരുക്കാൻ നേരിട്ടിറങ്ങി സോണിയയും ഖാർഗെയും..പവാറിനേയും കാണും",
-      "summary": "ലോക്സഭ പ്രതിപക്ഷ നേതാവും എംപിയുമായ രാഹുൽ ഗാന്ധി, തെലങ്കാന മുഖ്യമന്ത്രി രേവന്ത് റെഡ്ഡി, കർണാടക മുഖ്യമന്ത്രി ഡികെ ശിവകുമാർ, തൃണമൂൽ കോൺഗ്രസ് നേതാക്കളായ മമത ബാനർജി, അഭിഷേക് ബാനർജി, ആർജെഡി, സമാജ്‌വാദി പാർട്ടി പ്രതിനിധികൾ എന്നിവരും ചെന്നൈയിലേയും മുംബൈയിലേയും ചർച്ചകളിൽ പങ്കെടുക്കും. രണ്ട് പ്രത്യേക ചാർട്ടഡ് ഫ്ലൈറ്റിലായിരിക്കും നേതാക്കളുടെ യാത്ര.കൂടിക്കാഴ്ചയ്ക്ക് സ്റ്റാലിൻ സമ്മതം അറിയിച്ചിട്ടുണ്ടെങ്കിലും അദ്ദേഹം നിലപാടിൽ നിന്ന് പിന്നോട്ട് പോകാൻ സാധ്യതയില്ലെന്നാണ് പാർട്ടി വൃത്തങ്ങളെ ഉദ്ധരിച്ചുള്ള റിപ്പോർട്ടുകൾ പറയുന്നത്. എല്ലാ സംസ്ഥാനങ്ങളിലും സീറ്റുകളുടെ എണ്ണത്തില്‍ 50 ശതമാനം ഏകീകൃത വര്‍ധനവിന് ബില്‍ അനുമതി നല്‍കുന്നതിനാലാണ് തീരുമാനമെന്നും നേതാക്കൾ പറഞ്ഞു.ബിൽ നടപ്പായാൽ തമിഴ്നാട്ടിലെ ലോക്സഭ സീറ്റുകളുടെ എണ്ണം 39 ൽ നിന്ന് 51 ആയി വർധിക്കും. ലോക്സഭയിൽ ബില്ല് പരാജയപ്പെട്ടതോടെ രാജ്യസഭയിൽ ബില്ല് അവതരിപ്പിക്കേണ്ടി വന്നില്ല.വീണ്ടും ബില്ലുമായി എൻഡിഎ വരുമ്പോൾ പ്രതിപക്ഷത്തുള്ള രണ്ട് പ്രബല പാർട്ടികളെ തങ്ങൾക്കൊപ്പം നിർത്താനായി എന്നത് തന്നെയാണ് എൻഡിഎയുടെ ആത്മവിശ്വാസം ഉയർത്തുന്നത്.",
-      "url": "https://malayalam.oneindia.com/news/india/congress-makes-a-final-push-sonia-and-kharge-to-meet-stalin-and-sharad-pawar-605629.html",
-      "source": "Oneindia Malayalam",
+      "id": "f0b819b472b6eacb",
+      "title": "Gang attacks police station in Kerala, arrested",
+      "summary": "Three people were arrested for allegedly attacking a police station and manhandling the personnel on duty, under the influence of alcohol in this district, police said on Saturday. Balussery police station came under attack on Friday night after a case was registered against the gang for creating ruckus at a bus stop earlier in the day, they said. \"We registered a case against them on Friday morning for creating law and order issues at a bus stop here. Angered over the police action, they barged into the station at night and attacked the personnel on duty, he added.",
+      "url": "https://indianexpress.com/article/india/kerala/gang-attacks-police-station-kerala-arrested-9031910",
+      "source": "Indian Express Kerala",
       "category": "general",
-      "published_at": "2026-11-29T07:06:14+00:00",
+      "published_at": "2023-11-18T06:04:11+00:00",
       "importance": 6,
       "personal_score": 6.25,
       "entities": [
-        "അനിയാ",
-        "നിൽ",
-        "സ്റ്റാലിനെ",
-        "മെരുക്കാൻ",
-        "നേരിട്ടിറങ്ങി",
-        "സോണിയയും",
-        "ഖാർഗെയും",
-        "പവാറിനേയും",
-        "കാണും",
-        "Congress",
-        "Sonia And",
-        "Stalin"
+        "Gang"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "4c056d0ecf7a3567",
-      "title": "Night vigil stepped up to curb illegal sewage waste dumping in Keralam’s Kottayam",
-      "summary": "KOTTAYAM Taking serious note of the sharp rise in illegal dumping of sewage waste in public places under the cover of darkness in Kottayam, District Collector Chetan Kumar Meena has ordered a crackdown on the practice. At a district development committee meeting, the Collector directed enforcement teams to intensify night patrols and asked the Joint Director of the Local Self-Government department to issue instructions to local body secretaries to curb the menace. Large-scale dumping The move follows complaints from elected representatives at various levels about large-scale dumping of sewage waste at several locations across the district, including at the outskirts of Kottayam town. Although three projects have been proposed at Erumely, Manganam and Velloor, they remain stalled owing to opposition from the respective local bodies, the Suchitwa Mission informed the meeting.",
-      "url": "https://www.thehindu.com/news/national/kerala/night-vigil-stepped-up-to-curb-illegal-sewage-waste-dumping-in-keralams-kottayam/article71757753.ece",
+      "id": "55d3556eefcc40de",
+      "title": "A risky trek via forest in the night helps save a tribal patient’s life in Keralam’s Edamalakkudy",
+      "summary": "IDUKKI In a bid to save the life of a 58-year-old tribal man from Edamalakkudy in Keralam’s Idukki, residents carried him on a makeshift bamboo stretcher for more than 4 km through dense forest in the dead of night. Presence of wild animals According to residents, carrying sick persons on bamboo stretchers is common during the day, but this marked the first time a patient was carried through the forest at night. “The route connecting Koodallarkudy to Anakkulam has the presence of wild elephants and other wild animals, but we had no other option but to carry him through the route at night to save his life,” one resident said. On August 22, Rajathi, 33, of the Keezhvalayamparakudy settlement, was carried on a bamboo stretcher for more than 5 km, crossing the Manaliyar river, to the Primary Health Centre in Edamalakkudy after developing severe fever and chest pain.",
+      "url": "https://www.thehindu.com/news/national/kerala/a-risky-trek-via-forest-in-the-night-helps-save-a-tribal-patients-life-in-keralams-edamalakkudy/article71757771.ece",
       "source": "The Hindu Kerala",
       "category": "general",
-      "published_at": "2026-11-29T14:19:38+00:00",
-      "importance": 6,
-      "personal_score": 6.25,
-      "entities": [
-        "Night",
-        "Keralam",
-        "Kottayam At",
-        "Collector",
-        "Joint Director",
-        "Local Self-Government"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "e2a8c6520a0f6bb6",
-      "title": "Keralam’s new private universities’ Bill drops fixed endowment fund norm, replaces 40% domicile quota, includes provision to notify Knowledge Valley zones",
-      "summary": "https://www.thehindu.com/topic/united-democratic-front/ https://www.thehindu.com/news/national/kerala/ https://www.thehindu.com/topic/left-democratic-front/ Kerala Minister Bindu defends Left Front govt permitting private universities Kerala Minister Bindu defends Left Front govt permitting private universities The Kerala State Private Universities Bill 2025 sparks debate with significant policy shift, paving way for private universities in Kerala. Kerala Minister Bindu defends Left Front govt permitting private universities storyline 1 Besides revising the conditions for establishing private universities, it also seeks to introduce an investment and infrastructure development framework, Kerala Knowledge Valley, under the same legislative umbrella. The Kerala Private Universities (Establishment and Regulation) and Kerala Knowledge Valley (Facilitation and Development) Bill, 2026, is expected to replace the Kerala State Private Universities (Establishment and Regulation) Bill, 2025, which will also be likely formally withdrawn at the upcoming session of the Legislative Assembly commencing Monday (November 30, 2026). The new Bill, however, removes such requirements and instead requires the sponsoring body to establish a permanent endowment fund of an amount to be prescribed, possess at least 10 acres of contiguous land, and construct buildings adequate to meet the academic and residential requirements detailed in its proposal and accepted by the government.",
-      "url": "https://www.thehindu.com/news/national/kerala/keralams-new-private-universities-bill-drops-fixed-endowment-fund-norm-replaces-40-domicile-quota-includes-provision-to-notify-knowledge-valley-zones/article71757403.ece",
-      "source": "The Hindu Kerala",
-      "category": "general",
-      "published_at": "2026-11-29T13:00:02+00:00",
+      "published_at": "2026-11-29T14:38:47+00:00",
       "importance": 6,
       "personal_score": 6.25,
       "entities": [
         "Keralam",
-        "Bill",
-        "Knowledge Valley",
-        "The Kerala Private Universities",
-        "Establishment",
-        "Regulation",
-        "Kerala Knowledge Valley",
-        "Facilitation",
-        "Development",
-        "Kerala State Private Universities",
-        "LDF"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "850987cc29f52a7b",
-      "title": "Riveting political theatre on the cards as Assembly convenes on November 30",
-      "summary": "All India Congress Committee (AICC) member Rajmohan Unnithan MP’s apparently “scurrilous attack” on the inferred “Shafi Parambil-Rahul Mamkootathil axis” in the Congress seems to have given the LDF adequate political latitude to seek to portray the ruling party “as a house riven by vicious infighting and consumed from the inside by a disreputable and amoral political culture”. The LDF will also likely raise the government’s “now-revoked bid to purchase power from online brokers, instead of original producers, at a higher-than-market rate, citing a non-existent power crisis” as a brazen attempt at big-ticket corruption. The CMRL-Exalogic corruption controversy centred on Leader of the Opposition Pinarayi Vijayan and his family; the ongoing investigation into the “Messi fiasco”; SIT probes into the previous government’s attempt to foist murder cases on Congress black-flag protestors; and the “wanton violence unleashed” by Mr. The Bharatiya Janata Party (BJP), which has three MLAs, will seek to assert its separate political identity by defending the Centre’s Delimitation Bill and will attempt to portray the government and Opposition as inseparable bedfellows by targeting both fronts in equal measure.",
-      "url": "https://www.thehindu.com/news/national/kerala/riveting-political-theatre-on-the-cards-as-assembly-convenes-on-november-30/article71757382.ece",
-      "source": "The Hindu Kerala",
-      "category": "general",
-      "published_at": "2026-11-29T11:18:11+00:00",
-      "importance": 6,
-      "personal_score": 6.25,
-      "entities": [
-        "Riveting",
-        "Assembly",
-        "November",
-        "LDF Opposition",
-        "Congress-led UDF",
-        "House"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "32572e8e603a81cf",
-      "title": "Congress leader alleges BJP intervention in K. Sudhakaran’s hospitalisation in Dubai",
-      "summary": "Riveting political theatre on the cards as Assembly convenes on November 30 Riveting political theatre on the cards as Assembly convenes on November 30 LDF Opposition appears poised to weaponise the perceived dissensions in the Congress-led UDF to put the government on the defensive in the House Riveting political theatre on the cards as Assembly convenes on November 30 storyline 1 “There has been a strong intervention by the BJP in this matter. Is delimitation for national interest or political gain?: Shashi Tharoor questions government Is delimitation for national interest or political gain?: Shashi Tharoor questions government Congress MP Shashi Tharoor criticised the proposed expansion of the Lok Sabha to 815 seats, describing it as short-sighted thinking driven by political gains rather than national interest. Warning against redrawing constituency boundaries for electoral advantage, Tharoor flagged concerns over federal equity, cautioning that higher tax-contributing States could lose parliamentary representation if a purely population-based delimitation exercise is carried out after 25 years. Is delimitation for national interest or political gain?: Shashi Tharoor questions government shorts 1 According to him, those who had gone to the hospital, including lawyers, were reportedly told firmly that they could not meet the MP.",
-      "url": "https://www.thehindu.com/news/national/kerala/congress-leader-alleges-bjp-intervention-in-k-sudhakarans-hospitalisation-in-dubai/article71757408.ece",
-      "source": "The Hindu Kerala",
-      "category": "general",
-      "published_at": "2026-11-29T12:43:40+00:00",
-      "importance": 6,
-      "personal_score": 6.25,
-      "entities": [
-        "Congress",
-        "BJP",
-        "K. Sudhakaran",
-        "Dubai District Congress Committee",
-        "Martin George",
-        "Mr. Sudhakaran"
+        "Edamalakkudy Recurring"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
@@ -295,6 +275,59 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
+      "id": "9c3a139149b9c093",
+      "title": "Keralam must prioritise academic excellence in private university push: Rajan Gurukkal",
+      "summary": "THIRUVANANTHAPURAM The proposed Keralam Private Universities (Establishment and Regulation) and Keralam Knowledge Valley (Facilitation and Development) Bill, 2026 raises significant questions about the future of higher education in the State, particularly regarding academic standards, social equity and the State’s ability to build a globally competitive knowledge ecosystem, according to former vice-chairperson of Kerala State Higher Education Council Rajan Gurukkal. Student exodus He pointed out that Keralam‘s substantial student exodus during the last decade reflected the State’s inability to retain many of its academically promising students, who increasingly preferred prestigious institutions abroad, IITs and reputed universities elsewhere in India. Gurukkal also warned that access to quality higher education could increasingly become dependent on the economic capacity of families, thereby creating a divide between students who could afford well-resourced institutions and those who could not. He opined that Keralam needed a differentiated policy that encouraged genuinely capable private institutions, international academic collaborations and industry-oriented research while ensuring rigorous entry standards, adequate endowments, qualified faculty, reasonable fee structures, independent academic evaluation and effective student protection.",
+      "url": "https://www.thehindu.com/news/national/kerala/keralam-must-prioritise-academic-excellence-in-private-university-push-rajan-gurukkal/article71757707.ece",
+      "source": "The Hindu Kerala",
+      "category": "general",
+      "published_at": "2026-11-29T14:03:48+00:00",
+      "importance": 5,
+      "personal_score": 5.25,
+      "entities": [
+        "Keralam",
+        "Rajan Gurukkal According"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "4c056d0ecf7a3567",
+      "title": "Night vigil stepped up to curb illegal sewage waste dumping in Keralam’s Kottayam",
+      "summary": "KOTTAYAM Taking serious note of the sharp rise in illegal dumping of sewage waste in public places under the cover of darkness in Kottayam, District Collector Chetan Kumar Meena has ordered a crackdown on the practice. At a district development committee meeting, the Collector directed enforcement teams to intensify night patrols and asked the Joint Director of the Local Self-Government department to issue instructions to local body secretaries to curb the menace. Large-scale dumping The move follows complaints from elected representatives at various levels about large-scale dumping of sewage waste at several locations across the district, including at the outskirts of Kottayam town. Although three projects have been proposed at Erumely, Manganam and Velloor, they remain stalled owing to opposition from the respective local bodies, the Suchitwa Mission informed the meeting.",
+      "url": "https://www.thehindu.com/news/national/kerala/night-vigil-stepped-up-to-curb-illegal-sewage-waste-dumping-in-keralams-kottayam/article71757753.ece",
+      "source": "The Hindu Kerala",
+      "category": "general",
+      "published_at": "2026-11-29T14:19:38+00:00",
+      "importance": 5,
+      "personal_score": 5.25,
+      "entities": [
+        "Night",
+        "Keralam",
+        "Kottayam At",
+        "Collector",
+        "Joint Director",
+        "Local Self-Government"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "9d81c0b795ab8d7d",
+      "title": "Drugs Control dept. in Keralam grapples with staff crunch",
+      "summary": "KOZHIKODE At a time when the Drugs Control department in Keralam is intensifying its crackdown on unsafe cosmetic products under ‘Operation Soundarya’, especially in the wake of reports about the use of mercury-laced fairness creams, the existing staff is stretched to the limit because of a dearth of enforcement personnel. Till January 2026, the department had 47 drug inspectors, six senior drug inspectors/regional drug inspectors, seven assistant drug controllers in regions, including one handling the intelligence division having State-level jurisdiction in Thiruvananthapuram, two deputy drugs controllers and one State Drugs Controller. Another officer from a north Keralam district says that the statutory drug sampling procedure takes time, and one drug inspector may be able to collect only up to four or five drug samples each day. According to sources, during the tenure of the Oommen Chandy government in 2013, the Personnel and Administrative Reforms department had proposed the creation of posts of 15 drug inspectors, three senior inspectors, and three assistant drug controllers.",
+      "url": "https://www.thehindu.com/news/national/kerala/drugs-control-dept-in-keralam-in-the-grip-of-staff-crunch/article71757889.ece",
+      "source": "The Hindu Kerala",
+      "category": "general",
+      "published_at": "2026-11-29T19:16:29+00:00",
+      "importance": 4,
+      "personal_score": 4.25,
+      "entities": [
+        "Drugs Control",
+        "Keralam",
+        "More"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
       "id": "06013794e1888ed1",
       "title": "ഡീലിമിറ്റേഷൻ ബില്ലിന് 371 ലോക്‌സഭാ എംപിമാരുടെ പിന്തുണ ഉറപ്പ്? ഭൂരിപക്ഷത്തിൽ കണ്ണ് വച്ച് കേന്ദ്ര സർക്കാർ",
       "summary": "മൂന്ന് ബിൽ പാക്കേജ് നവംബർ 30ന് ലോക്‌സഭയിൽ പരിഗണിക്കും, ആവശ്യമായ മൂന്നിൽ രണ്ട് ഭൂരിപക്ഷം നേടാൻ മതിയായ പിന്തുണ സർക്കാർ പ്രതീക്ഷിക്കുന്നുണ്ടെന്നാണ് സൂചന.പ്രതിപക്ഷ പാർട്ടികൾ ദേശീയ താൽപ്പര്യത്തേക്കാൾ രാഷ്ട്രീയ താൽപ്പര്യങ്ങൾക്ക് മുൻഗണന നൽകുന്നു; നരേന്ദ്ര മോദിസർക്കാർ കണക്കുകൾ പ്രകാരം 540 എംപിമാർ ഭേദഗതി വോട്ടെടുപ്പിൽ പങ്കെടുത്താൽ 360 വോട്ടുകൾ ആവശ്യമാണ്. വനിതാ സംവരണം നടപ്പാക്കുന്നതിന് സൗകര്യമൊരുക്കുന്നതിനായി സീറ്റുകളുടെ എണ്ണം വിപുലീകരിക്കുന്നതിനൊപ്പം സംസ്ഥാനങ്ങളുടെ ആപേക്ഷിക പ്രാതിനിധ്യം നിലനിർത്താനാണ് ഏകീകൃത വർദ്ധനവ് ഉദ്ദേശിക്കുന്നതെന്ന് സർക്കാർ പറയുന്നു.നിർദ്ദിഷ്‌ട ചട്ടക്കൂടിന് കീഴിൽ, പുതുക്കിയ സീറ്റ് വിഹിതവും നിയോജകമണ്ഡല അതിർത്തികളും 2051 വരെ നിലനിൽക്കും. ഈ പ്രവർത്തനത്തിന് ഏകദേശം രണ്ട് മുതൽ രണ്ടര വർഷം വരെ എടുക്കുമെന്ന് സർക്കാർ വൃത്തങ്ങൾ കണക്കാക്കുന്നു.പട്ടികജാതി, പട്ടികവർഗക്കാർക്കായി നീക്കിവച്ച സീറ്റുകളുടെ എണ്ണത്തിൽ 50 ശതമാനം വർധനവും പാക്കേജ് നിർദ്ദേശിക്കുന്നു, അന്തിമ വിഹിതം ഡിലിമിറ്റേഷൻ പ്രക്രിയയിലൂടെ നിർണയിക്കും. 1971-ലെ സെൻസസ് ഒഴികെയുള്ള മറ്റേതെങ്കിലും സെൻസസിലെ ജനസംഖ്യാ കണക്കുകൾ മണ്ഡല പുനർനിർണയത്തിനായി ഉപയോഗിച്ചാൽ അത് തമിഴ്‌നാടിനെ പ്രതികൂലമായി ബാധിക്കും.ഇന്ത്യ സഖ്യത്തിന് അടുത്ത കെണി; ജെഎംഎം ബില്ലിനെ പിന്തുണച്ചേക്കും, നിലപാട് ഇങ്ങനെഈ ബില്ലിനെ പിന്തുണയ്ക്കുകയല്ലാതെ മറ്റൊരു മാർഗവുമില്ലെന്ന് എംകെ സ്‌റ്റാലിൻ വ്യക്തമാക്കി.",
@@ -302,8 +335,8 @@
       "source": "Oneindia Malayalam",
       "category": "general",
       "published_at": "2026-11-29T13:26:33+00:00",
-      "importance": 5,
-      "personal_score": 5.25,
+      "importance": 4,
+      "personal_score": 4.25,
       "entities": [
         "ഡീലിമിറ്റേഷൻ",
         "ബില്ലിന്",
@@ -321,204 +354,59 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "9c3a139149b9c093",
-      "title": "Keralam must prioritise academic excellence in private university push: Rajan Gurukkal",
-      "summary": "THIRUVANANTHAPURAM The proposed Keralam Private Universities (Establishment and Regulation) and Keralam Knowledge Valley (Facilitation and Development) Bill, 2026 raises significant questions about the future of higher education in the State, particularly regarding academic standards, social equity and the State’s ability to build a globally competitive knowledge ecosystem, according to former vice-chairperson of Kerala State Higher Education Council Rajan Gurukkal. Student exodus He pointed out that Keralam‘s substantial student exodus during the last decade reflected the State’s inability to retain many of its academically promising students, who increasingly preferred prestigious institutions abroad, IITs and reputed universities elsewhere in India. Gurukkal also warned that access to quality higher education could increasingly become dependent on the economic capacity of families, thereby creating a divide between students who could afford well-resourced institutions and those who could not. He opined that Keralam needed a differentiated policy that encouraged genuinely capable private institutions, international academic collaborations and industry-oriented research while ensuring rigorous entry standards, adequate endowments, qualified faculty, reasonable fee structures, independent academic evaluation and effective student protection.",
-      "url": "https://www.thehindu.com/news/national/kerala/keralam-must-prioritise-academic-excellence-in-private-university-push-rajan-gurukkal/article71757707.ece",
+      "id": "d2a47fd2ccdc9cc0",
+      "title": "Over 50 killed in factory accidents in Keralam in three years",
+      "summary": "KOCHI Over 50 people have been killed in factory accidents in Keralam over the past three years, according to official figures that expose persistent safety lapses at workplaces. “Several deaths were caused by falls from heights, as workers, often those on contract, met with accidents while carrying out maintenance work on roofs and silos. “This year alone, we have organised special surprise inspections and awareness campaigns in the Kollam, Ernakulam and Kozhikode regions as part of the government’s 100-day programme. “Labour Minister Bindu Krishna has also instructed officials to conduct safety awareness drives for students of ITIs and polytechnics to inculcate a culture of safety among them,” he said.",
+      "url": "https://www.thehindu.com/news/national/kerala/over-50-killed-in-factory-accidents-in-keralam-in-three-years/article71754938.ece",
       "source": "The Hindu Kerala",
       "category": "general",
-      "published_at": "2026-11-29T14:03:48+00:00",
-      "importance": 5,
-      "personal_score": 5.25,
+      "published_at": "2026-11-29T18:55:00+00:00",
+      "importance": 4,
+      "personal_score": 4.25,
       "entities": [
+        "Over",
         "Keralam",
-        "Rajan Gurukkal According"
+        "Department",
+        "Factories",
+        "Boilers"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "f9051a13f61dc40a",
-      "title": "Against all odds, Athira wheels her way into Indian Foreign Service",
-      "summary": "THIRUVANANTHAPURAM In a remarkable triumph of determination over adversity, Athira Sugathan K., a native of Kozhikode, has secured a place in the Indian Foreign Service (IFS) in what could potentially be a historic first for wheelchair users in India. The BDS graduate, who secured an All India Rank of 483 in the UPSC Civil Services Examination, 2025, in her fourth attempt, received her service allocation intimation from the Department of Personnel and Training (DoPT) on Sunday. She presently guides numerous students who are part of the Project Chithrashalabham, a free civil services coaching initiative for differently-abled students at Absolute IAS Academy in Thiruvananthapuram, of which she too has been a beneficiary. Her mother, Mini, is also an LIC agent, while her sister, Anagha, who was pursuing psychology when the accident occurred, changed her academic stream to nursing to support and care for Athira.",
-      "url": "https://www.thehindu.com/news/national/kerala/against-all-odds-athira-wheels-her-way-into-indian-foreign-service/article71758155.ece",
-      "source": "The Hindu Kerala",
+      "id": "6ba86a94cf9d9aad",
+      "title": "രാഹുൽ ഇടപെട്ടു, ബില്ലിനെ പിന്തുണയ്ക്കില്ലെന്ന് ജെഎംഎം- JMM | INDIA bloc - Manorama Online",
+      "summary": "രാഹുൽ ഇടപെട്ടു, ബില്ലിനെ പിന്തുണയ്ക്കില്ലെന്ന് ജെഎംഎം- JMM | INDIA bloc Manorama Online",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFpzcmg2bG5Wb3J2aWxOSW53ekVQZ3NwdzNGUmRQSVJVdW5uM1BvZUlKUWxrNktvS2VXS2ZWRnFvdEN5UzBJNUM0aVZYOTY2VngxWnhxczB2SnQ4TU5PZ0wzM3htQ1RwNjRHdlYxTHl2MF9WRlpMNFdTRk1ROHl4ZVd5UVozSHAtTVd1bC1tTjl2OFRzYkw3YlU2eThZZjY1dFpVOWhUTmduU09MVkl1TWtkRHM2SmFIVEE?oc=5",
+      "source": "Manorama Online",
       "category": "general",
-      "published_at": "2026-11-29T15:20:45+00:00",
+      "published_at": "2026-11-30T03:15:27+00:00",
       "importance": 4,
       "personal_score": 4.25,
       "entities": [
-        "Against",
-        "Athira",
-        "Indian Foreign Service"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "f036d08d2e2f4eab",
-      "title": "Kerala State Electricity Board eyes more power purchases during January-May 2027",
-      "summary": "Power demand increases to 5,200 MW; system to be in place to alert public on power outages from Thursday, says Minister storyline 1 The KSEB has now invited requests for proposals (RfP) for the supply of electricity on a short-term basis in January, February, April and May 2027. The power utility is seeking supplies in the range of 500 MW to 1,000 MW to meet the peak demand, as well as to meet the demand during late-night and early morning hours. KSEB receives nod for short-term power purchases for November 2026-March 2027 period KSEB receives nod for short-term power purchases for November 2026-March 2027 period KSERC has cleared a total procurement of 145 megawatt (MW) for November and 120 MW for December 2026, 240 MW each for January and February 2027, and 270 MW for March 2027 KSEB receives nod for short-term power purchases for November 2026-March 2027 period storyline 1 Via e-bidding The procurement is planned through e-bidding via the Centre’s Discovery of Efficient Electricity Price (DEEP) portal. Also Read : Power crisis in Keralam: KSEB gets nod for procuring 177 MW from NTPC Ltd for three-year period https://www.thehindu.com/news/national/kerala/power-crisis-in-keralam-kseb-gets-nod-for-procuring-177-mw-from-ntpc-ltd-for-three-year-period/article71559528.ece The initial public offers will be opened on December 12, 2026.",
-      "url": "https://www.thehindu.com/news/national/kerala/kerala-state-electricity-board-eyes-more-power-purchases-during-january-may-2027/article71757395.ece",
-      "source": "The Hindu Kerala",
-      "category": "general",
-      "published_at": "2026-11-29T13:14:32+00:00",
-      "importance": 4,
-      "personal_score": 4.25,
-      "entities": [
-        "Kerala State Electricity Board",
-        "January-May",
-        "KSEB",
-        "January",
-        "February",
-        "April",
-        "May"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "b74b10de9857b188",
-      "title": "Political activities restricted in colleges under Kerala University of Health Sciences",
-      "summary": "Thrissur The Kerala University of Health Sciences (KUHS) has imposed restrictions on political activities in colleges affiliated to it, making prior permission from the respective institution heads mandatory for organising demonstrations, meetings and displaying posters or banners on campuses. Abdul Khader has termed the KUHS governing council’s decision to prohibit student political activities on campuses affiliated to the university as undemocratic and regressive. In a statement, he said there could be no justification for banning politics in the medical education sector in a free and sovereign country. He alleged that the KUHS governing council was dominated by bureaucratic authoritarianism and pointed out that the committee that took the decision had neither elected representatives nor student representatives.",
-      "url": "https://www.thehindu.com/news/national/kerala/political-activities-restricted-in-colleges-under-kerala-university-of-health-sciences/article71757483.ece",
-      "source": "The Hindu Kerala",
-      "category": "general",
-      "published_at": "2026-11-29T14:56:46+00:00",
-      "importance": 4,
-      "personal_score": 4.25,
-      "entities": [
-        "Political",
-        "Kerala University",
-        "Health Sciences Prior"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "55f262fb4dd1c083",
-      "title": "Mix of hope and doubt for landowners as Kerala govt. initiates boundary demarcation surveys for Sabari rail line",
-      "summary": "Kochi A strange mix of hope and doubt has gripped landowners whose properties are expected to be acquired for the Angamaly–Erumeli Sabari railway project, with the State government initiating boundary demarcation surveys for the much-delayed infrastructure project. While the latest move signals that the United Democratic Front (UDF) is keen to implement the project, the landowners – who have had to cope with uncertainty over the project for years – remain anxious. The Rs 3,810-crore project, which was revived during the final year of the Pinarayi Vijayan-led Left Democratic Front (LDF) government, has drawn fresh public interest, with the UDF government recently issuing an extraordinary gazette notification to conduct a land boundary survey in Ernakulam district. He said that although he did not face any issue when buying the land parcel in 2006, which has been marked in the proposed rail alignment since 1997, he could not sell it primarily due to uncertainty over the project.",
-      "url": "https://www.thehindu.com/news/national/kerala/mix-of-hope-and-doubt-for-landowners-as-kerala-govt-initiates-boundary-demarcation-surveys-for-sabari-rail-line/article71757282.ece",
-      "source": "The Hindu Kerala",
-      "category": "general",
-      "published_at": "2026-11-29T12:52:11+00:00",
-      "importance": 4,
-      "personal_score": 4.25,
-      "entities": [
-        "Mix",
-        "Sabari",
-        "United Democratic Front",
-        "UDF"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "417a19f38bb11365",
-      "title": "Two engineering students from Coimbatore drown in Keralam’s Kozhikode",
-      "summary": "Kozhikode Two engineering students from Tamil Nadu drowned while bathing near a deep stretch of the Iruvazhinji river, near Pulloorampara, in Thiruvambady in Keralam on Sunday (November 29, 2026). Hearing their cries for help, some of the local residents rushed to their rescue, pulled them out of water and administered cardiopulmonary resuscitation as part of the efforts to save their lives. Local residents said students and other tourists, many of whom did not know how to swim, frequently visited water tourism destinations and ventured into rivers for bathing. They also expressed concern that visitors often ignored warnings from local residents about the dangers of entering the water.",
-      "url": "https://www.thehindu.com/news/national/kerala/two-engineering-students-from-coimbatore-drown-in-keralams-kozhikode/article71757460.ece",
-      "source": "The Hindu Kerala",
-      "category": "general",
-      "published_at": "2026-11-29T12:19:14+00:00",
-      "importance": 4,
-      "personal_score": 4.25,
-      "entities": [
-        "Two",
-        "Coimbatore",
-        "Keralam",
-        "Kozhikode The",
-        "Iruvazhinji",
-        "Pulloorampara",
-        "Thiruvambady"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "a137ce2e0b6f3606",
-      "title": "Keralam rolls out a uniform cancer screening protocol",
-      "summary": "Thiruvananthapuram Keralam is rolling out a new cancer screening protocol that replaces the State’s scattered, fragmented screening initiatives with a standardised, population-based programme that spells out the pathway from early diagnosis to a cancer care continuum. Another major change is the adoption of Human Papillomavirus (HPV) DNA testing as the primary screening method for cervical cancer in women aged 30-50, replacing routine dependence on Pap smears and VIA (visual inspection with acetic acid), which require more human resources, repeated training, and robust quality assurance systems. The protocol thus adopts a readiness-first approach: it points out that the required human resources, diagnostic capacity, referral pathways, multidisciplinary team (MDT) structures and financing arrangements must be firmly in place before digital monitoring systems, portals and data collection mechanisms can deliver meaningful results. Individuals detected through screening will be assessed, staged and treated based on MDT decisions, ensuring appropriate use of district-level services, rational referral to tertiary centres, and systematic reverse referral for follow-up and palliative care.",
-      "url": "https://www.thehindu.com/news/national/kerala/keralam-rolls-out-a-uniform-cancer-screening-protocol/article71754441.ece",
-      "source": "The Hindu Kerala",
-      "category": "general",
-      "published_at": "2026-11-29T15:14:14+00:00",
-      "importance": 4,
-      "personal_score": 4.25,
-      "entities": [
-        "Keralam",
-        "Kerala Health System Improvement",
-        "Programme",
-        "Kerala Cancer Control Strategy"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "73bd07e9d05cdcc0",
-      "title": "Keralam’s new anti-ragging Bill proposes wider definition of ragging",
-      "summary": "The proposed law, which will be tabled by Home Minister Ramesh Chennithala and replace the existing Kerala Prohibition of Ragging Act of 1998, also envisages a mandatory 60-day ‘safe beginning’ period for every newly admitted student. Personal details During the period, any interaction between freshers and senior students will require written permission from the head of the institution, must take place in the presence of a nominated teacher, and must be video-recorded with footage preserved for six months. Hostels will be required to accommodate freshers separately, maintain the availability of wardens round-the-clock, prohibit student organisations from occupying hostel rooms and install CCTV cameras with at least three months of backup at all entrances and fresher blocks. In addition, institutional heads who fail to forward a prima facie complaint to the police within 24 hours or attempt to cover up an incident will be deemed participants in the crime, and face up to two years of imprisonment and a ₹2-lakh fine.",
-      "url": "https://www.thehindu.com/news/national/kerala/keralams-new-anti-ragging-bill-proposes-wider-definition-of-ragging/article71757478.ece",
-      "source": "The Hindu Kerala",
-      "category": "general",
-      "published_at": "2026-11-29T13:51:29+00:00",
-      "importance": 4,
-      "personal_score": 4.25,
-      "entities": [
-        "Keralam",
-        "Bill",
-        "Kerala Sidharthan Prohibition",
-        "Ragging",
-        "Student Welfare Bill",
-        "Its"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "1c545c094ad8715f",
-      "title": "Kerala News Today Highlights: തൃശൂരിൽ അയൽവാസിയുടെ വീടിനു മുകളിൽ യുവാവിന്റെ മൃതദേഹം; അന്വേഷണം ആരംഭിച്ച് പൊലീസ് - Indian Express Malayalam",
-      "summary": "Kerala News Today Highlights: തൃശൂരിൽ അയൽവാസിയുടെ വീടിനു മുകളിൽ യുവാവിന്റെ മൃതദേഹം; അന്വേഷണം ആരംഭിച്ച് പൊലീസ് Indian Express Malayalam",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZXFDWWp4eXJabi14OUZfUEtyM2txQ0gwRnExWDdRRzNsVUVWRjJCZGNNMHhQSm95V2pSc3d5NlVnMGNSQXZMR2QxdHVIUUNBSFRUcl8wUko3WXNJYm9Kb2dyUkJFVlVqdWJPRTk5dzFjVlhMclVUUHJjQ3phYVRRSXREZjZpNjNRU2V3WG44cUs3M0JvN2tlT2o0dmZiVHBEekx2WDVud0Q5YWZsYUtWNW1rVnpyREdSZjhMc3BCY292UjJHTU5rbmsyUVVBQjlVcmFVVzRvUF9OV2JBWVdrSmJhT1VIbjFHS3dIc1lR0gHuAUFVX3lxTE5lcUNZanh5clpuLXg5Rl9QS3Iza3FDSDBGcTFYN1FHM2xVRVZGMkJkY00weFBKb3lXalJzd3k2VWcwY1JBdkxHZDF0dUhRQ0FIVFRyXzBSSjdZc0lib0pvZ3JSQkVWVWp1Yk9FOTl3MWNWWExyVVRQcmNDemFhVFFJdERmNmk2M1FTZXdYbjhxSzczQm83a2VPajR2ZmJUcER6THZYNW53RDlhZmxhS1Y1bWtWenJER1JmOExzcEJjb3ZSMkdNTmtuazJRVUFCOVVyYVVXNG9QX05XYkFZV2tKYmFPVUhuMUdLd0hzWVE?oc=5",
-      "source": "Indian Express Malayalam",
-      "category": "general",
-      "published_at": "2026-11-29T15:37:27+00:00",
-      "importance": 4,
-      "personal_score": 4.25,
-      "entities": [
-        "തൃശൂരിൽ",
-        "അയൽവാസിയുടെ",
-        "വീടിനു",
-        "മുകളിൽ",
-        "യുവാവിന്റെ",
-        "മൃതദേഹം",
-        "അന്വേഷണം",
-        "ആരംഭിച്ച്",
-        "പൊലീസ്",
-        "Kerala News Today Highlights",
-        "Indian Express Malayalam Kerala",
-        "News Today Highlights"
+        "രാഹുൽ",
+        "ഇടപെട്ടു",
+        "ബില്ലിനെ",
+        "പിന്തുണയ്ക്കില്ലെന്ന്",
+        "ജെഎംഎം",
+        "JMM",
+        "Manorama Online"
       ],
       "summary_method": "rss_fallback"
     },
     {
-      "id": "d1ee1b496098869d",
-      "title": "പത്ത് വർഷത്തിന് ശേഷം സൂപ്പർ ലീഗിൽ; കേരളത്തിന്റെ ആദ്യ പരീക്ഷണം നാളെ വിദർഭയ്‌ക്കെതിരെ - Indian Express Malayalam",
-      "summary": "പത്ത് വർഷത്തിന് ശേഷം സൂപ്പർ ലീഗിൽ; കേരളത്തിന്റെ ആദ്യ പരീക്ഷണം നാളെ വിദർഭയ്‌ക്കെതിരെ Indian Express Malayalam",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNREh3U2pFMGdnNDBJZk9kNGVaT0xsR09RNldLOEV5T2hGWUpoYnFqUmRrbGdDTGhKVW40RV8xYW1rZmRGamZ3TWIxVEhkaVJRQ251MGRFZFlXMzRnSS1YX1pDZ2xfb19ZOUYyZXB1aHlHU2VBaG14NkdLNjdDOTM3MUpaMFhXVzNzQlkyLVJjaXYtNTFudU5adnQxa3lEYXZNb3piYUxpQkt4NUMxR1hra3g1SjRXc1FCTWfSAboBQVVfeXFMTURId1NqRTBnZzQwSWZPZDRlWk9MbEdPUTZXSzhFeU9oRllKaGJxalJka2xnQ0xoSlVuNEVfMWFta2ZkRmpmd01iMVRIZGlSUUNudTBkRWRZVzM0Z0ktWF9aQ2dsX29fWTlGMmVwdWh5R1NlQWhteDZHSzY3QzkzNzFKWjBYV1czc0JZMi1SY2l2LTUxbnVOWnZ0MWt5RGF2TW96YmFMaUJLeDVDMUdYa2t4NUo0V3NRQk1n?oc=5",
-      "source": "Indian Express Malayalam",
+      "id": "87ece6dc06ed9fb1",
+      "title": "Senior government pleader booked for rape in Kerala",
+      "summary": "A rape case has been registered against a senior government pleader practicing in the Kerala High Court for allegedly sexually assaulting a woman multiple times at his office and at her residence, police said on Thursday. An FIR under various provisions of the IPC, including sections 376 (rape), 354 (outraging modesty of a woman) and 506 (intimidation), and the Information Technology Act was lodged against the lawyer on Wednesday, November 29, police said. The lawyer has tendered his resignation and the same has been forwarded to the Law Department, the office of the Advocate General of Kerala said. Police said that according to the woman's complaint, the lawyer called her to his office for recording a statement in connection with some case and allegedly raped her.",
+      "url": "https://indianexpress.com/article/india/kerala/senior-government-pleader-booked-for-rape-in-kerala-9048192",
+      "source": "Indian Express Kerala",
       "category": "general",
-      "published_at": "2026-11-29T15:15:19+00:00",
+      "published_at": "2023-11-30T05:24:41+00:00",
       "importance": 4,
       "personal_score": 4.25,
       "entities": [
-        "പത്ത്",
-        "വർഷത്തിന്",
-        "ശേഷം",
-        "സൂപ്പർ",
-        "ലീഗിൽ",
-        "കേരളത്തിന്റെ",
-        "ആദ്യ",
-        "പരീക്ഷണം",
-        "നാളെ",
-        "വിദർഭയ്",
-        "ക്കെതിരെ",
-        "Indian Express Malayalam"
+        "Senior"
       ],
-      "summary_method": "rss_fallback"
+      "summary_method": "tfidf_extractive_full_article"
     },
     {
       "id": "1a516bf6c8e807a1",
@@ -545,23 +433,6 @@
         "Samayam Malayalam KERALA BUDGET"
       ],
       "summary_method": "rss_fallback"
-    },
-    {
-      "id": "492429d8af9b3273",
-      "title": "Shop owned by father of student protester at Keralam’s Sanskrit university gutted",
-      "summary": "PALAKKAD A roadside shop belonging to the father of a student who played an active role in a protest at the Sree Sankaracharya University of Sanskrit at Kalady was allegedly set on fire by unidentified persons on Saturday night (November 28, 2026). Relief for suspended Sanskrit varsity students, Kerala High Court quashes suspension, guilty report Relief for suspended Sanskrit varsity students, Kerala High Court quashes suspension, guilty report The University was also instructed to hold a separate examination for the suspended students, as undertaken before the Supreme Court, within six weeks Relief for suspended Sanskrit varsity students, Kerala High Court quashes suspension, guilty report storyline 1 The police from Kottayi station have registered a complaint and launched an investigation. Shashi had also been preparing to open a tea shop nearby and had stored the materials needed for the new venture in the existing shop. The family has alleged that there was no apparent natural cause for the fire and suspects that someone deliberately set the shop ablaze.",
-      "url": "https://www.thehindu.com/news/national/kerala/shop-owned-by-father-of-student-protester-at-keralams-kalady-university-gutted/article71757298.ece",
-      "source": "The Hindu Kerala",
-      "category": "general",
-      "published_at": "2026-11-29T14:24:56+00:00",
-      "importance": 4,
-      "personal_score": 4.25,
-      "entities": [
-        "Shop",
-        "Keralam",
-        "Sanskrit"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
     },
     {
       "id": "42bdaebb95914d1a",
@@ -613,329 +484,186 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "48f75fe408045740",
-      "title": "സൗദി അറേബ്യ സര്‍വീസ് വൈകും; എയര്‍ ഇന്ത്യ യാത്രാ നിരോധനം നീട്ടി, ജിദ്ദ വിമാനം ഡിസംബര്‍ 2ന്",
-      "summary": "അതേസമയം, എയര്‍ ഇന്ത്യ എക്‌സ്പ്രസ് ജിദ്ദ വിമാനം ഡിസംബര്‍ രണ്ട് മുതല്‍ ഘട്ടങ്ങളായി സര്‍വീസ് തുടങ്ങും.സുധാകരന്‍ ആശുപത്രി വിട്ടു; ദുബായില്‍ നിന്ന് വിമാനം രാത്രി 9.30ന്, നാടകീയതകള്‍ക്ക് വിരാമംറിയാദിലേക്കും ദമ്മാമിലേക്കുമുള്ളതും തിരിച്ചുമുള്ള സര്‍വീസ് ഡിസംബര്‍ 31 വരെ ഉണ്ടാകില്ല എന്നാണ് എയര്‍ ഇന്ത്യ എക്‌സ്പ്രസ് അറിയിച്ചിരിക്കുന്നത്. ഡിസംബര്‍ രണ്ടിന് ജിദ്ദയ്ക്കും മംഗളൂരുവിനുമിടയിലെ സര്‍വീസ് ആണ് തുടങ്ങുക എന്ന് എയര്‍ ഇന്ത്യ എക്‌സ്പ്രസ് അറിയിച്ചു.അതേസമയം, ഇന്‍ഡിഗോ വിമാനം സൗദി സര്‍വീസ് പുനരാരംഭിക്കാന്‍ തീരുമാനിച്ചു. എന്നാല്‍ ആകാശ എയര്‍ വിമാനങ്ങള്‍ സര്‍വീസ് തുടങ്ങാന്‍ ഇനിയും വളരെ വൈകും.മംഗളൂരു കൊല്ലം റൂട്ടില്‍ പുതിയ എക്‌സ്പ്രസ്; വൈകീട്ട് 6 മണിക്ക് പുറപ്പെടും, ടിക്കറ്റ് ബുക്കിങ് തുടങ്ങിജിദ്ദ വിമാനത്താവളത്തിലേക്കുള്ള സര്‍വീസ് ജനുവരി 10 വരെയും റിയാദിലേക്കുള്ള സര്‍വീസ് ജനുവരി 31 വരെയും ഉണ്ടാകില്ലെന്ന് ആകാശ എയര്‍ അറിയിച്ചു. റിയാദ് വിമാനത്താവളത്തിന് നേരെ ഹൂതികള്‍ ആക്രമണം നടത്തിയതോെടയാണ് ഇന്ത്യന്‍ വിമാന കമ്പനികള്‍ സൗദി സര്‍വീസുകള്‍ നിര്‍ത്തിവെച്ചത്.",
-      "url": "https://malayalam.oneindia.com/gulf/saudi-arabia-flight-service-air-india-extends-travel-suspension-ai-express-resume-on-december-2-605667.html",
-      "source": "Oneindia Malayalam",
+      "id": "1c9769f0cf71375d",
+      "title": "കിഫ്ബി 'പൂട്ടി'; 10000 കോടി കടമെടുക്കാം അനുവാദം നൽകി കേന്ദ്രം | Centre Allows Kerala to Borrow Rs 10,143.87 Crore More - Mathrubhumi",
+      "summary": "കിഫ്ബി 'പൂട്ടി'; 10000 കോടി കടമെടുക്കാം അനുവാദം നൽകി കേന്ദ്രം | Centre Allows Kerala to Borrow Rs 10,143.87 Crore More Mathrubhumi",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSWdKWjJINTR0ekdnNmQ0ZkZpYUIxb3VmVnV6Nnlqei1HdUw4YzVseDlkN2tVOV9IMlktZUF6QkQ0emhRd0dWTnRkak9ERFB0VzZRNk5NSnd1WElFLXVDUFppRUU1aHZWMUNrUG1rcEZhRWZpUjktY3lBeEVnb19rUVAyUElhRkpGTlplR2pTb1pFeWhhcXJLS3pn0gGfAUFVX3lxTE5scmZ4MnFUUVQzdFFQU0p1M050QWZ3VUdYVU01WWtCMGlNa1dXVTZGVUV0SEVlMTlXTkkzUzlCYWFlam9WeVJzRDh1dG1yRGJONlJZSkxGNHdLaVdMNWMxWVFQVVJtazNBcWFqQ282YXdJM3lRODBlN0VwS2dIbC1OS0RFcnljWnI0ZmM1OUM3MGpGaGlfNkY2RTBMcjlYbw?oc=5",
+      "source": "Mathrubhumi",
       "category": "general",
-      "published_at": "2026-11-29T13:15:41+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
+      "published_at": "2026-11-29T23:05:12+00:00",
+      "importance": 4,
+      "personal_score": 4.25,
       "entities": [
-        "സൗദി",
-        "അറേബ്യ",
-        "സര്",
-        "വീസ്",
-        "വൈകും",
-        "എയര്",
-        "ഇന്ത്യ",
-        "യാത്രാ",
-        "നിരോധനം",
-        "നീട്ടി",
-        "ജിദ്ദ",
-        "വിമാനം"
+        "കിഫ്ബി",
+        "പൂട്ടി",
+        "കോടി",
+        "കടമെടുക്കാം",
+        "അനുവാദം",
+        "നൽകി",
+        "കേന്ദ്രം",
+        "Centre Allows Kerala",
+        "Borrow Rs",
+        "Crore More",
+        "Mathrubhumi",
+        "Crore More Mathrubhumi"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "45d608a596c457cf",
+      "title": "Kerala News Today Live Updates: മുഖ്യമന്ത്രിയുടെ​ ആവശ്യം അംഗീകരിച്ച് കേന്ദ്രം; ഈ വർഷം 10,143.87 കോടി രൂപ കൂടി കടമെടുക്കാം - Indian Express Malayalam",
+      "summary": "Kerala News Today Live Updates: മുഖ്യമന്ത്രിയുടെ​ ആവശ്യം അംഗീകരിച്ച് കേന്ദ്രം; ഈ വർഷം 10,143.87 കോടി രൂപ കൂടി കടമെടുക്കാം Indian Express Malayalam",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQjR5UU9Rb21RdG16TDRhZlFxazlPZkF1cWhqYVp0MEpZeVZienByVWhRVGN1c28xeXRtckctVlZzQjk5Z05wN0pTbzlZdGhoSDlZVGY1WWZ6TDYyMmI4Z0Vxa0xoLW9JVTlsN1VRak1OZ19HSmo1UkxSNnpqQWVoTTkzSGVsTHhzZnd1N1NpNXZBUGF6RTFvYXdDcjBJNmt6U0dYQmtaaXJYSWVqOEszMFUxZUZLdkdMaVZuTXBXUkdvdWw0eElrOVRzS1piUHBRbjNZcFVZMDdvV0laUUpiYlF3UzdIU01lVGRIMy130gHuAUFVX3lxTE1CNHlRT1FvbVF0bXpMNGFmUXFrOU9mQXVxaGphWnQwSll5VmJ6cHJVaFFUY3VzbzF5dG1yRy1WVnNCOTlnTnA3SlNvOVl0aGhIOVlUZjVZZnpMNjIyYjhnRXFrTGgtb0lVOWw3VVFqTU5nX0dKajVSTFI2empBZWhNOTNIZWxMeHNmd3U3U2k1dkFQYXpFMW9hd0NyMEk2a3pTR1hCa1ppclhJZWo4SzMwVTFlRkt2R0xpVm5NcFdSR291bDR4SWs5VHNLWmJQcFFuM1lwVVkwN29XSVpRSmJiUXdTN0hTTWVUZEgzLXc?oc=5",
+      "source": "Indian Express Malayalam",
+      "category": "general",
+      "published_at": "2026-11-30T03:31:22+00:00",
+      "importance": 4,
+      "personal_score": 4.25,
+      "entities": [
+        "മുഖ്യമന്ത്രിയുടെ",
+        "ആവശ്യം",
+        "അംഗീകരിച്ച്",
+        "കേന്ദ്രം",
+        "വർഷം",
+        "കോടി",
+        "രൂപ",
+        "കൂടി",
+        "കടമെടുക്കാം",
+        "Kerala News Today Live",
+        "Updates",
+        "Indian Express Malayalam Kerala"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "a643ef85e62722a9",
+      "title": "Heavy rains continue to lash Kerala; IMD issues red alert for one district",
+      "summary": "As heavy rains continued to lash several parts of Kerala, the India Meteorological Department on Wednesday issued a red alert for Pathanamthitta district of the state. The IMD, in the evening, predicted thunderstorms with light to moderate rainfall and gusty winds at one or two places in Thiruvananthapuram, Kollam, Alappuzha, Pathanamthitta, Kottayam, Idukki, Ernakulam, Thrissur, Palakkad, Malappuram, Kozhikode, Wayanad and Kannur districts of the state. Earlier in the day, the IMD said that cyclonic circulations over Tamil Nadu were likely to cause moderate to medium rainfall accompanied by thunder and lightning in Kerala during the next five days. The heavy rains on Tuesday had inconvenienced the thousands of devotees trudging up to the hill-top shrine of Lord Ayyappa in Sabarimala in Pathanamthitta district as part of a pilgrimage during the two-month long annual Mandalam-Makaravilakku period.",
+      "url": "https://indianexpress.com/article/india/kerala/heavy-rains-lash-imd-red-alert-district-9038308",
+      "source": "Indian Express Kerala",
+      "category": "general",
+      "published_at": "2023-11-22T15:13:01+00:00",
+      "importance": 4,
+      "personal_score": 4.25,
+      "entities": [
+        "Heavy",
+        "IMD"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "e3c9ba3934a0419e",
-      "title": "കെഎസ്‌ആർടിസി സൂപ്പർഫാസ്റ്റ് മദ്യലഹരിയിൽ ഓടിച്ചു, രണ്ട് ഉദ്യോഗസ്ഥരെ സസ്‌പെൻഡ് ചെയ്‌തു - Kerala Kaumudi",
-      "summary": "കെഎസ്‌ആർടിസി സൂപ്പർഫാസ്റ്റ് മദ്യലഹരിയിൽ ഓടിച്ചു, രണ്ട് ഉദ്യോഗസ്ഥരെ സസ്‌പെൻഡ് ചെയ്‌തു Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0JyN1NIbk5GZU5RV3E1MjVJdEdSeDNaeWluc0hOdlpqREZvOTFPX01sRk1HV0lPSHd2cFA0ejNMTjNGN0VqWnFqc0pMYWZPdVhjVkJSa0JmSzg1TDVyR3puZVZEMDVJVXNhVE5vR1NJaEpxQnJGUFZ3RVc2TWtDMWJ4X0FZMWNhTmhyT1RjS25aRDg5aDF3ajJzWjVNTGc?oc=5",
-      "source": "Kerala Kaumudi",
+      "id": "ce348395afd58429",
+      "title": "Heavy rains lash Kerala, affect normal life; orange alert in Thiruvananthapuram",
+      "summary": "Meanwhile, the Central Water Commission (CWC) issued an orange alert for Aruvippuram station on Neyyar river in Thiruvananthapuram as the water level there was above the danger mark. Thunderstorms with lightning accompanied by gusty winds with speeds reaching 30-40 kmph, are very likely to occur at one or two places in Kerala from October 3 to 5, the IMD said. A holiday was declared by the district administration for educational institutions in Kottayam, Vaikom and Changanassery taluks where 17 relief camps are providing shelter to around 246 people due to flooding in those areas. The state has been receiving widespread rains for the last three-four days and numerous incidents of trees being uprooted, waterlogging and compound walls collapsing were reported in many places.",
+      "url": "https://indianexpress.com/article/india/kerala/heavy-rains-lash-kerala-affect-normal-life-orange-alert-in-thiruvananthapuram-8967116",
+      "source": "Indian Express Kerala",
       "category": "general",
-      "published_at": "2026-11-29T15:49:42+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
+      "published_at": "2023-10-03T16:00:22+00:00",
+      "importance": 4,
+      "personal_score": 4.25,
       "entities": [
-        "കെഎസ്",
-        "ആർടിസി",
-        "സൂപ്പർഫാസ്റ്റ്",
-        "മദ്യലഹരിയിൽ",
-        "ഓടിച്ചു",
-        "രണ്ട്",
-        "ഉദ്യോഗസ്ഥരെ",
-        "സസ്",
-        "പെൻഡ്",
-        "ചെയ്",
-        "Kerala Kaumudi"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "e17129dbdedc920f",
-      "title": "Sorry India; ഇൻഡ്യ നേതാക്കളുമായി നടത്തിയ ചർച്ച പരാജയം; ഡീ ലിമിറ്റേഷനിൽ BJPക്ക് ഒപ്പം തന്നെയെന്ന് DMK - Reporter Tv",
-      "summary": "Sorry India; ഇൻഡ്യ നേതാക്കളുമായി നടത്തിയ ചർച്ച പരാജയം; ഡീ ലിമിറ്റേഷനിൽ BJPക്ക് ഒപ്പം തന്നെയെന്ന് DMK Reporter Tv",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaUNyOFdfUjR2OEk5Nmc2alV5LWhORTdzU3lha21ncHBnek55d0JnSW5oNXUyWjhmbFJBenpRTTJ3WU1jckJQcWdqWW0zRTN2aGtHSllOY1pORUtjQWxWb09BY3ZUNmM2SHlkc3k5TzFpVWRwc01DM0lrUHRVYzBIV0ctLU56aHBCT190Zm45aVlkdkpBZHZ1X0t5LTNGLXZOZEVOVFYxa1k3ZTVzTExTbndmS2tIVlZ5dkhKU2ZaN3dQbmxZVHdrOGpud9IB0AFBVV95cUxPY2Y0VGpqYWhTcExlMnhhUFBsN3Z2U3BrSEE2dkliZzdzNy1tYWJxYXlYZzFPeFJ4NWhzSHNQLWtibmxnR2hGbVEyM0FBVUZsdHhCVnpjUlVNNUFZWklzX0M5REFOZFNIbEYta0NZdk5IVFQ5czBkbWNtVE1RZ1BTMzZ6YUY4N0hsSHM5Yk42ZlR2dzZ4dk9NN0dMTVRmZUZ2Nng0VWlEWnE2LTdkclVKcUk5VkVERUxPRlFldEpCSWhxUHptVGVqM3dmNzNYb2hK?oc=5",
-      "source": "Reporter Tv",
-      "category": "general",
-      "published_at": "2026-11-29T13:30:50+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "ഇൻഡ്യ",
-        "നേതാക്കളുമായി",
-        "നടത്തിയ",
-        "ചർച്ച",
-        "പരാജയം",
-        "ലിമിറ്റേഷനിൽ",
-        "ക്ക്",
-        "ഒപ്പം",
-        "തന്നെയെന്ന്",
-        "Sorry India",
-        "DMK",
-        "Reporter Tv Sorry India"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "562aab99b746c2bc",
-      "title": "പാർലമെന്റ് സമ്മേളനത്തിൽ പങ്കെടുക്കും,​ നടക്കുന്നത് തെറ്റായ പ്രചാരണമെന്ന് കെ സുധാകരൻ - Kerala Kaumudi",
-      "summary": "പാർലമെന്റ് സമ്മേളനത്തിൽ പങ്കെടുക്കും,​ നടക്കുന്നത് തെറ്റായ പ്രചാരണമെന്ന് കെ സുധാകരൻ Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNnBQb05iYTd5R3hMMF84MHpiX0h1bzQ1S29LY1hBOWxJRURhRWpOUWF2SWlmZWx1RFZ1aS16TGhvRGFuZHhEbFR2ak42RnNzZ1VjVnpnYVIxYmY5VmhfUHJHdFpCT3BtX091NkFmQjk2aENOdWF5UGFBRkY4UmxLUkFqYTZkRDlHazU2VU1nV3ZOVFV2Tjc3QVY0Q0lmS0Zh?oc=5",
-      "source": "Kerala Kaumudi",
-      "category": "general",
-      "published_at": "2026-11-29T15:42:10+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "പാർലമെന്റ്",
-        "സമ്മേളനത്തിൽ",
-        "പങ്കെടുക്കും",
-        "നടക്കുന്നത്",
-        "തെറ്റായ",
-        "പ്രചാരണമെന്ന്",
-        "സുധാകരൻ",
-        "Kerala Kaumudi"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "9070372bb9a4760b",
-      "title": "പ്രകടനം പോര, ഇ- വാഹനം ഒഴിവാക്കാൻ എം.വി.ഡി - Kerala Kaumudi",
-      "summary": "പ്രകടനം പോര, ഇ- വാഹനം ഒഴിവാക്കാൻ എം.വി.ഡി Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fdEVNZGRkdkRfbzQtRk1KWFNQV1UtdGowUFZDYzE1MHcyeEJ2dDN0NnR3MlJ3bkhISE5MWWFXb3c4ZURXeEpmTm15X21IV1lGLVBmWFlrR3F1MWVYa0RiYkhCc0ZMNzFtN1VV?oc=5",
-      "source": "Kerala Kaumudi",
-      "category": "general",
-      "published_at": "2026-11-29T19:06:00+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "പ്രകടനം",
-        "പോര",
-        "വാഹനം",
-        "ഒഴിവാക്കാൻ",
-        "Kerala Kaumudi"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "a444d650884382ca",
-      "title": "അപകടകരമായി കാർ ഓടിച്ച് അഭ്യാസപ്രകടനം: യുവാവിനെതിരെ കേസെടുത്തു - Kerala Kaumudi",
-      "summary": "അപകടകരമായി കാർ ഓടിച്ച് അഭ്യാസപ്രകടനം: യുവാവിനെതിരെ കേസെടുത്തു Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzd1prZWpwYkJyUHd6czhkeWtCWGM1T19LaTQzdHJGMzJrOWkxd25zVWt6bk1aM3oxcTRLcHdpbzRCWV9XZVQyOGl4bzB4ZXJfNUJrelRlVXNXSUIzczRDSDBqZ1I0N2NXMEZsQzZXNA?oc=5",
-      "source": "Kerala Kaumudi",
-      "category": "general",
-      "published_at": "2026-11-29T20:45:00+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "അപകടകരമായി",
-        "കാർ",
-        "ഓടിച്ച്",
-        "അഭ്യാസപ്രകടനം",
-        "യുവാവിനെതിരെ",
-        "കേസെടുത്തു",
-        "Kerala Kaumudi"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "f07f4724d118080d",
-      "title": "പട്ടാപ്പകൽ റിട്ട. അദ്ധ്യാപികയെ വീട്ടിൽ കെട്ടിയിട്ട് കവർച്ച - Kerala Kaumudi",
-      "summary": "പട്ടാപ്പകൽ റിട്ട. അദ്ധ്യാപികയെ വീട്ടിൽ കെട്ടിയിട്ട് കവർച്ച Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95cHNqRXpFSzlVbzNjY1NCS3VBT1ZXVnU0RklZTktZcnVGcFJkMU1lcW9xTF8zMEZjanJ4UG1TMFhEV28yQWNQOTVuWUNFWmdYMXhZWUZNeHJjZFBaSGtBRnJvcnA2RkU2SWt1WHRBOA?oc=5",
-      "source": "Kerala Kaumudi",
-      "category": "general",
-      "published_at": "2026-11-29T19:59:08+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "പട്ടാപ്പകൽ",
-        "റിട്ട",
-        "അദ്ധ്യാപികയെ",
-        "വീട്ടിൽ",
-        "കെട്ടിയിട്ട്",
-        "കവർച്ച",
-        "Kerala Kaumudi"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "e7ff5a45ca919029",
-      "title": "വനിതാ ഗേറ്റ് കീപ്പർക്കു നേരെ ആക്രമണം - Kerala Kaumudi",
-      "summary": "വനിതാ ഗേറ്റ് കീപ്പർക്കു നേരെ ആക്രമണം Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10X29wSGhpaWIzVi1ESU5HRHNvRENIX3p1bHg2Q3NhT3pMOUgyUUhlVUhHMm15TVo2UXB2bWZlamRPMU1Hemw0Ty1vNTdFVUEwam5pSWhIa0VjODRlbkJBMkFEUmE?oc=5",
-      "source": "Kerala Kaumudi",
-      "category": "general",
-      "published_at": "2026-11-29T20:37:00+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "വനിതാ",
-        "ഗേറ്റ്",
-        "കീപ്പർക്കു",
-        "നേരെ",
-        "ആക്രമണം",
-        "Kerala Kaumudi"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "5a45f0e2b1e19b12",
-      "title": "ട്രെയിനിൽ 16കാരിയെ ഉപദ്രവിച്ചയാൾ അറസ്റ്റിൽ - Kerala Kaumudi",
-      "summary": "ട്രെയിനിൽ 16കാരിയെ ഉപദ്രവിച്ചയാൾ അറസ്റ്റിൽ Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOeTJnanh4Ykcwbl9NWWpFWXM2ZEJRSlNkVUFHTEtWX0ktZUhHTzdtcXMzaS1TdnJPcllfWE5HNDBVNTRYMVNPb0pWZGVkcW90ZWVzTWp2QnV4bUFFM1ZNWDJVMk1SSGtpRXZUbkRnVQ?oc=5",
-      "source": "Kerala Kaumudi",
-      "category": "general",
-      "published_at": "2026-11-29T20:28:00+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "ട്രെയിനിൽ",
-        "കാരിയെ",
-        "ഉപദ്രവിച്ചയാൾ",
-        "അറസ്റ്റിൽ",
-        "Kerala Kaumudi"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "f520201a105130ed",
-      "title": "മെഡലിൽ തീർത്ഥയ്‌ക്ക് സ്വപ്‌ന സാഫല്യം - Kerala Kaumudi",
-      "summary": "മെഡലിൽ തീർത്ഥയ്‌ക്ക് സ്വപ്‌ന സാഫല്യം Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1NVVuMVBYMlgxVXhBTU1aYmVFbTRZMTkxbWh2aGRkVm1XQVpjMGU0QlNiVlVrVEJtZFFlSmNXS3M5elF2MGh6VWYyd0J5SjlvZG9xZXIwb3hnYmM2SDB2TWVVUEVhOFhS?oc=5",
-      "source": "Kerala Kaumudi",
-      "category": "general",
-      "published_at": "2026-11-29T21:07:00+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "മെഡലിൽ",
-        "തീർത്ഥയ്",
-        "ക്ക്",
-        "സ്വപ്",
-        "സാഫല്യം",
-        "Kerala Kaumudi"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "4cecf8f48d8820e3",
-      "title": "ഡീലിമിറ്റേഷൻ ബില്ലിലെ നിലപാടിൽ നിന്ന് പിന്നോട്ടില്ലെന്ന് എംകെ സ്‌റ്റാലിൻ; ഇന്ത്യ സഖ്യത്തിന്റെ നീക്കം പരാജയം",
-      "summary": "കോൺഗ്രസ് അധ്യക്ഷൻ മല്ലികാർജുൻ ഖാർഗെയുടെ നേതൃത്വത്തിൽ സോണിയ ഗാന്ധി, രാഹുൽ ഗാന്ധി, മറ്റ് പ്രതിപക്ഷ നേതാക്കൾ എന്നിവരടങ്ങിയ മുതിർന്ന ഇന്ത്യ സഖ്യ പ്രതിനിധി സംഘമാണ് ഡിഎംകെ അധ്യക്ഷനെ കാണാൻ എത്തിയത്.കേന്ദ്രത്തിന്റെ ഡിലിമിറ്റേഷൻ ബില്ലുകൾക്കുള്ള പിന്തുണ പിൻവലിക്കാൻ പാർട്ടിയെ പ്രേരിപ്പിക്കാനുള്ള ശ്രമത്തിലാണ് ഇന്ത്യ സഖ്യ നേതാക്കൾ ഒന്നടങ്കം ചെന്നൈയിൽ എത്തിയത്. എന്നാൽ പുതുക്കിയ നിർദ്ദേശത്തെ പിന്തുണയ്ക്കാനുള്ള തീരുമാനത്തിൽ പാർട്ടി ഉറച്ചുനിന്നതോടെ ഈ വരവ് വെറുതെയായി.കേന്ദ്രത്തിന്റെ ഡിലിമിറ്റേഷൻ നിർദ്ദേശത്തിന് ഡിഎംകെ പിന്തുണ പ്രഖ്യാപിച്ചതിന് തൊട്ടുപിന്നാലെയാണ് അൽവാർപേട്ടിലെ സ്‌റ്റാലിന്റെ വസതിയിൽ യോഗം നടന്നത്.850 സീറ്റുകളിലേക്ക് ലോക്‌സഭയുടെ വിപുലീകരണം ഇന്ത്യയുടെ തിരഞ്ഞെടുപ്പ് ഭൂപടത്തിലും സംസ്ഥാനങ്ങളുടെ, പ്രത്യേകിച്ച് ദക്ഷിണേന്ത്യയിലെ രാഷ്ട്രീയ പ്രാതിനിധ്യത്തിലും ദൂരവ്യാപകമായ പ്രത്യാഘാതങ്ങൾ ഉണ്ടാക്കുമെന്ന് സ്‌റ്റാലിനെ ബോധ്യപ്പെടുത്താൻ പ്രതിനിധി സംഘം ശ്രമിച്ചതായാണ് റിപ്പോർട്ടുകൾ സൂചിപ്പിക്കുന്നത്. ലോക്‌സഭയിലെ അംഗബലം 850 സീറ്റുകളായി ഉയർത്തുന്നത് അടിസ്ഥാനപരമായി തിരഞ്ഞെടുപ്പ് മണ്ഡലങ്ങളുടെ സ്വഭാവത്തെ മാറ്റുമെന്നും ഇന്ത്യയുടെ ജനാധിപത്യ, ഫെഡറൽ ഘടനയെ ബാധിക്കുമെന്നും അദ്ദേഹം വാദിച്ചു.2027 ലെ സെൻസസ് ഡാറ്റ ഉപയോഗിച്ച് നിയോജകമണ്ഡല അതിർത്തികൾ പുനർനിർമ്മിക്കുമ്പോൾ നിലവിലുള്ള 543 ലോക്‌സഭാ സീറ്റുകൾ നിലനിർത്തുന്നതിനെ അടിസ്ഥാനമാക്കി കോൺഗ്രസ് ഒരു ബദൽ നിർദ്ദേശിച്ചിട്ടുണ്ട്. ഡിഎംകെ നേരത്തെ ഡിലിമിറ്റേഷൻ നിർദ്ദേശത്തെ എതിർത്തിരുന്നുവെങ്കിലും പാർട്ടിയുടെ പ്രധാന ആവശ്യങ്ങൾ കൂടി കേന്ദ്രം ഉൾപ്പെടുത്തിയതിന് ശേഷം പുതുക്കിയ ബില്ലുകൾക്ക് പിന്തുണ പ്രഖ്യാപിച്ചു.തമിഴ്‌നാടിന്റെ നിലവിലുള്ള ലോക്‌സഭാ സീറ്റുകളുടെ വിഹിതം കുറയുന്നില്ലെന്ന് ഉറപ്പാക്കുന്നതും 1971 ലെ സെൻസസിന്റെ അടിസ്ഥാനത്തിൽ സംസ്ഥാനങ്ങൾക്കിടയിൽ പാർലമെന്ററി പ്രാതിനിധ്യത്തിന്റെ അനുപാതം നിലനിർത്തുന്നതും ഇതിൽ ഉൾപ്പെടുന്നു.",
-      "url": "https://malayalam.oneindia.com/news/india/mk-stalin-stands-firm-on-his-stance-regarding-the-delimitation-bill-india-alliances-move-fails-605673.html",
-      "source": "Oneindia Malayalam",
-      "category": "general",
-      "published_at": "2026-11-29T14:23:15+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "ഡീലിമിറ്റേഷൻ",
-        "ബില്ലിലെ",
-        "നിലപാടിൽ",
-        "നിന്ന്",
-        "പിന്നോട്ടില്ലെന്ന്",
-        "എംകെ",
-        "റ്റാലിൻ",
-        "ഇന്ത്യ",
-        "സഖ്യത്തിന്റെ",
-        "നീക്കം",
-        "പരാജയം",
-        "MK Stalin Stands Firm"
+        "Heavy",
+        "Thiruvananthapuram"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "2730ab7df238b81b",
-      "title": "ഇന്നും നാളെയും ഒറ്റപ്പെട്ട മഴ - Kerala Kaumudi",
-      "summary": "ഇന്നും നാളെയും ഒറ്റപ്പെട്ട മഴ Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MNW5hamg5QUNDWWpNZ2g4d3FaS1J3S3ZBZnVqQm9iUUdmTHpoTWlJTVQtQU5sUTlTZzhFc0lOZmVYXzkyXzJ1NVhKTmI1MFNyVU9JWXJFQ2F1TGJhLTlYTURrYw?oc=5",
-      "source": "Kerala Kaumudi",
+      "id": "f9051a13f61dc40a",
+      "title": "Against all odds, Athira wheels her way into Indian Foreign Service",
+      "summary": "THIRUVANANTHAPURAM In a remarkable triumph of determination over adversity, Athira Sugathan K., a native of Kozhikode, has secured a place in the Indian Foreign Service (IFS) in what could potentially be a historic first for wheelchair users in India. The BDS graduate, who secured an All India Rank of 483 in the UPSC Civil Services Examination, 2025, in her fourth attempt, received her service allocation intimation from the Department of Personnel and Training (DoPT) on Sunday. She presently guides numerous students who are part of the Project Chithrashalabham, a free civil services coaching initiative for differently-abled students at Absolute IAS Academy in Thiruvananthapuram, of which she too has been a beneficiary. Her mother, Mini, is also an LIC agent, while her sister, Anagha, who was pursuing psychology when the accident occurred, changed her academic stream to nursing to support and care for Athira.",
+      "url": "https://www.thehindu.com/news/national/kerala/against-all-odds-athira-wheels-her-way-into-indian-foreign-service/article71758155.ece",
+      "source": "The Hindu Kerala",
       "category": "general",
-      "published_at": "2026-11-29T21:07:00+00:00",
+      "published_at": "2026-11-29T15:20:45+00:00",
       "importance": 3,
       "personal_score": 3.25,
       "entities": [
-        "ഇന്നും",
-        "നാളെയും",
-        "ഒറ്റപ്പെട്ട",
-        "Kerala Kaumudi"
+        "Against",
+        "Athira",
+        "Indian Foreign Service"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "151e7701a08f2391",
+      "title": "ജനന-മരണ രജിസ്‌ട്രേഷൻ ചട്ടങ്ങളിൽ മാറ്റം; പേരിനൊപ്പം ഇനിമുതൽ ഇനീഷ്യൽ പാടില്ല, ലിംഗവിഭാഗത്തിൽ ട്രാൻസ്ജെൻഡർ ഉൾപ്പെടുത്തി | Kerala Amends Birth and Death Registration Rules, Bans Initials - Mathrubhumi",
+      "summary": "ജനന-മരണ രജിസ്‌ട്രേഷൻ ചട്ടങ്ങളിൽ മാറ്റം; പേരിനൊപ്പം ഇനിമുതൽ ഇനീഷ്യൽ പാടില്ല, ലിംഗവിഭാഗത്തിൽ ട്രാൻസ്ജെൻഡർ ഉൾപ്പെടുത്തി | Kerala Amends Birth and Death Registration Rules, Bans Initials Mathrubhumi",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTGV2ckRLeDJjck5uOUl2RmZ5c3BObnVTcGVMYmRkUEM0WFlBSEtnU3BwYUxSQ29JNk9ZamlGWThyZFJVSHZRbkFpak9RdDFjdUtKeVhUZU9ybFcxOV85Vk5WM0ZnQUxhMC1yeFJQTHFhWklTbEdfM3RNWlV6dDhjMG1iUlgycWFBN3luUEhNb2pnaXhZanZJQU9XNFZVZ9IBowFBVV95cUxOTWRKZThscl9NVENiRjZ3M1VOMDV3S0luWjRZLVpaYXhrcjkzdzhLWWhQT19xSGwzMXVnVzRXN3VQdWNGMWFVSDFQbDNtelhkQVVpM01pc184bng5dDRlYUw0RlRiUUVPbkV3eXhEbG5ISE5OaWlOZ3QwMGxhOUlfeWZNbTJoWWdJUmdlNnhDb2F0WUxaWDhLVEFGZWxodXA2M1lr?oc=5",
+      "source": "Mathrubhumi",
+      "category": "general",
+      "published_at": "2026-11-29T02:10:05+00:00",
+      "importance": 3,
+      "personal_score": 3.25,
+      "entities": [
+        "ജനന",
+        "മരണ",
+        "രജിസ്",
+        "ട്രേഷൻ",
+        "ചട്ടങ്ങളിൽ",
+        "മാറ്റം",
+        "പേരിനൊപ്പം",
+        "ഇനിമുതൽ",
+        "ഇനീഷ്യൽ",
+        "പാടില്ല",
+        "ലിംഗവിഭാഗത്തിൽ",
+        "ട്രാൻസ്ജെൻഡർ"
       ],
       "summary_method": "rss_fallback"
     },
     {
-      "id": "a51626eaed978629",
-      "title": "എതിർത്തു തോല്പിക്കണം: ഇടതുപാ‌ർട്ടികൾ - Kerala Kaumudi",
-      "summary": "എതിർത്തു തോല്പിക്കണം: ഇടതുപാ‌ർട്ടികൾ Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwZ1BxcDJuQjJ6NHdnSUQ0dzdIOUNkSGxNekJSWW1lUWRhTXFfTVR4bUNEMHYtZ3c0RDE3aDhoWVlXZEdLdFJtTUQ5aGJPZDVFa2tMT0owUlVjbndMUTZSdkFrVXZibHlX?oc=5",
-      "source": "Kerala Kaumudi",
+      "id": "b74b10de9857b188",
+      "title": "Political activities restricted in colleges under Kerala University of Health Sciences",
+      "summary": "Thrissur The Kerala University of Health Sciences (KUHS) has imposed restrictions on political activities in colleges affiliated to it, making prior permission from the respective institution heads mandatory for organising demonstrations, meetings and displaying posters or banners on campuses. Abdul Khader has termed the KUHS governing council’s decision to prohibit student political activities on campuses affiliated to the university as undemocratic and regressive. In a statement, he said there could be no justification for banning politics in the medical education sector in a free and sovereign country. He alleged that the KUHS governing council was dominated by bureaucratic authoritarianism and pointed out that the committee that took the decision had neither elected representatives nor student representatives.",
+      "url": "https://www.thehindu.com/news/national/kerala/political-activities-restricted-in-colleges-under-kerala-university-of-health-sciences/article71757483.ece",
+      "source": "The Hindu Kerala",
       "category": "general",
-      "published_at": "2026-11-29T20:20:00+00:00",
+      "published_at": "2026-11-29T14:56:46+00:00",
       "importance": 3,
       "personal_score": 3.25,
       "entities": [
-        "എതിർത്തു",
-        "തോല്പിക്കണം",
-        "ഇടതുപാ",
-        "ർട്ടികൾ",
-        "Kerala Kaumudi"
+        "Political",
+        "Kerala University",
+        "Health Sciences Prior"
       ],
-      "summary_method": "rss_fallback"
+      "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "d7b4905697833015",
-      "title": "കേരളം വികസന സമ്മിറ്റ് വിഷൻ 2047 - LOCAL - ERNAKULAM - Kerala Kaumudi",
-      "summary": "കേരളം വികസന സമ്മിറ്റ് വിഷൻ 2047 - LOCAL - ERNAKULAM Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zd3FYdG9oUXd2R0twamRxRHFtdkdodkgzR3dKREpHbGNadVA5SlVqenFsbHRHUjk2Zk90dGxMYUszblJVTzVUZU55ZGROcmZoSHo3SGZUZUxSblk0ME4yRmJGVjlRQV93N2hYUUxiQ0NKbm5iUURBb3hnTjI1cEU?oc=5",
-      "source": "Kerala Kaumudi",
+      "id": "a137ce2e0b6f3606",
+      "title": "Keralam rolls out a uniform cancer screening protocol",
+      "summary": "Thiruvananthapuram Keralam is rolling out a new cancer screening protocol that replaces the State’s scattered, fragmented screening initiatives with a standardised, population-based programme that spells out the pathway from early diagnosis to a cancer care continuum. Another major change is the adoption of Human Papillomavirus (HPV) DNA testing as the primary screening method for cervical cancer in women aged 30-50, replacing routine dependence on Pap smears and VIA (visual inspection with acetic acid), which require more human resources, repeated training, and robust quality assurance systems. The protocol thus adopts a readiness-first approach: it points out that the required human resources, diagnostic capacity, referral pathways, multidisciplinary team (MDT) structures and financing arrangements must be firmly in place before digital monitoring systems, portals and data collection mechanisms can deliver meaningful results. Individuals detected through screening will be assessed, staged and treated based on MDT decisions, ensuring appropriate use of district-level services, rational referral to tertiary centres, and systematic reverse referral for follow-up and palliative care.",
+      "url": "https://www.thehindu.com/news/national/kerala/keralam-rolls-out-a-uniform-cancer-screening-protocol/article71754441.ece",
+      "source": "The Hindu Kerala",
       "category": "general",
-      "published_at": "2026-11-29T20:18:00+00:00",
+      "published_at": "2026-11-29T15:14:14+00:00",
       "importance": 3,
       "personal_score": 3.25,
       "entities": [
-        "കേരളം",
-        "വികസന",
-        "സമ്മിറ്റ്",
-        "വിഷൻ",
-        "LOCAL",
-        "ERNAKULAM",
-        "Kerala Kaumudi",
-        "ERNAKULAM Kerala Kaumudi"
+        "Keralam",
+        "Kerala Health System Improvement",
+        "Programme",
+        "Kerala Cancer Control Strategy"
       ],
-      "summary_method": "rss_fallback"
+      "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "99fdefac59e55cde",
-      "title": "ഫ്ളാഷ് മോബ് സംഘടിപ്പിച്ചു - LOCAL - ALAPPUZHA - Kerala Kaumudi",
-      "summary": "ഫ്ളാഷ് മോബ് സംഘടിപ്പിച്ചു - LOCAL - ALAPPUZHA Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiVjNaRnU0cHRXT25zeXFjSjlCRElHdXlUUVlGb3c1TEw0c0lLZlNSeFd2QTVBMU1SLXpYdVNfVnZyY3JpSVRRbTNkVS1lbV9JM2llc0ZkUlZia3k3X1BCSWphQzd3Z1dtNnRmOHA5aDJGdFByTUdIVnA1RFQtN00?oc=5",
-      "source": "Kerala Kaumudi",
+      "id": "73bd07e9d05cdcc0",
+      "title": "Keralam’s new anti-ragging Bill proposes wider definition of ragging",
+      "summary": "The proposed law, which will be tabled by Home Minister Ramesh Chennithala and replace the existing Kerala Prohibition of Ragging Act of 1998, also envisages a mandatory 60-day ‘safe beginning’ period for every newly admitted student. Personal details During the period, any interaction between freshers and senior students will require written permission from the head of the institution, must take place in the presence of a nominated teacher, and must be video-recorded with footage preserved for six months. Hostels will be required to accommodate freshers separately, maintain the availability of wardens round-the-clock, prohibit student organisations from occupying hostel rooms and install CCTV cameras with at least three months of backup at all entrances and fresher blocks. In addition, institutional heads who fail to forward a prima facie complaint to the police within 24 hours or attempt to cover up an incident will be deemed participants in the crime, and face up to two years of imprisonment and a ₹2-lakh fine.",
+      "url": "https://www.thehindu.com/news/national/kerala/keralams-new-anti-ragging-bill-proposes-wider-definition-of-ragging/article71757478.ece",
+      "source": "The Hindu Kerala",
       "category": "general",
-      "published_at": "2026-11-29T20:04:00+00:00",
+      "published_at": "2026-11-29T13:51:29+00:00",
       "importance": 3,
       "personal_score": 3.25,
       "entities": [
-        "ഫ്ളാഷ്",
-        "മോബ്",
-        "സംഘടിപ്പിച്ചു",
-        "LOCAL",
-        "ALAPPUZHA",
-        "Kerala Kaumudi",
-        "ALAPPUZHA Kerala Kaumudi"
+        "Keralam",
+        "Bill",
+        "Kerala Sidharthan Prohibition",
+        "Ragging",
+        "Student Welfare Bill",
+        "Its"
       ],
-      "summary_method": "rss_fallback"
+      "summary_method": "tfidf_extractive_full_article"
     },
     {
       "id": "57614b1775ef742a",
@@ -963,51 +691,55 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "35e66838725e2f3e",
-      "title": "‘മൻ കി ബാത്തിന്റെ’ 140-ാം എപ്പിസോഡിൽ പ്രധാനമന്ത്രിയുടെ അഭിസംബോധന (29.11.2026) - PM India",
-      "summary": "‘മൻ കി ബാത്തിന്റെ’ 140-ാം എപ്പിസോഡിൽ പ്രധാനമന്ത്രിയുടെ അഭിസംബോധന (29.11.2026) PM India",
-      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPU2o0SEdiaXp2MGtIV3RlNFF5VGViR1hiNThMVy1rNEZMRVQyUkpCZ3JmTFdzT1c4SVgtTGZ5QU1BVWpaaTVwd0xfcGktZm83NzQ4cXBTQ1Fka1huLXFmMDRwdmlMR0ZJdlZMRnJJTVhTMnlrdTlXME9pYnpyRUFlejlCX1gtWEFranlydmJmNWwxWTkxNTE1c2V0R191LThkWGZlQjUzRTVvcm9zVmdvWjJ5UHNHamF3VUg5SG5TU3RCZmQwT0pPNVduaklBSENnWWo2bjJiNjBnQm1KakZGNW9UVk5LLWIxcDVCbWc4Z1pOUWJzc2pxR3JTT2JUNGZBNVdteU02WUtfTEdhTDhRT29VX2h2Z2tkRHRBS1VyUzVlU0cyc2JEV3NfTFJ1Z096QWR2enktVlphX0ltUFJKSVM1LWxVbmNqQ3NwcU8xNXFXd1lsamRqSHMxRDlFTUpIYk45Z0plWQ?oc=5",
-      "source": "PM India",
-      "category": "general",
-      "published_at": "2026-11-29T10:58:53+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
-      "entities": [
-        "ബാത്തിന്റെ",
-        "എപ്പിസോഡിൽ",
-        "പ്രധാനമന്ത്രിയുടെ",
-        "അഭിസംബോധന",
-        "PM India"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "63738a025497d987",
-      "title": "സ്കൂൾ ബസുകളിലെ ബാറ്ററി വയറുകൾ മോഷ്ടിച്ച അന്യസംസ്ഥാനക്കാർ പിടിയിൽ - Kerala Kaumudi",
-      "summary": "സ്കൂൾ ബസുകളിലെ ബാറ്ററി വയറുകൾ മോഷ്ടിച്ച അന്യസംസ്ഥാനക്കാർ പിടിയിൽ Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CODlfUy1wdm0zdFN2VFByM0ZNT0FyRUVIRTRpTE00TG5TSk9TX1p1QTlOVVJ2Mm45YU45cV9SUzYxTmRyM3R1aDJjM1BTN1E1Q0VHVmtPVEEyZWgybFYzSk9CZGdhZGdOU3RPdmI1cw?oc=5",
+      "id": "1ee624311cbea3ae",
+      "title": "ദുബായ് ചികിത്സയിൽ ദുരൂഹത: കെ.സുധാകരൻ ഡിസ്ചാർജ് വാങ്ങി; ഡൽഹിയിലേക്ക്; ഇന്ന് ലോക് സഭയിൽ‌? - Kerala Kaumudi",
+      "summary": "ദുബായ് ചികിത്സയിൽ ദുരൂഹത: കെ.സുധാകരൻ ഡിസ്ചാർജ് വാങ്ങി; ഡൽഹിയിലേക്ക്; ഇന്ന് ലോക് സഭയിൽ‌? Kerala Kaumudi",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmYnpjam96d1JGQUFSZUdtUkZrbVR5NzdDcWlBUVBXLURsUTFJOGU1TXB5Yk9kZzBtd2ZGQzU0eTNQYVp3ZE9tNUFRRlNSVjRMRHBOYnhQQ2lQelY5UE9aZ01ud0djUDFLS251V0dGVmpKaDQ?oc=5",
       "source": "Kerala Kaumudi",
       "category": "general",
-      "published_at": "2026-11-29T19:52:39+00:00",
+      "published_at": "2026-11-29T18:41:00+00:00",
       "importance": 3,
       "personal_score": 3.25,
       "entities": [
-        "സ്കൂൾ",
-        "ബസുകളിലെ",
-        "ബാറ്ററി",
-        "വയറുകൾ",
-        "മോഷ്ടിച്ച",
-        "അന്യസംസ്ഥാനക്കാർ",
-        "പിടിയിൽ",
+        "ദുബായ്",
+        "ചികിത്സയിൽ",
+        "ദുരൂഹത",
+        "സുധാകരൻ",
+        "ഡിസ്ചാർജ്",
+        "വാങ്ങി",
+        "ഡൽഹിയിലേക്ക്",
+        "ഇന്ന്",
+        "ലോക്",
+        "സഭയിൽ",
         "Kerala Kaumudi"
       ],
       "summary_method": "rss_fallback"
     },
     {
-      "id": "032d639a2f414b9a",
+      "id": "f0108e168ecf21a1",
+      "title": "പൊലീസാണെന്ന് തെറ്റിദ്ധരിപ്പിച്ച് യുവാവിനെ തട്ടിക്കൊണ്ടുപോയി മർദ്ദിച്ചു - Kerala Kaumudi",
+      "summary": "പൊലീസാണെന്ന് തെറ്റിദ്ധരിപ്പിച്ച് യുവാവിനെ തട്ടിക്കൊണ്ടുപോയി മർദ്ദിച്ചു Kerala Kaumudi",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rbHBWM2pTcXdlRElkclBKQWFNRHBaa18zbnpzYWJua2FoZ1ZiVHRjNGFQUlVMbHltUkt5MV8tb2lNNWZxeFdlblA4MW1OendVWkItMnJHSkUwMVdYaDNHS1ZTSVBJRjh6MDR2UlBFbw?oc=5",
+      "source": "Kerala Kaumudi",
+      "category": "general",
+      "published_at": "2026-11-29T20:36:00+00:00",
+      "importance": 3,
+      "personal_score": 3.25,
+      "entities": [
+        "പൊലീസാണെന്ന്",
+        "തെറ്റിദ്ധരിപ്പിച്ച്",
+        "യുവാവിനെ",
+        "തട്ടിക്കൊണ്ടുപോയി",
+        "മർദ്ദിച്ചു",
+        "Kerala Kaumudi"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "4e912bf49dbab668",
       "title": "വെള്ളം കുടിച്ച് വാട്ടർ അതോറിട്ടി! വരുമാനം 100 കോടി,​ ബാദ്ധ്യത 1478 കോടി - Kerala Kaumudi",
       "summary": "വെള്ളം കുടിച്ച് വാട്ടർ അതോറിട്ടി! വരുമാനം 100 കോടി,​ ബാദ്ധ്യത 1478 കോടി Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hbUw4WFRKWHlLbXFWb1VHek1DODlYRWxSdlVPLURPdEpyLThlOFBWUm9hcnpkTzZ0dVgwaGxwM0VBV1g2aTJHNmh4c2w4ZWJuRXFmbkwtekI4X3FNOTMyS0p3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjaDJSbThUVHMtQkV4c2hOZmRyXzU1Y1Q0bE4wSjRmZW4xUlZrN2E2dnJySXhlTkRENGdMRUY1cEQ3eVZkNUNPbGJXZDRVallnWlZjQlN6R1pOdEFXVjJjNnczT2xRVE0?oc=5",
       "source": "Kerala Kaumudi",
       "category": "general",
       "published_at": "2026-11-29T21:10:00+00:00",
@@ -1026,94 +758,232 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "35a9f4fd21d2590f",
-      "title": "ജൈവവൈവിദ്ധ്യ സംരക്ഷണത്തിന് ഇനി 'ഷീ ബയോ സെൽ' - LOCAL - THIRUVANANTHAPURAM - Kerala Kaumudi",
-      "summary": "ജൈവവൈവിദ്ധ്യ സംരക്ഷണത്തിന് ഇനി 'ഷീ ബയോ സെൽ' - LOCAL - THIRUVANANTHAPURAM Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzRGeTBKaXlmb0Z0aGgyNHo2SGRRZnd6QVZrUWdUNWZPbnZLbmJlMXJWTkhPQy02V0ZfelBDX0NoNWJjaGJuemZFN29XVDNmR3RIb3FvVkh3UkZIVkhnU2IzeE9ob3ZkOUJSRUNBNXpKQXQ1dzZuSi1FTHZmY0t5eDJoZzBxa0xlLVZFUVUteWl3TXk4QjFsSw?oc=5",
-      "source": "Kerala Kaumudi",
+      "id": "d1ee1b496098869d",
+      "title": "പത്ത് വർഷത്തിന് ശേഷം സൂപ്പർ ലീഗിൽ; കേരളത്തിന്റെ ആദ്യ പരീക്ഷണം നാളെ വിദർഭയ്‌ക്കെതിരെ - Indian Express Malayalam",
+      "summary": "പത്ത് വർഷത്തിന് ശേഷം സൂപ്പർ ലീഗിൽ; കേരളത്തിന്റെ ആദ്യ പരീക്ഷണം നാളെ വിദർഭയ്‌ക്കെതിരെ Indian Express Malayalam",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNREh3U2pFMGdnNDBJZk9kNGVaT0xsR09RNldLOEV5T2hGWUpoYnFqUmRrbGdDTGhKVW40RV8xYW1rZmRGamZ3TWIxVEhkaVJRQ251MGRFZFlXMzRnSS1YX1pDZ2xfb19ZOUYyZXB1aHlHU2VBaG14NkdLNjdDOTM3MUpaMFhXVzNzQlkyLVJjaXYtNTFudU5adnQxa3lEYXZNb3piYUxpQkt4NUMxR1hra3g1SjRXc1FCTWfSAboBQVVfeXFMTURId1NqRTBnZzQwSWZPZDRlWk9MbEdPUTZXSzhFeU9oRllKaGJxalJka2xnQ0xoSlVuNEVfMWFta2ZkRmpmd01iMVRIZGlSUUNudTBkRWRZVzM0Z0ktWF9aQ2dsX29fWTlGMmVwdWh5R1NlQWhteDZHSzY3QzkzNzFKWjBYV1czc0JZMi1SY2l2LTUxbnVOWnZ0MWt5RGF2TW96YmFMaUJLeDVDMUdYa2t4NUo0V3NRQk1n?oc=5",
+      "source": "Indian Express Malayalam",
       "category": "general",
-      "published_at": "2026-11-29T20:29:00+00:00",
+      "published_at": "2026-11-29T15:15:19+00:00",
       "importance": 3,
       "personal_score": 3.25,
       "entities": [
-        "ജൈവവൈവിദ്ധ്യ",
-        "സംരക്ഷണത്തിന്",
-        "ഇനി",
-        "ബയോ",
-        "സെൽ",
-        "LOCAL",
-        "THIRUVANANTHAPURAM",
-        "Kerala Kaumudi",
-        "THIRUVANANTHAPURAM Kerala Kaumudi"
+        "പത്ത്",
+        "വർഷത്തിന്",
+        "ശേഷം",
+        "സൂപ്പർ",
+        "ലീഗിൽ",
+        "കേരളത്തിന്റെ",
+        "ആദ്യ",
+        "പരീക്ഷണം",
+        "നാളെ",
+        "വിദർഭയ്",
+        "ക്കെതിരെ",
+        "Indian Express Malayalam"
       ],
       "summary_method": "rss_fallback"
     },
     {
-      "id": "4de6290fec6cc828",
-      "title": "കല്ലാറിൽ കാട്ടാനകൾ സ്കൂൾ മതിൽ തകർത്തു - LOCAL - THIRUVANANTHAPURAM - Kerala Kaumudi",
-      "summary": "കല്ലാറിൽ കാട്ടാനകൾ സ്കൂൾ മതിൽ തകർത്തു - LOCAL - THIRUVANANTHAPURAM Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTTE4UEF2dy1sUFdya2Y0QW93Tzc5b3ViT0FwZ1hfbWdpVnVhSXJWanc4UmQ3MFZIdVNMSWRrNE1rNFBLeXg5RmE5eW1fcUkxTjNya0s4VzVfR0o5OF81Y1k0bnQ2UE1nVm9naS0tbEVvdFdvaU5TUUdNblViRnh5S2tRVm5fOXZoRWdQQTlGOXlmNm44T3p1aA?oc=5",
-      "source": "Kerala Kaumudi",
+      "id": "492429d8af9b3273",
+      "title": "Shop owned by father of student protester at Keralam’s Sanskrit university gutted",
+      "summary": "PALAKKAD A roadside shop belonging to the father of a student who played an active role in a protest at the Sree Sankaracharya University of Sanskrit at Kalady was allegedly set on fire by unidentified persons on Saturday night (November 28, 2026). Relief for suspended Sanskrit varsity students, Kerala High Court quashes suspension, guilty report Relief for suspended Sanskrit varsity students, Kerala High Court quashes suspension, guilty report The University was also instructed to hold a separate examination for the suspended students, as undertaken before the Supreme Court, within six weeks Relief for suspended Sanskrit varsity students, Kerala High Court quashes suspension, guilty report storyline 1 The police from Kottayi station have registered a complaint and launched an investigation. Shashi had also been preparing to open a tea shop nearby and had stored the materials needed for the new venture in the existing shop. The family has alleged that there was no apparent natural cause for the fire and suspects that someone deliberately set the shop ablaze.",
+      "url": "https://www.thehindu.com/news/national/kerala/shop-owned-by-father-of-student-protester-at-keralams-kalady-university-gutted/article71757298.ece",
+      "source": "The Hindu Kerala",
       "category": "general",
-      "published_at": "2026-11-29T20:22:00+00:00",
+      "published_at": "2026-11-29T14:24:56+00:00",
       "importance": 3,
       "personal_score": 3.25,
       "entities": [
-        "കല്ലാറിൽ",
-        "കാട്ടാനകൾ",
-        "സ്കൂൾ",
-        "മതിൽ",
-        "തകർത്തു",
-        "LOCAL",
-        "THIRUVANANTHAPURAM",
-        "Kerala Kaumudi",
-        "THIRUVANANTHAPURAM Kerala Kaumudi"
+        "Shop",
+        "Keralam",
+        "Sanskrit"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "1c545c094ad8715f",
+      "title": "Kerala News Today Highlights: തൃശൂരിൽ അയൽവാസിയുടെ വീടിനു മുകളിൽ യുവാവിന്റെ മൃതദേഹം; അന്വേഷണം ആരംഭിച്ച് പൊലീസ് - Indian Express Malayalam",
+      "summary": "Kerala News Today Highlights: തൃശൂരിൽ അയൽവാസിയുടെ വീടിനു മുകളിൽ യുവാവിന്റെ മൃതദേഹം; അന്വേഷണം ആരംഭിച്ച് പൊലീസ് Indian Express Malayalam",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZXFDWWp4eXJabi14OUZfUEtyM2txQ0gwRnExWDdRRzNsVUVWRjJCZGNNMHhQSm95V2pSc3d5NlVnMGNSQXZMR2QxdHVIUUNBSFRUcl8wUko3WXNJYm9Kb2dyUkJFVlVqdWJPRTk5dzFjVlhMclVUUHJjQ3phYVRRSXREZjZpNjNRU2V3WG44cUs3M0JvN2tlT2o0dmZiVHBEekx2WDVud0Q5YWZsYUtWNW1rVnpyREdSZjhMc3BCY292UjJHTU5rbmsyUVVBQjlVcmFVVzRvUF9OV2JBWVdrSmJhT1VIbjFHS3dIc1lR0gHuAUFVX3lxTE5lcUNZanh5clpuLXg5Rl9QS3Iza3FDSDBGcTFYN1FHM2xVRVZGMkJkY00weFBKb3lXalJzd3k2VWcwY1JBdkxHZDF0dUhRQ0FIVFRyXzBSSjdZc0lib0pvZ3JSQkVWVWp1Yk9FOTl3MWNWWExyVVRQcmNDemFhVFFJdERmNmk2M1FTZXdYbjhxSzczQm83a2VPajR2ZmJUcER6THZYNW53RDlhZmxhS1Y1bWtWenJER1JmOExzcEJjb3ZSMkdNTmtuazJRVUFCOVVyYVVXNG9QX05XYkFZV2tKYmFPVUhuMUdLd0hzWVE?oc=5",
+      "source": "Indian Express Malayalam",
+      "category": "general",
+      "published_at": "2026-11-29T15:37:27+00:00",
+      "importance": 3,
+      "personal_score": 3.25,
+      "entities": [
+        "തൃശൂരിൽ",
+        "അയൽവാസിയുടെ",
+        "വീടിനു",
+        "മുകളിൽ",
+        "യുവാവിന്റെ",
+        "മൃതദേഹം",
+        "അന്വേഷണം",
+        "ആരംഭിച്ച്",
+        "പൊലീസ്",
+        "Kerala News Today Highlights",
+        "Indian Express Malayalam Kerala",
+        "News Today Highlights"
       ],
       "summary_method": "rss_fallback"
     },
     {
-      "id": "befda1b52c52df02",
-      "title": "നെയ്യാറ്റിൻകര ജില്ലാ ആശുപത്രി വികസനം കടലാസിലൊതുങ്ങി - LOCAL - THIRUVANANTHAPURAM - Kerala Kaumudi",
-      "summary": "നെയ്യാറ്റിൻകര ജില്ലാ ആശുപത്രി വികസനം കടലാസിലൊതുങ്ങി - LOCAL - THIRUVANANTHAPURAM Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd1UzbVlZU0lMOG1QZkRNOFpzUlBLZG1YLThWMmdhV3RjVnphcnc3ejIzTU1uanJYUGpPZ2JiaTRiU1BudXliSlFXdkZLOTROemxxTnFPakZ0NllUa1Z3cnhlT1dNZjFCZE1JYnRSX0dsNW04Uk05eEIwYUhFS0tCOE9QSThpdGtVQ2xPSkpjRk5CcWFLY3ZxMA?oc=5",
-      "source": "Kerala Kaumudi",
+      "id": "ecc8f7d2eaf7dc0f",
+      "title": "ഉന്നതവിദ്യാഭ്യാസ മേഖലയിൽ പുതിയ മാറ്റങ്ങൾ; Kerala Knowledge Valley എന്താണ്? പദ്ധതിയുടെ ലക്ഷ്യങ്ങളും സാധ്യതകളും - Times Now Malayalam",
+      "summary": "ഉന്നതവിദ്യാഭ്യാസ മേഖലയിൽ പുതിയ മാറ്റങ്ങൾ; Kerala Knowledge Valley എന്താണ്? പദ്ധതിയുടെ ലക്ഷ്യങ്ങളും സാധ്യതകളും Times Now Malayalam",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV2pQT3puaHczMVdLdzFtSlpuR2dUVldYc2h2Q3hWSzAwZ1hZUzJ0WnFQNnpKWUNpVDJRVy1ELXFjUFJGeHNKYkFxdENheTFKZGVhMGZVa0d2cXlFOFV4Zi1Pc3EtUEE5Rmt2ZHBQd0h1TE9PNk1abF9RTDhRQTB5OEZwUTF6dHRGSDJuU0ZLUWQzMEJOT3NIaHVSRWd3TERNRE9GSTBKeXNzMXFja2VYcG93eW9RSWtmcWpTWWdJcHpRMW1maDAwRDF5b0hkUUFoZXktRkRmYlkwb1VRdjhCY1Q5SEVlQdIB6wFBVV95cUxNdWlBSkREbkZHazdVdEpMLTBaZlBpSTZGTHc1NmxXMHNkdU1qejJzVkVHZEdtOEFpYnBJOVY1dTdOc2M1ZjdlSEMzdDRvZ1hrQjhUNmFBZWZtWUxHbjZoajd2dHlkZUx1eDZvcWVOUm0za1haLWhhUVFCSUIteVhhenVFQnZhZHlFOTVJQ0ZhcFZFV3UzUmJobDJJaV9sdlJxVDVVTG9Rb2R3ci1CTGZWN3RaSEl6SXdCeWYzSVVyaEF6cFhKMUFicERsVERuX1BTVmxVcEdfb2dUTjdJSDFTdUFtRnZ6ZDliMndN?oc=5",
+      "source": "Times Now Malayalam",
       "category": "general",
-      "published_at": "2026-11-29T20:17:00+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
+      "published_at": "2026-11-29T11:20:24+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
       "entities": [
-        "നെയ്യാറ്റിൻകര",
-        "ജില്ലാ",
-        "ആശുപത്രി",
-        "വികസനം",
-        "കടലാസിലൊതുങ്ങി",
-        "LOCAL",
-        "THIRUVANANTHAPURAM",
-        "Kerala Kaumudi",
-        "THIRUVANANTHAPURAM Kerala Kaumudi"
+        "ഉന്നതവിദ്യാഭ്യാസ",
+        "മേഖലയിൽ",
+        "പുതിയ",
+        "മാറ്റങ്ങൾ",
+        "എന്താണ്",
+        "പദ്ധതിയുടെ",
+        "ലക്ഷ്യങ്ങളും",
+        "സാധ്യതകളും",
+        "Kerala Knowledge Valley",
+        "Times Now Malayalam"
       ],
       "summary_method": "rss_fallback"
     },
     {
-      "id": "5f4729787121c0ce",
-      "title": "നാവായിക്കുളത്ത് മരം വീണ് ഗതാഗതം തടസപ്പെട്ടു - LOCAL - THIRUVANANTHAPURAM - Kerala Kaumudi",
-      "summary": "നാവായിക്കുളത്ത് മരം വീണ് ഗതാഗതം തടസപ്പെട്ടു - LOCAL - THIRUVANANTHAPURAM Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT3drd2VfTWlmLTNfZ2tsTHpwU0FpRzd2NTA0ZmVfRkQ0Y0w0cDhIOTJOZElUXy0wZVJiRC00a1RtR1NLZWcyTzhLTndraEVBLU1vZjlfTExjRG9tQ3c4T2hTWGp3d1A5NEdobk5PTHptR05wNlN2dXR4dlFKNDJweU1feU9nc2FtaWQ0Sk5GR21mek9ka3A0dQ?oc=5",
-      "source": "Kerala Kaumudi",
+      "id": "6dae2adcc145c11f",
+      "title": "സൗദിയിലേക്കുള്ള വിമാന സർവീസുകളിൽ നിയന്ത്രണം; എയർ ഇന്ത്യ ഡിസംബർ 31 വരെ റദ്ദാക്കി, ജിദ്ദയിലേക്ക് എയർ ഇന്ത്യ എക്സ്പ്രസ് തിരിച്ചെത്തുന്നു | Air India Saudi flights - Suprabhaatham Online",
+      "summary": "സൗദിയിലേക്കുള്ള വിമാന സർവീസുകളിൽ നിയന്ത്രണം; എയർ ഇന്ത്യ ഡിസംബർ 31 വരെ റദ്ദാക്കി, ജിദ്ദയിലേക്ക് എയർ ഇന്ത്യ എക്സ്പ്രസ് തിരിച്ചെത്തുന്നു | Air India Saudi flights Suprabhaatham Online",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkdVNFZrdnpieFpHYmJKSG9KNmYwbk15S3JTMGJQV1gwVEpkRVR3MGlNeUVoWjdOelNjV0ZJVGxmc3k5bC1xRkQydkpCMkstVlFNNF9UYk41c3VULWQ0Rkp0VmlCVnZVZmdPeEtSTDhDU1Fzc24xZ0ZfZndrUDFWMnM4Z2wwZEE4eHhxT2lKck5ySXNJRGNoNzZXWTJ0bG84WHBoeTFyQXR1RlZOV1duSFhRVF9WbFNWbkJxaGYwZjc?oc=5",
+      "source": "Suprabhaatham Online",
       "category": "general",
-      "published_at": "2026-11-29T18:31:00+00:00",
-      "importance": 3,
-      "personal_score": 3.25,
+      "published_at": "2026-11-29T13:47:16+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
       "entities": [
-        "നാവായിക്കുളത്ത്",
-        "മരം",
-        "വീണ്",
-        "ഗതാഗതം",
-        "തടസപ്പെട്ടു",
-        "LOCAL",
-        "THIRUVANANTHAPURAM",
-        "Kerala Kaumudi",
-        "THIRUVANANTHAPURAM Kerala Kaumudi"
+        "സൗദിയിലേക്കുള്ള",
+        "വിമാന",
+        "സർവീസുകളിൽ",
+        "നിയന്ത്രണം",
+        "എയർ",
+        "ഇന്ത്യ",
+        "ഡിസംബർ",
+        "വരെ",
+        "റദ്ദാക്കി",
+        "ജിദ്ദയിലേക്ക്",
+        "എക്സ്പ്രസ്",
+        "തിരിച്ചെത്തുന്നു"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "48f75fe408045740",
+      "title": "സൗദി അറേബ്യ സര്‍വീസ് വൈകും; എയര്‍ ഇന്ത്യ യാത്രാ നിരോധനം നീട്ടി, ജിദ്ദ വിമാനം ഡിസംബര്‍ 2ന്",
+      "summary": "അതേസമയം, എയര്‍ ഇന്ത്യ എക്‌സ്പ്രസ് ജിദ്ദ വിമാനം ഡിസംബര്‍ രണ്ട് മുതല്‍ ഘട്ടങ്ങളായി സര്‍വീസ് തുടങ്ങും.സുധാകരന്‍ ആശുപത്രി വിട്ടു; ദുബായില്‍ നിന്ന് വിമാനം രാത്രി 9.30ന്, നാടകീയതകള്‍ക്ക് വിരാമംറിയാദിലേക്കും ദമ്മാമിലേക്കുമുള്ളതും തിരിച്ചുമുള്ള സര്‍വീസ് ഡിസംബര്‍ 31 വരെ ഉണ്ടാകില്ല എന്നാണ് എയര്‍ ഇന്ത്യ എക്‌സ്പ്രസ് അറിയിച്ചിരിക്കുന്നത്. ഡിസംബര്‍ രണ്ടിന് ജിദ്ദയ്ക്കും മംഗളൂരുവിനുമിടയിലെ സര്‍വീസ് ആണ് തുടങ്ങുക എന്ന് എയര്‍ ഇന്ത്യ എക്‌സ്പ്രസ് അറിയിച്ചു.അതേസമയം, ഇന്‍ഡിഗോ വിമാനം സൗദി സര്‍വീസ് പുനരാരംഭിക്കാന്‍ തീരുമാനിച്ചു. എന്നാല്‍ ആകാശ എയര്‍ വിമാനങ്ങള്‍ സര്‍വീസ് തുടങ്ങാന്‍ ഇനിയും വളരെ വൈകും.മംഗളൂരു കൊല്ലം റൂട്ടില്‍ പുതിയ എക്‌സ്പ്രസ്; വൈകീട്ട് 6 മണിക്ക് പുറപ്പെടും, ടിക്കറ്റ് ബുക്കിങ് തുടങ്ങിജിദ്ദ വിമാനത്താവളത്തിലേക്കുള്ള സര്‍വീസ് ജനുവരി 10 വരെയും റിയാദിലേക്കുള്ള സര്‍വീസ് ജനുവരി 31 വരെയും ഉണ്ടാകില്ലെന്ന് ആകാശ എയര്‍ അറിയിച്ചു. റിയാദ് വിമാനത്താവളത്തിന് നേരെ ഹൂതികള്‍ ആക്രമണം നടത്തിയതോെടയാണ് ഇന്ത്യന്‍ വിമാന കമ്പനികള്‍ സൗദി സര്‍വീസുകള്‍ നിര്‍ത്തിവെച്ചത്.",
+      "url": "https://malayalam.oneindia.com/gulf/saudi-arabia-flight-service-air-india-extends-travel-suspension-ai-express-resume-on-december-2-605667.html",
+      "source": "Oneindia Malayalam",
+      "category": "general",
+      "published_at": "2026-11-29T13:15:41+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
+      "entities": [
+        "സൗദി",
+        "അറേബ്യ",
+        "സര്",
+        "വീസ്",
+        "വൈകും",
+        "എയര്",
+        "ഇന്ത്യ",
+        "യാത്രാ",
+        "നിരോധനം",
+        "നീട്ടി",
+        "ജിദ്ദ",
+        "വിമാനം"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "2849d39d85ae97bc",
+      "title": "‘Sister in hospital, please help’: Ex-Coal India exec loses Rs 40,000 in Kerala’s first deepfake case",
+      "summary": "City police commissioner Rajpal Meena said this is the first arrest in a cyber crime using deepfake technology – wherein facial appearance is manipulated through deep generative methods. Recalling the incident on July 9, Radhakrishnan, who retired from Coal India 12 years ago as a senior executive, said he did not doubt when the person who sent a flurry of messages identified himself as Venu Kumar. When I was going through these messages, I got a WhatsApp voice call from that number.” “There was no reason to doubt his voice, which I had been familiar with for decades. When he insisted on the second payment, I hung up the call.” Radhakrishan then made a call to Venu Kumar, who lives in Andhra Pradesh, on his phone number that he found on a WhatsApp group of former Coal India executives.",
+      "url": "https://indianexpress.com/article/india/kerala/ex-coal-india-exec-loses-rs-40000-in-kerala-first-deepfake-case-9022017",
+      "source": "Indian Express Kerala",
+      "category": "general",
+      "published_at": "2023-11-10T14:07:27+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
+      "entities": [
+        "Sister",
+        "Ex-Coal India"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "35e66838725e2f3e",
+      "title": "‘മൻ കി ബാത്തിന്റെ’ 140-ാം എപ്പിസോഡിൽ പ്രധാനമന്ത്രിയുടെ അഭിസംബോധന (29.11.2026) - PM India",
+      "summary": "‘മൻ കി ബാത്തിന്റെ’ 140-ാം എപ്പിസോഡിൽ പ്രധാനമന്ത്രിയുടെ അഭിസംബോധന (29.11.2026) PM India",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPU2o0SEdiaXp2MGtIV3RlNFF5VGViR1hiNThMVy1rNEZMRVQyUkpCZ3JmTFdzT1c4SVgtTGZ5QU1BVWpaaTVwd0xfcGktZm83NzQ4cXBTQ1Fka1huLXFmMDRwdmlMR0ZJdlZMRnJJTVhTMnlrdTlXME9pYnpyRUFlejlCX1gtWEFranlydmJmNWwxWTkxNTE1c2V0R191LThkWGZlQjUzRTVvcm9zVmdvWjJ5UHNHamF3VUg5SG5TU3RCZmQwT0pPNVduaklBSENnWWo2bjJiNjBnQm1KakZGNW9UVk5LLWIxcDVCbWc4Z1pOUWJzc2pxR3JTT2JUNGZBNVdteU02WUtfTEdhTDhRT29VX2h2Z2tkRHRBS1VyUzVlU0cyc2JEV3NfTFJ1Z096QWR2enktVlphX0ltUFJKSVM1LWxVbmNqQ3NwcU8xNXFXd1lsamRqSHMxRDlFTUpIYk45Z0plWQ?oc=5",
+      "source": "PM India",
+      "category": "general",
+      "published_at": "2026-11-29T10:58:53+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
+      "entities": [
+        "ബാത്തിന്റെ",
+        "എപ്പിസോഡിൽ",
+        "പ്രധാനമന്ത്രിയുടെ",
+        "അഭിസംബോധന",
+        "PM India"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "01f80a79475afa12",
+      "title": "സ്വര്‍ണം പിടിവിട്ട് വീണു; ഇന്ത്യയുടെ വിദേശനാണ്യ കരുതല്‍ ശേഖരം 16 ആഴ്ചത്തെ ഏറ്റവും കുറവില്‍!!",
+      "summary": "കഴിഞ്ഞ ഏതാനും ആഴ്ചകളായി സ്വര്‍ണ വിലയിലുണ്ടായ കുത്തനെ ഇടിവാണ് ഇതിന് കാരണം.ഇന്ത്യയുടെ വിദേശനാണ്യ കരുതല്‍ ശേഖരത്തില്‍ ഏറ്റവും വലിയ പങ്കുവഹിക്കുന്ന വിദേശ കറന്‍സി ആസ്തികള്‍ 266 ദശലക്ഷം ഡോളര്‍ കുറഞ്ഞ് 583.186 ബില്യണ്‍ ഡോളറായി. കൂടാതെ, ഐഎംഫില്‍ ഇന്ത്യയ്ക്കുള്ള കരുതല്‍ സ്ഥാനവും ഈ ആഴ്ചയില്‍ 15 ദശലക്ഷം ഡോളര്‍ കുറഞ്ഞ് 4.743 ബില്യണ്‍ ഡോളറായി.ഏറ്റവും ഒടുവിലത്തെ പ്രതിവാര ഇടിവിന് ശേഷവും, കഴിഞ്ഞ വര്‍ഷം ഇതേ കാലയളവിലുണ്ടായിരുന്നതിനേക്കാള്‍ 12.794 ബില്യണ്‍ ഡോളര്‍ അധികം ഇന്ത്യയുടെ വിദേശനാണ്യ ശേഖരത്തിലുണ്ട്. എന്നാല്‍ കഴിഞ്ഞ ഒരു മാസത്തിനിടെ, രൂപയുടെ മൂല്യം ശക്തിപ്പെട്ടത് ഇറക്കുമതി ചെയ്യുന്ന സ്വര്‍ണത്തിന്റെയും വെള്ളിയുടെയും ആഭ്യന്തര വില കുറയാന്‍ കാരണമായി, ദുബായ് ആസ്ഥാനമായുള്ള ഓണ്‍ലൈന്‍ മള്‍ട്ടി-അസറ്റ് ബ്രോക്കറായ ടിക്ക്മില്ലിലെ മെന മേഖല ഗവേഷണ-വിപണി വിശകലന വിഭാഗം മേധാവി റാനിം തുര്‍ഫ പറഞ്ഞു.അസംസ്‌കൃത എണ്ണവിലയിലുണ്ടാകുന്ന വര്‍ധനയും, ഇന്ത്യന്‍ ഉല്‍പ്പന്നങ്ങള്‍ക്ക് മേല്‍ യുഎസ് ഏര്‍പ്പെടുത്താന്‍ ഉദ്ദേശിക്കുന്ന തീരുവകളും രൂപയുടെ മൂല്യത്തില്‍ വീണ്ടും സമ്മര്‍ദ്ദം ചെലുത്തിയേക്കാമെന്ന് ടര്‍ഫ പറഞ്ഞു. ആഗോള വിപണിയില്‍ സ്വര്‍ണത്തിന്റെയും വെള്ളിയുടെയും വില കുറഞ്ഞാലും, രൂപയുടെ മൂല്യം കുറയുന്നത് ഇന്ത്യന്‍ വിപണിയിലെ വിലയിടിവിനെ പ്രതിരോധിക്കാന്‍ സഹായിക്കും.ദീര്‍ഘകാലാടിസ്ഥാനത്തില്‍, കേന്ദ്ര ബാങ്കുകള്‍ തുടര്‍ച്ചയായി സ്വര്‍ണം വാങ്ങുന്നതും ഉയര്‍ന്ന സര്‍ക്കാര്‍ കടബാധ്യതകളും, ഭൗമരാഷ്ട്രീയ അനിശ്ചിതത്വങ്ങളും സ്വര്‍ണവിലയ്ക്ക് പിന്തുണ നല്‍കുന്നത് തുടരും.",
+      "url": "https://malayalam.oneindia.com/news/india/gold-rate-fall-gold-price-crash-drops-value-of-indias-gold-reserves-by-over-4-billion-dollar-in-a-605611.html",
+      "source": "Oneindia Malayalam News",
+      "category": "general",
+      "published_at": "2026-11-29T03:36:52+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
+      "entities": [
+        "സ്വര്",
+        "പിടിവിട്ട്",
+        "വീണു",
+        "ഇന്ത്യയുടെ",
+        "വിദേശനാണ്യ",
+        "കരുതല്",
+        "ശേഖരം",
+        "ആഴ്ചത്തെ",
+        "ഏറ്റവും",
+        "കുറവില്",
+        "കഴിഞ്ഞ",
+        "ഏതാനും"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "538c825f274d734f",
+      "title": "സന്ദർശിക്കാൻ ഏറ്റവും സുരക്ഷിതമായ രാജ്യങ്ങൾ​: സിംഗപ്പൂർ ഒന്നാമത്, ബഹുദൂരം പിന്നിലായി ഇന്ത്യ - Indian Express Malayalam",
+      "summary": "സന്ദർശിക്കാൻ ഏറ്റവും സുരക്ഷിതമായ രാജ്യങ്ങൾ​: സിംഗപ്പൂർ ഒന്നാമത്, ബഹുദൂരം പിന്നിലായി ഇന്ത്യ Indian Express Malayalam",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVUhLN20yZzFaanlCVFNGZHNkcDNmNmJ6NnNSZGgwUzJGMFJEM3c4WW95ZEdRT1MxZi1qTmtxSE9NVUpYeVZNaHJ6X2NZc255MlZrM1dOWmFydHVTS2N4c0hjdnQ2RFg5dDVCUWN5QU5haHlWVXFrOFV4VFFSY0hsNElwOTlrNmhyX01HczJuc2JDbzRYN0dxamJhUWozYm9TSHcyQlpmbEYtbVJPbzAzd0FnWXdWbFhqOExmUnFMNHJHUdIBwgFBVV95cUxNVUhLN20yZzFaanlCVFNGZHNkcDNmNmJ6NnNSZGgwUzJGMFJEM3c4WW95ZEdRT1MxZi1qTmtxSE9NVUpYeVZNaHJ6X2NZc255MlZrM1dOWmFydHVTS2N4c0hjdnQ2RFg5dDVCUWN5QU5haHlWVXFrOFV4VFFSY0hsNElwOTlrNmhyX01HczJuc2JDbzRYN0dxamJhUWozYm9TSHcyQlpmbEYtbVJPbzAzd0FnWXdWbFhqOExmUnFMNHJHUQ?oc=5",
+      "source": "Indian Express Malayalam",
+      "category": "general",
+      "published_at": "2026-11-28T13:27:54+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
+      "entities": [
+        "സന്ദർശിക്കാൻ",
+        "ഏറ്റവും",
+        "സുരക്ഷിതമായ",
+        "രാജ്യങ്ങൾ",
+        "സിംഗപ്പൂർ",
+        "ഒന്നാമത്",
+        "ബഹുദൂരം",
+        "പിന്നിലായി",
+        "ഇന്ത്യ",
+        "Indian Express Malayalam"
       ],
       "summary_method": "rss_fallback"
     },
@@ -1142,6 +1012,117 @@
         "Bumper Kerala Lottery Results"
       ],
       "summary_method": "rss_fallback"
+    },
+    {
+      "id": "827e228d904beb1e",
+      "title": "സുവർണ കേരളം ലോട്ടറി നറുക്കെടുപ്പ് ഫലം: RK 661942 എന്ന നമ്പരിന് ഒന്നാം സമ്മാനം 1 കോടി രൂപ | Suvarna Keralam Lottery Results - Manorama Online",
+      "summary": "സുവർണ കേരളം ലോട്ടറി നറുക്കെടുപ്പ് ഫലം: RK 661942 എന്ന നമ്പരിന് ഒന്നാം സമ്മാനം 1 കോടി രൂപ | Suvarna Keralam Lottery Results Manorama Online",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTldlOFktOEFwUEI2cUM1a2duQS15UkxjMEhMdi1TZkNoODFMVExseng4eXoyODI1T0hBWGllVGdaTHJDNmtGNW1TZ1VDa0VOd0t3eTdOYnB1SzNPaDdpU3J1WFlMMFRuSGxRY1gzZ19UQ1hJbGV3MWpTamgwSF8tTTEtU1hrdy1NY1VBTXFRTG1ULUdFSDZ0dW9WVGw3UThWTjlsV3NhZTlMR0hpaHlKN2JQVjNuSXFSa0hGT0xiOFd0QWd5dzlnX2twa0ExYi0zQXo5NHYtUXIyLWc2V1p2cnhwOWlFYWlmdWpQOW9XakZnZG5GdkhWd3NR?oc=5",
+      "source": "Manorama Online",
+      "category": "general",
+      "published_at": "2026-11-27T09:36:07+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
+      "entities": [
+        "സുവർണ",
+        "കേരളം",
+        "ലോട്ടറി",
+        "നറുക്കെടുപ്പ്",
+        "ഫലം",
+        "എന്ന",
+        "നമ്പരിന്",
+        "ഒന്നാം",
+        "സമ്മാനം",
+        "കോടി",
+        "രൂപ",
+        "Suvarna Keralam Lottery Results"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "e9584ef90777921d",
+      "title": "Strengthening India’s Space Sovereignty - www.pib.gov.in",
+      "summary": "Strengthening India’s Space Sovereignty www.pib.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tNHZxQUJKbER3TktaNW5jZFozYUxpNHFxVW1mdGI5aV9PZU5WRlA2a0pGY25yeWF6MHNOMm5wakVPMmpJRFFNT3ZYbGZDYnFTX1FvQl9vVVBKcUVOVVFlalFKRmV1TG1ER1ZnOEFUMDBPcktvS0JMQg?oc=5",
+      "source": "www.pib.gov.in",
+      "category": "general",
+      "published_at": "2026-11-29T08:54:17+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
+      "entities": [
+        "Strengthening India",
+        "Space Sovereignty"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "4cecf8f48d8820e3",
+      "title": "ഡീലിമിറ്റേഷൻ ബില്ലിലെ നിലപാടിൽ നിന്ന് പിന്നോട്ടില്ലെന്ന് എംകെ സ്‌റ്റാലിൻ; ഇന്ത്യ സഖ്യത്തിന്റെ നീക്കം പരാജയം",
+      "summary": "കോൺഗ്രസ് അധ്യക്ഷൻ മല്ലികാർജുൻ ഖാർഗെയുടെ നേതൃത്വത്തിൽ സോണിയ ഗാന്ധി, രാഹുൽ ഗാന്ധി, മറ്റ് പ്രതിപക്ഷ നേതാക്കൾ എന്നിവരടങ്ങിയ മുതിർന്ന ഇന്ത്യ സഖ്യ പ്രതിനിധി സംഘമാണ് ഡിഎംകെ അധ്യക്ഷനെ കാണാൻ എത്തിയത്.കേന്ദ്രത്തിന്റെ ഡിലിമിറ്റേഷൻ ബില്ലുകൾക്കുള്ള പിന്തുണ പിൻവലിക്കാൻ പാർട്ടിയെ പ്രേരിപ്പിക്കാനുള്ള ശ്രമത്തിലാണ് ഇന്ത്യ സഖ്യ നേതാക്കൾ ഒന്നടങ്കം ചെന്നൈയിൽ എത്തിയത്. എന്നാൽ പുതുക്കിയ നിർദ്ദേശത്തെ പിന്തുണയ്ക്കാനുള്ള തീരുമാനത്തിൽ പാർട്ടി ഉറച്ചുനിന്നതോടെ ഈ വരവ് വെറുതെയായി.കേന്ദ്രത്തിന്റെ ഡിലിമിറ്റേഷൻ നിർദ്ദേശത്തിന് ഡിഎംകെ പിന്തുണ പ്രഖ്യാപിച്ചതിന് തൊട്ടുപിന്നാലെയാണ് അൽവാർപേട്ടിലെ സ്‌റ്റാലിന്റെ വസതിയിൽ യോഗം നടന്നത്.850 സീറ്റുകളിലേക്ക് ലോക്‌സഭയുടെ വിപുലീകരണം ഇന്ത്യയുടെ തിരഞ്ഞെടുപ്പ് ഭൂപടത്തിലും സംസ്ഥാനങ്ങളുടെ, പ്രത്യേകിച്ച് ദക്ഷിണേന്ത്യയിലെ രാഷ്ട്രീയ പ്രാതിനിധ്യത്തിലും ദൂരവ്യാപകമായ പ്രത്യാഘാതങ്ങൾ ഉണ്ടാക്കുമെന്ന് സ്‌റ്റാലിനെ ബോധ്യപ്പെടുത്താൻ പ്രതിനിധി സംഘം ശ്രമിച്ചതായാണ് റിപ്പോർട്ടുകൾ സൂചിപ്പിക്കുന്നത്. ലോക്‌സഭയിലെ അംഗബലം 850 സീറ്റുകളായി ഉയർത്തുന്നത് അടിസ്ഥാനപരമായി തിരഞ്ഞെടുപ്പ് മണ്ഡലങ്ങളുടെ സ്വഭാവത്തെ മാറ്റുമെന്നും ഇന്ത്യയുടെ ജനാധിപത്യ, ഫെഡറൽ ഘടനയെ ബാധിക്കുമെന്നും അദ്ദേഹം വാദിച്ചു.2027 ലെ സെൻസസ് ഡാറ്റ ഉപയോഗിച്ച് നിയോജകമണ്ഡല അതിർത്തികൾ പുനർനിർമ്മിക്കുമ്പോൾ നിലവിലുള്ള 543 ലോക്‌സഭാ സീറ്റുകൾ നിലനിർത്തുന്നതിനെ അടിസ്ഥാനമാക്കി കോൺഗ്രസ് ഒരു ബദൽ നിർദ്ദേശിച്ചിട്ടുണ്ട്. ഡിഎംകെ നേരത്തെ ഡിലിമിറ്റേഷൻ നിർദ്ദേശത്തെ എതിർത്തിരുന്നുവെങ്കിലും പാർട്ടിയുടെ പ്രധാന ആവശ്യങ്ങൾ കൂടി കേന്ദ്രം ഉൾപ്പെടുത്തിയതിന് ശേഷം പുതുക്കിയ ബില്ലുകൾക്ക് പിന്തുണ പ്രഖ്യാപിച്ചു.തമിഴ്‌നാടിന്റെ നിലവിലുള്ള ലോക്‌സഭാ സീറ്റുകളുടെ വിഹിതം കുറയുന്നില്ലെന്ന് ഉറപ്പാക്കുന്നതും 1971 ലെ സെൻസസിന്റെ അടിസ്ഥാനത്തിൽ സംസ്ഥാനങ്ങൾക്കിടയിൽ പാർലമെന്ററി പ്രാതിനിധ്യത്തിന്റെ അനുപാതം നിലനിർത്തുന്നതും ഇതിൽ ഉൾപ്പെടുന്നു.",
+      "url": "https://malayalam.oneindia.com/news/india/mk-stalin-stands-firm-on-his-stance-regarding-the-delimitation-bill-india-alliances-move-fails-605673.html",
+      "source": "Oneindia Malayalam",
+      "category": "general",
+      "published_at": "2026-11-29T14:23:15+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
+      "entities": [
+        "ഡീലിമിറ്റേഷൻ",
+        "ബില്ലിലെ",
+        "നിലപാടിൽ",
+        "നിന്ന്",
+        "പിന്നോട്ടില്ലെന്ന്",
+        "എംകെ",
+        "റ്റാലിൻ",
+        "ഇന്ത്യ",
+        "സഖ്യത്തിന്റെ",
+        "നീക്കം",
+        "പരാജയം",
+        "MK Stalin Stands Firm"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "bea62c5f6c74f707",
+      "title": "ഡീലിമിറ്റേഷൻ ബില്ലിലെ നിലപാടിൽ നിന്ന് പിന്നോട്ടില്ലെന്ന് എംകെ സ്‌റ്റാലിൻ; ഇന്ത്യ സഖ്യത്തിന്റെ നീക്കം പരാജയം - Oneindia Malayalam",
+      "summary": "ഡീലിമിറ്റേഷൻ ബില്ലിലെ നിലപാടിൽ നിന്ന് പിന്നോട്ടില്ലെന്ന് എംകെ സ്‌റ്റാലിൻ; ഇന്ത്യ സഖ്യത്തിന്റെ നീക്കം പരാജയം Oneindia Malayalam",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeEhYYlBSTE5JUEJBcnBpWEZSNGRhV3ZSdFhveHNMOHhmQkIyMC1VN3ZjMlQ5RlFReTJ4NGdxTDFxeHMtRl9JX2ZoaG5HT09FSmJkeXRrM2szN3E1N1ZnN2dZek0tZl9VREJRdDROZXFBcVVJMVRZbTZ4WHZYZ213R0oxcGVDSGo0WGNrcGQzTU5hM1dRc1RNSHVvSDBFVHFRYXpIV2NUMm9remhmektGaXc0OV8wTmNMd25qbFlVaE1EY3pFMEZYNDZqNUlWTDFlM0d3Tm8xV08xUDl3MEhheUVB?oc=5",
+      "source": "Oneindia Malayalam",
+      "category": "general",
+      "published_at": "2026-11-29T14:22:36+00:00",
+      "importance": 2,
+      "personal_score": 2.25,
+      "entities": [
+        "ഡീലിമിറ്റേഷൻ",
+        "ബില്ലിലെ",
+        "നിലപാടിൽ",
+        "നിന്ന്",
+        "പിന്നോട്ടില്ലെന്ന്",
+        "എംകെ",
+        "റ്റാലിൻ",
+        "ഇന്ത്യ",
+        "സഖ്യത്തിന്റെ",
+        "നീക്കം",
+        "പരാജയം",
+        "Oneindia Malayalam"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "82783ab6ccd26976",
+      "title": "Manufacturing Momentum:Building a Self-Reliant India - www.pib.gov.in",
+      "summary": "Manufacturing Momentum:Building a Self-Reliant India www.pib.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5adlJDZDJ6Sl84SXQtLTVlb29PQXBJZkVQMzBLbzNZWmV2NjZjckFpVEJSU0tCMVdidFkzTl9SOVFwMnpYTUtCM1hxYzZjYmhIZDJxcTNlSGZkbTJraERfbS01RkpNUHpmek5aT1N4VXE5M3AwZ1p0SQ?oc=5",
+      "source": "www.pib.gov.in",
+      "category": "general",
+      "published_at": "2026-11-27T14:13:54+00:00",
+      "importance": 1,
+      "personal_score": 1.25,
+      "entities": [
+        "Manufacturing Momentum",
+        "Building",
+        "Self-Reliant India"
+      ],
+      "summary_method": "rss_fallback"
     }
   ],
   "tech": [
@@ -1161,6 +1142,26 @@
         "Explained The Supreme Court",
         "FSSAI",
         "FoPNL"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "e3564fc94aa13dea",
+      "title": "On what legal basis has government blocked a Pakistani series on Netflix? | Explained",
+      "summary": "The story so far: The Pakistani series Jo Bachay Hain Sang Samait Lo, starring Fawad Khan, Hania Aamir, Mahira Khan, Sanam Saeed and Ahad Raza Mir, has become the target of an online furore. The show, which is marketed as Pakistan’s first Netflix original, has drawn ire from the All Indian Cine Workers Association (AICWA) and the Federation of Western India Cine Employees (FWICE), who seek a continuing ban on all Pakistani content in the aftermath of the 2025 Pahalgam terrorist attack and the ensuing conflict between Pakistan and India. The Ministry of Information and Broadcasting has told Netflix to avoid publishing Pakistani content. Shortly after the April 22, 2025 Pahalgam attack, which resulted in the deaths of 25 Indians and one Nepalese citizen, the Ministry of Information and Broadcasting on May 8 ordered all streaming platforms to pull down Pakistan-origin content, reasoning that the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, prevented streamers from putting out content that “threatens the unity, integrity, defence, security or sovereignty of India, friendly relations with foreign States, or public order.”",
+      "url": "https://www.thehindu.com/news/national/on-what-legal-basis-has-government-blocked-a-pakistani-series-on-netflix-explained/article71749245.ece",
+      "source": "The Hindu Technology",
+      "category": "tech",
+      "published_at": "2026-11-27T05:40:24+00:00",
+      "importance": 10,
+      "personal_score": 10.0,
+      "entities": [
+        "Pakistani",
+        "Netflix",
+        "Explained Jo Bachay Hain",
+        "Sang Samait Lo",
+        "Pakistani-origin",
+        "Indian"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
@@ -1191,24 +1192,59 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "e3564fc94aa13dea",
-      "title": "On what legal basis has government blocked a Pakistani series on Netflix? | Explained",
-      "summary": "The story so far: The Pakistani series Jo Bachay Hain Sang Samait Lo, starring Fawad Khan, Hania Aamir, Mahira Khan, Sanam Saeed and Ahad Raza Mir, has become the target of an online furore. The show, which is marketed as Pakistan’s first Netflix original, has drawn ire from the All Indian Cine Workers Association (AICWA) and the Federation of Western India Cine Employees (FWICE), who seek a continuing ban on all Pakistani content in the aftermath of the 2025 Pahalgam terrorist attack and the ensuing conflict between Pakistan and India. The Ministry of Information and Broadcasting has told Netflix to avoid publishing Pakistani content. Shortly after the April 22, 2025 Pahalgam attack, which resulted in the deaths of 25 Indians and one Nepalese citizen, the Ministry of Information and Broadcasting on May 8 ordered all streaming platforms to pull down Pakistan-origin content, reasoning that the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, prevented streamers from putting out content that “threatens the unity, integrity, defence, security or sovereignty of India, friendly relations with foreign States, or public order.”",
-      "url": "https://www.thehindu.com/news/national/on-what-legal-basis-has-government-blocked-a-pakistani-series-on-netflix-explained/article71749245.ece",
-      "source": "The Hindu Technology",
+      "id": "72923fe8837d0fb7",
+      "title": "Floods, heatwaves, cyclones: How climate change cost India 78,000 lives",
+      "summary": "German environment and development organisation Germanwatch, which conducted the research, says that India has faced various extreme weather events, such as floods, heatwaves, cyclones, and droughts, notably the 1998 Gujarat and 1999 Odisha cyclones, Cyclones Hudhud and Amphan in 2014 and 2020, the Uttarakhand floods in 2013, and severe floods across 13 states in 2019. “The long-term index (1996-2025) shows that the most-affected countries can be divided into two groups: Those who are most affected by exceptionally devastating catastrophes like Dominica (1st), Myanmar (2nd), and Honduras (3rd). And those who are consistently hit by extreme weather events, like the Philippines (7th), and India (10th).\" Heatwaves emerge as deadliest hazard The report indicates that heatwaves are becoming giant killers, even if heat-related deaths are grossly underreported, especially in the Global South. “Major emitters - be they country or corporate – must rapidly step up a transition away from fossil fuels as a main driver of climate change, as well as substantially increase financial support to those least able to cope with impacts and least responsible.",
+      "url": "https://indianexpress.com/article/technology/science/170-billion-losses-india-among-top-10-countries-most-impacted-climate-change-10969718",
+      "source": "Indian Express Science",
       "category": "tech",
-      "published_at": "2026-11-27T05:40:24+00:00",
+      "published_at": "2026-11-19T08:39:44+00:00",
       "importance": 10,
       "personal_score": 10.0,
       "entities": [
-        "Pakistani",
-        "Netflix",
-        "Explained Jo Bachay Hain",
-        "Sang Samait Lo",
-        "Pakistani-origin",
-        "Indian"
+        "Floods",
+        "How"
       ],
       "summary_method": "tfidf_extractive_full_article"
+    },
+    {
+      "id": "65e002c1f16b2a6c",
+      "title": "Software Giant SAP Confirms Data Breach - LinkedIn",
+      "summary": "Software Giant SAP Confirms Data Breach LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQanhCR2x6VFNLZWdqQkpVZWI4NmFMR0t5bUFsZ19CTWc2S2U5RXp6SGJVdDVpakE2NTRrbjcxZWEta2FyYzBFbUt6dVRkazNObWxCOTdQZk5EaU1ZN2tfTjVRc3lsbDZRcGx3dl8zdEpmUnd3VEpUX1ZINlFJNEZJSEVmOFB6YjlqLVFYRmhFdEFkNGZaRy00aDR4RzZzMlMz?oc=5",
+      "source": "LinkedIn",
+      "category": "tech",
+      "published_at": "2026-11-29T12:00:11+00:00",
+      "importance": 10,
+      "personal_score": 10.0,
+      "entities": [
+        "Software Giant SAP Confirms",
+        "Data Breach",
+        "LinkedIn Software Giant SAP",
+        "Confirms Data Breach LinkedIn"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "1f1aedf8d767cde9",
+      "title": "Why Business Must Use Artificial Intelligence To Attack Themselves - Crowdfund Insider",
+      "summary": "Why Business Must Use Artificial Intelligence To Attack Themselves Crowdfund Insider",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRC1PTG0yZHN0bVFiRGNjb3VZLVg4eGN1ZlZjV1lHZWVHNy01SjRXLWxDQXhUaGp6bm9aZjVjZDZub3VSMFhXV1BlY0llMk15Nl9kTzF0eWNuTE1BSEcxWXBPcUhfYUhwTThPLW9VNGhDZF9wMXlQY01YbkIzNWlsRWpIekxDc3NkU1EtUjdycTZ2RTV1cGhOSzdUMVlMaTRkeFNYZjBnelFId1pXN09yYVh3emRGN3Qx?oc=5",
+      "source": "Crowdfund Insider",
+      "category": "tech",
+      "published_at": "2026-11-29T20:53:07+00:00",
+      "importance": 9,
+      "personal_score": 9.0,
+      "entities": [
+        "Why Business Must Use",
+        "Artificial Intelligence To Attack",
+        "Themselves",
+        "Crowdfund Insider Why Business",
+        "Must Use Artificial Intelligence",
+        "To Attack Themselves Crowdfund",
+        "Insider"
+      ],
+      "summary_method": "rss_fallback"
     },
     {
       "id": "713c7ce4fa84d354",
@@ -1231,41 +1267,19 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "9adb545d9cc71098",
-      "title": "Microsoft declares ‘Code Red’ after historic outage, internal memos show",
-      "summary": "Outlook outage: On Microsoft and dangers of centralising digital systems editorial 1 How the Microsoft outage affected millions worldwide | Explained storyline 1 The November 12-13 outage ​hit governments from Australia and Japan to the United States, delayed trading firms ⁠and disrupted airline communications, fueling broader concerns about the vulnerability of critical digital infrastructure. Microsoft expands AI infrastructure, adds 24 data centres to its 500-plus global kitty in Q1 FY27 Microsoft expands AI infrastructure, adds 24 data centres to its 500-plus global kitty in Q1 FY27 Company spends $45.2 billion on capital expenditure in Q1; says GPU deployment times fell 20% and Copilot workload throughput rose over 50% Microsoft expands AI infrastructure, adds 24 data centres to its 500-plus global kitty in Q1 FY27 storyline 1 The Code Red signified the most severe and urgent alert to address weaknesses in Microsoft’s engineering and operational practices after the outage disrupted ‌Exchange Online, its cloud-based email service, as well as Outlook, Teams, its Copilot AI assistant and ‌other ⁠Microsoft 365 products. Microsoft outage hits businesses worldwide; India feels impact Microsoft outage hits businesses worldwide; India feels impact Disruption to Microsoft’s cloud-based email service affects business operations and airline customer support in India; public services in several countries also report problems ‘Fog of war’ Amanda ​Silver, Microsoft’s corporate vice president overseeing M365 ‌Core and Work IQ, the company’s workplace intelligence platform for AI agents, said in a separate memo on Monday that engineers had to work through a “fog of war” as the outage unfolded. How the Microsoft outage affected millions worldwide | Explained How the Microsoft outage affected millions worldwide | Explained The number of affected services came with significant consequences for professional users as well as entire sectors How the Microsoft outage affected millions worldwide | Explained storyline 1 Charles Lamanna, Microsoft’s executive vice president of Copilot, Agents and Platform, told a Code Red review that the affected component had experienced “roughly ten years’ worth ⁠of acceptable failures,” according to Silver’s memo.",
-      "url": "https://www.thehindu.com/sci-tech/technology/microsoft-declares-code-red-after-historic-outage-internal-memos-show/article71740915.ece",
-      "source": "The Hindu Technology",
+      "id": "db7b7d3c37c4462b",
+      "title": "Pakistan measles cases rise as WHO warns of vaccination gaps",
+      "summary": "| Explained https://www.thehindu.com/sci-tech/health/why-the-us-lost-its-measles-elimination-status-explained/article71714981.ece In a report released on Friday (September 27, 2026), the World Health Organisation (WHO) warned that declining vaccination coverage and clusters of unvaccinated children are threatening decades of hard-won progress against the disease, Dawn reported from Washington. The report, underscoring the fragility of those gains, reported that Bolivia, Mexico, and the United States lost their measles elimination status this month, highlighting the growing challenge of containing the virus even in countries that had previously eliminated it. Also Read: Measles kills 148 children in Pakistan http://thehindu.com/news/international/south-asia/measles-kills-148-children-in-pakistan/article4794566.ece “Measles deaths have never been lower, thanks to the extraordinary lifesaving power of vaccines,” WHO Director-General Tedros Adhanom Ghebreyesus said. https://www.thehindu.com/news/international/us-loses-measles-free-status-after-continued-spread-of-the-disease-report/article71700760.ece Despite the global decline in measles deaths, Pakistan remains among the high-burden countries experiencing serious outbreaks.",
+      "url": "https://www.thehindu.com/news/international/pakistan-measles-cases-rise-as-who-warns-of-vaccination-gaps/article71756980.ece",
+      "source": "The Hindu Science and Technology",
       "category": "tech",
-      "published_at": "2026-11-25T07:28:13+00:00",
+      "published_at": "2026-11-29T07:12:45+00:00",
       "importance": 8,
       "personal_score": 8.0,
       "entities": [
-        "Microsoft",
-        "Code Red",
-        "The November",
-        "Australia",
-        "Japan",
-        "United States"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "56f24c6d97597c11",
-      "title": "What do lemurs and opera singers share?",
-      "summary": "“It’s the kind of fine-tuned coordination between voice and body that we usually associate with trained human singers, not with a lemur singing from the forest canopy.” This method is called vocal tract tuning (formant or resonance tuning), and it is the deliberate adjustment of the vocal tract’s shape via the jaw, tongue, lips, larynx, and pharynx to align its resonant frequencies with the sound harmonics produced by the vocal folds. The things we did today are the same trick that 70 million years ago, these lemurs were doing.” Humans and indris last shared a common ancestor approximately 74 million years ago, meaning the similarities in vocal production between the two species are likely the result of convergent evolution, the same solution arrived at independently across deep evolutionary time. Dr Chiara De Gregorio “I think it’s interesting also because we always wish that when we find something as interesting happening to these lemurs, and that can reach a big part of the population, it’s also a way to raise awareness of the species because it’s a threatened species. The things we did today are the same trick that 70 million years ago, these lemurs were doing.” Groundwork during research is something that you really need to try at least once in your life.",
-      "url": "https://www.thehindu.com/children/what-do-lemurs-and-opera-singers-share/article71689211.ece",
-      "source": "The Hindu Science",
-      "category": "tech",
-      "published_at": "2026-11-24T12:16:37+00:00",
-      "importance": 8,
-      "personal_score": 8.0,
-      "entities": [
-        "What",
-        "Recently",
-        "Dr Chiara De Gregorio",
-        "University",
-        "Warwick"
+        "Pakistan",
+        "WHO",
+        "Bangladesh"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
@@ -1284,23 +1298,6 @@
         "Suicide Prevention",
         "A Multisectoral Approach",
         "Sustainable Solutions"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "db7b7d3c37c4462b",
-      "title": "Pakistan measles cases rise as WHO warns of vaccination gaps",
-      "summary": "| Explained https://www.thehindu.com/sci-tech/health/why-the-us-lost-its-measles-elimination-status-explained/article71714981.ece In a report released on Friday (September 27, 2026), the World Health Organisation (WHO) warned that declining vaccination coverage and clusters of unvaccinated children are threatening decades of hard-won progress against the disease, Dawn reported from Washington. The report, underscoring the fragility of those gains, reported that Bolivia, Mexico, and the United States lost their measles elimination status this month, highlighting the growing challenge of containing the virus even in countries that had previously eliminated it. Also Read: Measles kills 148 children in Pakistan http://thehindu.com/news/international/south-asia/measles-kills-148-children-in-pakistan/article4794566.ece “Measles deaths have never been lower, thanks to the extraordinary lifesaving power of vaccines,” WHO Director-General Tedros Adhanom Ghebreyesus said. https://www.thehindu.com/news/international/us-loses-measles-free-status-after-continued-spread-of-the-disease-report/article71700760.ece Despite the global decline in measles deaths, Pakistan remains among the high-burden countries experiencing serious outbreaks.",
-      "url": "https://www.thehindu.com/news/international/pakistan-measles-cases-rise-as-who-warns-of-vaccination-gaps/article71756980.ece",
-      "source": "The Hindu Science and Technology",
-      "category": "tech",
-      "published_at": "2026-11-29T07:12:45+00:00",
-      "importance": 8,
-      "personal_score": 8.0,
-      "entities": [
-        "Pakistan",
-        "WHO",
-        "Bangladesh"
       ],
       "summary_method": "tfidf_extractive_full_article"
     },
@@ -1338,6 +1335,42 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
+      "id": "a7db44fdf9422402",
+      "title": "AI Is Making Programming Faster but Potentially Less Rewarding - HackerNoon",
+      "summary": "AI Is Making Programming Faster but Potentially Less Rewarding HackerNoon",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWt3UjJ6YldXZTJBZVR5dUItMFVGa2F3cElrQkF1QjdxUktkX2t4U29NZDdHemhndExvVHZLZllCUVlzaVBvMUZobkQwZjNMeGJ5Z3hBNWhadU1YZzZzZDNaN0VoN08tNDZoWllkTGVjRU9YTHM2c0pBQm82U1k2THV0dFkxUVFucXl5cmZ3?oc=5",
+      "source": "HackerNoon",
+      "category": "tech",
+      "published_at": "2026-11-29T17:07:45+00:00",
+      "importance": 8,
+      "personal_score": 8.0,
+      "entities": [
+        "AI Is Making Programming",
+        "Faster",
+        "Potentially Less Rewarding",
+        "HackerNoon AI Is Making",
+        "Programming Faster",
+        "Potentially Less Rewarding HackerNoon"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "24022644f262df64",
+      "title": "AI agents used in five cyber attacks in Switzerland, government says",
+      "summary": "Five cyber attacks ​in the last few ‌days in Switzerland ​used AI ⁠agents to target companies and operators of critical ‌infrastructure, the Federal Office ‌for Cybersecurity (BACS) said ‌on ⁠Thursday. In four ⁠of the five cases, the attacks were ​successful and systems ‌were compromised, BACS said in a statement. Websites go dark as AI exposes critical security flaws storyline 1 Fridge cyberattack hits supermarkets across Europe Fridge cyberattack hits supermarkets across Europe Supermarkets in Belgium, Estonia, Finland, Ireland, Italy, Luxembourg, the Netherlands, Portugal and Sweden reported refrigeration problems Fridge cyberattack hits supermarkets across Europe storyline 1 Three ‌operators of critical ​infrastructure were among those targeted, BACS ⁠said. Cyber attacks hit Russia, Ukraine after truce ends Cyber attacks hit Russia, Ukraine after truce ends The cyber attacks came as the longest truce of the war, limited to Ukraine’s eastern Kherson region, ended on November 1, 2026 after Russia refused the offer of an extension, according to Kyiv Cyber attacks hit Russia, Ukraine after truce ends storyline 1 BACS did not give details ‌of who could be ​behind the attacks.",
+      "url": "https://www.thehindu.com/sci-tech/technology/ai-agents-used-in-five-cyber-attacks-in-switzerland-government-says/article71749266.ece",
+      "source": "The Hindu Science",
+      "category": "tech",
+      "published_at": "2026-11-27T08:41:22+00:00",
+      "importance": 8,
+      "personal_score": 8.0,
+      "entities": [
+        "Switzerland",
+        "BACS"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
       "id": "8869e8b49ea2f3fb",
       "title": "CERT-In Flags Five Cybersecurity Vulnerabilities In WhatsApp, Warns Of Data Exposure - Inc42",
       "summary": "CERT-In Flags Five Cybersecurity Vulnerabilities In WhatsApp, Warns Of Data Exposure Inc42",
@@ -1358,20 +1391,36 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "24022644f262df64",
-      "title": "AI agents used in five cyber attacks in Switzerland, government says",
-      "summary": "Five cyber attacks ​in the last few ‌days in Switzerland ​used AI ⁠agents to target companies and operators of critical ‌infrastructure, the Federal Office ‌for Cybersecurity (BACS) said ‌on ⁠Thursday. In four ⁠of the five cases, the attacks were ​successful and systems ‌were compromised, BACS said in a statement. Websites go dark as AI exposes critical security flaws storyline 1 Fridge cyberattack hits supermarkets across Europe Fridge cyberattack hits supermarkets across Europe Supermarkets in Belgium, Estonia, Finland, Ireland, Italy, Luxembourg, the Netherlands, Portugal and Sweden reported refrigeration problems Fridge cyberattack hits supermarkets across Europe storyline 1 Three ‌operators of critical ​infrastructure were among those targeted, BACS ⁠said. Cyber attacks hit Russia, Ukraine after truce ends Cyber attacks hit Russia, Ukraine after truce ends The cyber attacks came as the longest truce of the war, limited to Ukraine’s eastern Kherson region, ended on November 1, 2026 after Russia refused the offer of an extension, according to Kyiv Cyber attacks hit Russia, Ukraine after truce ends storyline 1 BACS did not give details ‌of who could be ​behind the attacks.",
-      "url": "https://www.thehindu.com/sci-tech/technology/ai-agents-used-in-five-cyber-attacks-in-switzerland-government-says/article71749266.ece",
-      "source": "The Hindu Science",
+      "id": "b0923735ba3f713d",
+      "title": "Eclypsium warns of exploited supply chain flaws in network appliances - TechGig",
+      "summary": "Eclypsium warns of exploited supply chain flaws in network appliances TechGig",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmVhdU1mWkEzZGV6RHBNZEl6MXlZbWg3OE1jNXBxNTU3MmFMUDRqRHVGZ2NtOFMyZ3J6S2FOZEhkUVBDVGgwUHRsUTBxQUIwOFhBM3RXbXRmQW9SR3dYQXFybHFPQ1BEUmNSZklBaTVxVzNOaVVPeTNIbnFTUmVOZmFrWjRzLVVQbHhDUnprRXdJZVJWMjJsa2hqLXdOMm9xYngxdmZMSkVoUkxaQ282SndNS1FoV2htTHc?oc=5",
+      "source": "TechGig",
       "category": "tech",
-      "published_at": "2026-11-27T08:41:22+00:00",
+      "published_at": "2026-11-27T06:11:18+00:00",
       "importance": 8,
       "personal_score": 8.0,
       "entities": [
-        "Switzerland",
-        "BACS"
+        "Eclypsium",
+        "TechGig Eclypsium",
+        "TechGig"
       ],
-      "summary_method": "tfidf_extractive_full_article"
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "34fe1e38bed557b9",
+      "title": "Why AI isn't fixing software developer burnout - iTWire",
+      "summary": "Why AI isn't fixing software developer burnout iTWire",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVRZeTVkLVB3RWU3X0c4SVJRdXEtWWhsdFE4OW1KTENXRkhzck9vdGVOaXRBMHJhWjY2Y2dXT0p6SG9fX3FtSVhaam0tZnN1ZVRPcE8wRUVzSjN0SXlmWkl5MmJQamc3dW90QkZsSDh3YmRvWnRzdnhKOXJaa2pNRzFoQ0tOUzJsMlo0b0Q1SHdiZXhjbzI2eQ?oc=5",
+      "source": "iTWire",
+      "category": "tech",
+      "published_at": "2026-11-30T02:39:36+00:00",
+      "importance": 8,
+      "personal_score": 8.0,
+      "entities": [
+        "Why AI"
+      ],
+      "summary_method": "rss_fallback"
     },
     {
       "id": "898a44ae12bd1a7c",
@@ -1423,7 +1472,7 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTjNBLTdKVENCZTJPQ2pRcmtFcm5HMkpDSy1mdGNHbW8zd29EYmg5aWljMF9HNEhEajRrUXBKU2h1bkMydDFMOWRYblEzZWVDa1hZSVlHVlU5cHBMTVozd3BaejQ3bWtIZUNaMVNCN2c2Qm5VRFFiTk1pYVZpcTFUOXpqTzlmR0lQbTlFOWk0SXN3Ni1Nd1E5ajhkTzdrTzdKdE1JeXZkR3J1NXNDbTFta2pn?oc=5",
       "source": "Billionaires.Africa",
       "category": "tech",
-      "published_at": "2026-11-29T22:20:15+00:00",
+      "published_at": "2026-11-29T22:28:27+00:00",
       "importance": 8,
       "personal_score": 8.0,
       "entities": [
@@ -1451,21 +1500,20 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "9768a7e2c57f9152",
-      "title": "SAP investigates suspected attack impacting source code - Cybersecurity Dive",
-      "summary": "SAP investigates suspected attack impacting source code Cybersecurity Dive",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYnlqYmNpYnJYOHBBYzljanhaR3RiaW94OXVKYjVQbjAwZzJQUHlySHV1VURUbGhpUkRSX19SVDZOeUVPMTI5WHhGdkJwci16TVp0TjFhUENjVjZ2dFhndEg1TmhDSHBnMUJNSzlyTkdsWEQ4bUhTSHJBNzc3d2dVWEtqQ0xwa3YyTWc?oc=5",
-      "source": "Cybersecurity Dive",
+      "id": "d19168a2f1fcd66c",
+      "title": "Thought-provoking trend: #deinfluencing",
+      "summary": "There is an allure, a convincing lilt, inside the little 9:16 video where an influencer is telling you the best way to be productive (your studies, work, projects, assignments, whatever) is to have an iPad with custom colour-coded widgets and planners, an aesthetic desk setup with aesthetic notebooks (yellow lights for the feel), and viral stationery pens. For instance, in 2023, TikTok saw lots of number of people drinking laundry detergent (it was called borax challenge) because a popular influencer said she drank borax mixed with water along with her morning coffee and that it helps treat certain medical conditions. Mercury in cosmetics: What does the Keralam case reveal about health risks of skin-lightening creams | Explained storyline 1 This becomes dangerous when the person who is not qualified is giving out the type of information only a doctor can give. “They really help in introducing small companies or products which could provide great assistance.” Ila also says that the influencers on her feed make upcycling reels and craft videos where items that you already have in your home are utilised to make fun things.",
+      "url": "https://www.thehindu.com/children/thought-provoking-trend-deinfluencing/article71718734.ece",
+      "source": "The Hindu Science and Technology",
       "category": "tech",
-      "published_at": "2026-11-28T02:01:44+00:00",
+      "published_at": "2026-11-28T11:33:40+00:00",
       "importance": 7,
       "personal_score": 7.0,
       "entities": [
-        "SAP",
-        "Cybersecurity Dive SAP",
-        "Cybersecurity Dive"
+        "Thought-provoking",
+        "From"
       ],
-      "summary_method": "rss_fallback"
+      "summary_method": "tfidf_extractive_full_article"
     },
     {
       "id": "638f17abbb710e09",
@@ -1483,37 +1531,21 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "bb19975a8fb45ec0",
-      "title": "A rare bird on stony rivers shows why Himalayan water needs its sediment",
-      "summary": "NEW DELHIWith its slate-grey plumage, curved bill, and black breast band, the ibisbill (Ibidorhyncha struthersiii) has adapted to life along the stony rivers of the Himalaya and the Tibetan Plateau. As seasons change, it migrates within the Greater, Middle, and Shivalik Himalaya, foraging among the pebbles and boulders for aquatic insects and larvae and nests on exposed gravel beds. The ibisbill’s uncertain future echoes the growing threats to Himalayan rivers: protecting this rare bird also means preserving fragile ecosystems and vital water sources, and the biodiversity they sustain. “We tend to picture rivers as fixed blue lines on a map, but Himalayan rivers are anything but static,” said Parv Kasana, a geologist and geoscientist at the Union Ministry of Earth Sciences.",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/ibisbill-rare-bird-stony-rivers-himalayan-water-sediment-illegal-mining/article71742273.ece",
-      "source": "The Hindu Science",
+      "id": "9768a7e2c57f9152",
+      "title": "SAP investigates suspected attack impacting source code - Cybersecurity Dive",
+      "summary": "SAP investigates suspected attack impacting source code Cybersecurity Dive",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYnlqYmNpYnJYOHBBYzljanhaR3RiaW94OXVKYjVQbjAwZzJQUHlySHV1VURUbGhpUkRSX19SVDZOeUVPMTI5WHhGdkJwci16TVp0TjFhUENjVjZ2dFhndEg1TmhDSHBnMUJNSzlyTkdsWEQ4bUhTSHJBNzc3d2dVWEtqQ0xwa3YyTWc?oc=5",
+      "source": "Cybersecurity Dive",
       "category": "tech",
-      "published_at": "2026-11-25T13:19:36+00:00",
+      "published_at": "2026-11-28T02:01:44+00:00",
       "importance": 7,
       "personal_score": 7.0,
       "entities": [
-        "Himalayan",
-        "The Himalayan",
-        "When"
+        "SAP",
+        "Cybersecurity Dive SAP",
+        "Cybersecurity Dive"
       ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "8ed41e70d3736847",
-      "title": "COP31 and the unmet promises of climate action",
-      "summary": "In Antalya, Türkiye, the 31st Conference of the Parties (COP31) to the United Nations Framework Convention on Climate Change (UNFCCC) closed two days behind schedule and without a cover decision after a deadlock over whether the final agreement should name ‘fossil fuels’. But the greater failure was its inability to turn the commitments made at the Baku and Belém talks into working machinery. At current emission levels, the world will exhaust its carbon budget for 1.5 degrees celsius of warming in about four years, according to the Global Carbon Budget 2025. Even if countries deliver on their current Nationally Determined Contributions, the Emissions Gap Report 2026 projected 2.6°C of warming this century.",
-      "url": "https://www.thehindu.com/sci-tech/science/cop31-fossil-fuels-unmet-promises-climate-finance-action/article71741894.ece",
-      "source": "The Hindu Science",
-      "category": "tech",
-      "published_at": "2026-11-25T10:00:52+00:00",
-      "importance": 7,
-      "personal_score": 7.0,
-      "entities": [
-        "COP31",
-        "With"
-      ],
-      "summary_method": "tfidf_extractive_full_article"
+      "summary_method": "rss_fallback"
     },
     {
       "id": "e82a67d18e01065d",
@@ -1533,6 +1565,32 @@
       "summary_method": "rss_fallback"
     },
     {
+      "id": "1ab220c7281525d0",
+      "title": "9,999 രൂപയ്ക്ക് HMD റൈസ്: ബജറ്റ് സ്മാർട്ട്‌ഫോൺ തേടുന്നവർക്ക് ഇതൊരു മികച്ച ചോയിസ് ആകുമോ?",
+      "summary": "ഉപയോക്താക്കളുടെ സ്വകാര്യത ഉറപ്പാക്കാൻ പൂർണ്ണമായും ഇന്ത്യയിൽ തന്നെ സെർവറുകൾ ഹോസ്റ്റ് ചെയ്തിട്ടുള്ള ഇൻഡസ് എഐ, 22 ഇന്ത്യൻ ഭാഷകളെ പിന്തുണയ്ക്കും. ബജറ്റ് 4Gയോ അതോ എൻട്രി ലെവൽ 5Gയോ: കാത്തിരിക്കണോ?ബജറ്റ് 11,000 മുതൽ 12,000 രൂപ വരെ ഉയർത്താൻ തയ്യാറാണെങ്കിൽ, അതിവേഗ 5G നെറ്റ്‌വർക്ക്, കുറഞ്ഞ ലേറ്റൻസി, ദീർഘകാല ഉപയോഗക്ഷമത എന്നിവ നൽകുന്ന ഫോണുകൾ സ്വന്തമാക്കാം. എന്നാൽ 10,000 രൂപയിൽ താഴെയുള്ള ബജറ്റിൽ നിന്നു കൊണ്ട് ആൻഡ്രോയിഡ് ഗോ എഡിഷന്റെ ലാളിത്യവും വലിയ ബാറ്ററിയും വിശ്വസനീയമായ അടിസ്ഥാന ഫീച്ചറുകളും സ്വന്തമാക്കാൻ എച്ച്എംഡി റൈസ് സഹായിക്കും. നിങ്ങളുടെ ഡാറ്റാ ആവശ്യങ്ങൾ, ഉപയോഗിക്കുന്ന ആപ്പുകൾ, പ്രദേശത്തെ 5G നെറ്റ്‌വർക്ക് ലഭ്യത എന്നിവ കണക്കിലെടുത്ത് വേണം അനുയോജ്യമായ ഫോൺ തിരഞ്ഞെടുക്കാൻ.വാട്ട്‌സ്ആപ്പ്, യുപിഐ പേയ്‌മെന്റുകൾ, യൂട്യൂബ് ഷോർട്ട്‌സ് എന്നിവ ഉപയോഗിക്കാനും പ്രാദേശിക ഭാഷകളിൽ വോയ്‌സ് സഹായം ലഭിക്കാനും ആഗ്രഹിക്കുന്നവർക്ക് HMD റൈസ് വാങ്ങാം.",
+      "url": "https://malayalam.gizbot.com/news/hmd-rise-smartphone-launched-india-price-features-2026-011-44125.html",
+      "source": "Malayalam Gizbot Technology",
+      "category": "tech",
+      "published_at": "2026-11-29T23:43:15+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "രൂപയ്ക്ക്",
+        "റൈസ്",
+        "ബജറ്റ്",
+        "സ്മാർട്ട്",
+        "ഫോൺ",
+        "തേടുന്നവർക്ക്",
+        "ഇതൊരു",
+        "മികച്ച",
+        "ചോയിസ്",
+        "ആകുമോ",
+        "രൂപ",
+        "പ്രാരംഭ"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
       "id": "0c9afc6837a45275",
       "title": "Sophos CEO links recent IT outages to preemptive cybersecurity hardening - MSSP Alert",
       "summary": "Sophos CEO links recent IT outages to preemptive cybersecurity hardening MSSP Alert",
@@ -1546,21 +1604,6 @@
         "Sophos CEO",
         "MSSP Alert Sophos CEO",
         "MSSP Alert"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "cf55113a07f2d37b",
-      "title": "Banks may use AI coding agents instead of hiring more software developers - bfsi.economictimes.indiatimes.com",
-      "summary": "Banks may use AI coding agents instead of hiring more software developers bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd21HNzhKRjA4WFNYRldrdnRUcllOeERKcHdGeGhWd2RkRm95VHdUeVdVWnZQX1Nic0hxZ0RGRHBSdEExRGJ5dmhpbHUybHJSVGMxUk9VVXNtcUlpNUljcG5NVUVlOG1sYk96bDJjR1J3TmV1VENrUXA1QUkwVEJOZVl3U1EzZkJVTnp4MlJSMHlaa0dub2MycFpicVhJYzVFME14LW1ydG9mMnE4dWJJNHlYUExnU25KWVEzdmFzRWk0SkhzWVhYOUFSZ0V2c3PSAdQBQVVfeXFMUHhyQUc5ZG5MUDNwUXVON3RFOW5PdUhSYWRMbTB0VmRwaWFuXzhTeHBIU2NOWUstd0pkbEEtMEZFMVUxY2I4UEpRUmtHTExUMW1CTS0tMlR3V0hIdnRmUWlkcHhMamlFeGRNczNMQVJZdEV4eDYxaEUtdVlRbnBvQ1VYVE00cEZSRFRvYjNVaUpsQUFYXzFGN1FVWC1JQ0oyR240ZjRNY1o4VlJVWnpBUlI0Q2NCaFRQSTlIbUlFRHVGQmkzS2xNTzJkU3ZkU0xyMmpockQ?oc=5",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "category": "tech",
-      "published_at": "2026-11-27T00:33:53+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "Banks"
       ],
       "summary_method": "rss_fallback"
     },
@@ -1583,6 +1626,57 @@
       "summary_method": "rss_fallback"
     },
     {
+      "id": "d3bbc17210ceadc9",
+      "title": "Software developers were considered the future victims of AI. Why was the sell-off almost entirely unaffected by them? - Oninvest",
+      "summary": "Software developers were considered the future victims of AI. Why was the sell-off almost entirely unaffected by them? Oninvest",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc1BVTWZVS1R1ZWRCUGdnMGFvT25oSFNqY3hVZlJVVFk2NVk1cTB1ZGhFb0VXV3dpdmNtbzh0Z2N6emc4Wm5vTE5WMGVhRi1QM2FqM2k0RmdIV3pwZ3Z4SVRjbXRyRE5laGhxQVFUb2puS213dFdnWHcwVWYxQmswZXZOYkVydFVBd2o4X09mX2k5MGRYTmxGb0lLVE45Qmp6blZUXzBXbGIxTFd6VGlGTnc3bjNOWWlRZ2l0aUtsUU5xTW11emNvQzQxdnpaUW1wd1Vpb0w5ZHV2VDBEU05HOHJB?oc=5",
+      "source": "Oninvest",
+      "category": "tech",
+      "published_at": "2026-11-26T12:15:54+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "Software",
+        "AI. Why",
+        "Oninvest Software",
+        "Oninvest"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "0ff77be5777ddd89",
+      "title": "Gartner warns cheaper AI tokens may not cut enterprise bills - TechGig",
+      "summary": "Gartner warns cheaper AI tokens may not cut enterprise bills TechGig",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWk51bXVQNEFwT3dhaTBOVW82dmJvY3VrcXREd3RjQ2E2Qndmdk42STRBTW5Tc1BFRlB1LTZURWZCWUdJWWh3T0hRRGtJUjdFSlIxSDVmU1N4YkFaOXdRZGJnSFRxYzhtTGRoZjlaU01xSE5BQTVTRkNsU1Fqa3l6UEROaHhNLXM0SWFEYmJVRXpmR2dwNklDb21mWXN0aXM?oc=5",
+      "source": "TechGig",
+      "category": "tech",
+      "published_at": "2026-11-27T23:44:49+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "Gartner",
+        "TechGig Gartner",
+        "TechGig"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "56026711c75f26b0",
+      "title": "South Asian coral reefs critically endangered, warns IUCN; 4 ecoregions in India",
+      "summary": "Powered by 18 years of ground data contributed heavily by scientists at the Zoological Survey of India (ZSI), a latest study has placed all 13 distinct coral reef ecoregions spanning over 8,000 square kilometres in South Asia as \"critically endangered\". The study by the International Union for Conservation of Nature (IUCN) reveals that rapidly rising marine heatwaves and recurring mass bleaching events over the next 50 years could push these ancient underwater ecosystems past a point of no return. Prior to this, no study of this scale has been carried out,\" said Dr Tamal Mondal, a Zoological Survey of India (ZSI) scientist and one of the authors of the paper titled 'Red List of Ecosystems assessment of South Asian coral reefs'. Explaining the importance of coral reefs to the ecosystem, Dr Mondal said that they are one of the oldest ecosystems in the world and are called “marine rainforests for their role in maintaining marine biodiversity.",
+      "url": "https://indianexpress.com/article/technology/science/south-asian-coral-reefs-critically-endangered-india-10948995",
+      "source": "Indian Express Science",
+      "category": "tech",
+      "published_at": "2026-11-03T12:32:37+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "South Asian",
+        "IUCN"
+      ],
+      "summary_method": "tfidf_extractive_full_article"
+    },
+    {
       "id": "c76fedc9596db579",
       "title": "Open-Source Licence Compliance And Software Copyright In India - Legal 500",
       "summary": "Open-Source Licence Compliance And Software Copyright In India Legal 500",
@@ -1596,44 +1690,6 @@
         "Open-Source Licence Compliance And",
         "Software Copyright In India",
         "Legal"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "700fe238a009e0f6",
-      "title": "The illusion of AI productivity in software development and what to measure instead - CIO",
-      "summary": "The illusion of AI productivity in software development and what to measure instead CIO",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLTZlVXRlRGpiWm1JQW5DUmVYa1R6ZDlZa05vdE9fRFFMT1dyTElkcWdBX2k2MmJwejFOS2tFRGQ4WXBzdW5rU2xPVEZuTzFqYUVJRXVkUlFldHBFM1RGSW1NOEZHd244UWZWNVV6VnlaRXdJX1ZQX085MnRjMmpEODJjblhhbk1HMERvYmhSSzhLaTNsbWduR0RJMENpR1RwYTliQ2tTMWlaM2NBM2NCQ2p6R1lqSElETF9WQjJKRzBNQQ?oc=5",
-      "source": "CIO",
-      "category": "tech",
-      "published_at": "2026-11-17T08:00:00+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "CIO The",
-        "CIO"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "77fd9ecbbdf6ba43",
-      "title": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War - The New York Times",
-      "summary": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORi1McEY4Z0s0WFpoM1JMenFlX1hiejdjbExuMkwyNlI4cWljR0V2V2pkcEV0NDRZYXM4Rzd2TFJjRnBJLW8tcWI5S0ZSX3lUcEpkaWs3X2J0MFpCd3BXZ2FZSm03WGV0WVlOdE8xSDhhR3R1Wk4ySGhaRkRPMk9mdm5XSV85QklC?oc=5",
-      "source": "The New York Times",
-      "category": "tech",
-      "published_at": "2026-11-27T18:01:19+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "Russia",
-        "Big Ambitions",
-        "A.I. Are Undercut",
-        "Constraints",
-        "War",
-        "The New York Times",
-        "War The New York",
-        "Times"
       ],
       "summary_method": "rss_fallback"
     },
@@ -1652,43 +1708,6 @@
         "Open Source MDM Software",
         "AIMultiple Top",
         "AIMultiple"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "4c8eaba3fa32de9d",
-      "title": "Anthropic shifts engineering promotion criteria as AI speeds software development - Traders Union",
-      "summary": "Anthropic shifts engineering promotion criteria as AI speeds software development Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYlk2X1M5RVQ3Q3lQLThvbXhZLVNfTktLbHVxbGctOTZlZnRnX0M2OXBCYmIxR1g3Rms5Y3VYVVRaWVg3ZHZCYkRpdnlmb01UcGJHckdiSnRYVnhmRGxqZ1F2anpXYUdERTdzMGl3b3duUG5UWGRiVk1DX3VmM1B0X2xtSURZTHBQS2FPMG43V0Z2Y0hHb1BIUQ?oc=5",
-      "source": "Traders Union",
-      "category": "tech",
-      "published_at": "2026-11-26T17:53:29+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "Anthropic",
-        "Traders Union Anthropic",
-        "Traders Union"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "320252b059a05ea6",
-      "title": "Reimagining Autonomous Software Development with Factory’s AI Agents - Wipro",
-      "summary": "Reimagining Autonomous Software Development with Factory’s AI Agents Wipro",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQejdUa3B1bjYxOWtEeHJGT3B4c2duaG9oVzVVWHdrazdHZ2xxOTBIcTlDTGs0YzZ3UF9Cb01wTVk5SzkxQlYzbmYxeVFIWThMa2x1eHQ2T0tBN004M2pyWXRTMkEwOVFUTzNvZzFWcV9LZzI3U3BHQmVMY1JYSk10SWV2VDdKNlhFcDRxeV93dlZ0QUNFNThNMmFmZjlpX3BXdm5iMmNOZUlkYy11QkdDSzZ3UVVlVXJv?oc=5",
-      "source": "Wipro",
-      "category": "tech",
-      "published_at": "2026-11-16T08:07:37+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "Reimagining Autonomous Software Development",
-        "Factory",
-        "AI Agents",
-        "Wipro Reimagining Autonomous Software",
-        "Development",
-        "AI Agents Wipro"
       ],
       "summary_method": "rss_fallback"
     },
@@ -1732,6 +1751,42 @@
       "summary_method": "rss_fallback"
     },
     {
+      "id": "bb569ba97d970480",
+      "title": "How AI changed the software development lifecycle in 2026 - People Matters - HR News",
+      "summary": "How AI changed the software development lifecycle in 2026 People Matters - HR News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM0ZvdlR1VkVHMldUdUZTZ2ZaT2VqSEJQSUtYa3FpUF9ReFpjdTdHdU9kdkk1eDJBMk43a0syM0RzZDRDNFVrNXgtLVd3VHBhNW1EVlYzVTVvNlJmekZpYkZ3TkhFVTRmS3M3VG1TTG1NbU82N0NtZkJ2QmNFdHIyWVo2YkMxUTR4emRrcXVaNUl5U2VZaWpVd3l3UWpONnRoOWl0QlRiVVBJblRUN1pmSlZVNzZEcF8ydEd6bnF3?oc=5",
+      "source": "People Matters - HR News",
+      "category": "tech",
+      "published_at": "2026-11-27T08:23:44+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "How AI",
+        "People Matters",
+        "HR News How AI",
+        "HR News"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
+      "id": "03ed6c7f7cfb4b53",
+      "title": "SAP cyberattack: new details emerge on GitHub and source code compromise - Beinsure",
+      "summary": "SAP cyberattack: new details emerge on GitHub and source code compromise Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVUFCYktxUEpPcVJrSHF2QTQxY0wyc0Zzek5CYjNXbGpPdE5zbnRWeXBDeVZLV0tKb1puODZCbDZQWGdGNTFqWnRjSXRXU1N5UHFZSGpPVS1Ud0tHeFpMSFBheXQ4aTZWVW9QdHRHbVF5RFhEcy1pdVFNLWYxMDM4ZC1XWkxmRExMRnl1YTB0U3ZHRmdQcVZncUJtMjlYOWs?oc=5",
+      "source": "Beinsure",
+      "category": "tech",
+      "published_at": "2026-11-28T12:04:50+00:00",
+      "importance": 6,
+      "personal_score": 6.0,
+      "entities": [
+        "SAP",
+        "GitHub",
+        "Beinsure SAP",
+        "Beinsure"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
       "id": "0f60e7887adf205c",
       "title": "Major Banks Back OSERA to Deliver Industry Wide Remediation Standards and Fixes to Secure Open Source Software - Linux Foundation",
       "summary": "Major Banks Back OSERA to Deliver Industry Wide Remediation Standards and Fixes to Secure Open Source Software Linux Foundation",
@@ -1754,22 +1809,19 @@
       "summary_method": "rss_fallback"
     },
     {
-      "id": "bb569ba97d970480",
-      "title": "How AI changed the software development lifecycle in 2026 - People Matters - HR News",
-      "summary": "How AI changed the software development lifecycle in 2026 People Matters - HR News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM0ZvdlR1VkVHMldUdUZTZ2ZaT2VqSEJQSUtYa3FpUF9ReFpjdTdHdU9kdkk1eDJBMk43a0syM0RzZDRDNFVrNXgtLVd3VHBhNW1EVlYzVTVvNlJmekZpYkZ3TkhFVTRmS3M3VG1TTG1NbU82N0NtZkJ2QmNFdHIyWVo2YkMxUTR4emRrcXVaNUl5U2VZaWpVd3l3UWpONnRoOWl0QlRiVVBJblRUN1pmSlZVNzZEcF8ydEd6bnF3?oc=5",
-      "source": "People Matters - HR News",
+      "id": "6a5b1e4a49e649b7",
+      "title": "1Password hacked: Customer names, email addresses exposed in data breach",
+      "summary": "They were able to download a \"limited amount of customer account information”, including names and email addresses of customers, which can be used for phishing attempts, 1Password warned. The compromised data also included account and user identifiers, public keys, tokens \"present in certain emailed links for invitations, provisioning and account recovery,\" and other \"non-secret account metadata.\" The data downloaded by the threat actor did not include vaults, items within vaults, keys used to protect customer vaults, account recovery keys, and 1Password apps and browser extensions, as per the company’s incident report. Urging customers to be aware of phishing attempts, the company said, \"1Password will never contact you to ask for your account password or Secret Key. Only enter them in the official 1Password app, or on our official website, and only when you've opened the app or typed the address yourself.\" Phishing attempts could be executed through \"unexpected emails, texts or calls that mention 1Password, invitations, or account recovery attempts,” it added.",
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/1password-hacked-customer-names-email-data-breach-10980497",
+      "source": "Indian Express Technology",
       "category": "tech",
-      "published_at": "2026-11-27T08:23:44+00:00",
+      "published_at": "2026-11-27T03:19:47+00:00",
       "importance": 6,
       "personal_score": 6.0,
       "entities": [
-        "How AI",
-        "People Matters",
-        "HR News How AI",
-        "HR News"
+        "Customer"
       ],
-      "summary_method": "rss_fallback"
+      "summary_method": "tfidf_extractive_full_article"
     },
     {
       "id": "8d0f4b93f8bbe64d",
@@ -1789,75 +1841,6 @@
         "Threats",
         "Linux Foundation Linux Foundation",
         "Threats Linux Foundation"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "fd6ae46236b220c3",
-      "title": "AI and Human Expertise: Redefining Software Development in 2026 - Nasscom",
-      "summary": "AI and Human Expertise: Redefining Software Development in 2026 Nasscom",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTVVVSUxOTDVrNUZVSFJualg4TDQyQzRQODJCRW03OHRiUm4tQ25QOEZ1eHRkQ25GMGlhcTJRdGhuOE82TTBoSUZkRkw1TlFyWGtPN0JqQzFjYmdqcWJlM2lkTUVHd2t6NGFFZzlwRHlVZHZhdFR1SGpyT3AxQmtkeGdUN01NM0NZcDJSSXYxOEVJVzhva0RYVWtlUlVpM0RtTjduQVp3?oc=5",
-      "source": "Nasscom",
-      "category": "tech",
-      "published_at": "2026-11-27T11:06:54+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "Human Expertise",
-        "Redefining Software Development",
-        "Nasscom AI",
-        "Nasscom"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "ab9239944d355997",
-      "title": "AI shifts software development beyond code generation in 2026 - TechGig",
-      "summary": "AI shifts software development beyond code generation in 2026 TechGig",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMDFBYVV1emYwclJRUnBhYUp3ZU9MaE1odUUtX05HRXZuRkNfaVQ3VUxMRzJhUWZIaXZRMU9DMTRBYlJaU2JwcE5YeGd5YWpLaVJfRXQtMlRGMG1ESlJET0VBcmxiRE1wcTlYaGtpQ1Y3RTJuQ3EwVUZWUDY1RVZzM3ZHWXpka3hTSTZUeGFrRUtYckY4VXd6ZU1xeElfSFpJ?oc=5",
-      "source": "TechGig",
-      "category": "tech",
-      "published_at": "2026-11-27T00:06:43+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "TechGig AI",
-        "TechGig"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "cdb43a79100f6c89",
-      "title": "The Architect Shift: Why AI Is Redefining Software Engineering - HackerNoon",
-      "summary": "The Architect Shift: Why AI Is Redefining Software Engineering HackerNoon",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTEw0akwwVWNMcXY3QVVia2RpM0dJZWc0SEEwTDFpS0dYLWZqZUlHeDhla1hCRnhFMUdVZVQ0a3U2MHJFcS1yek5iTmNwUnpyeU1NZGMxTVYwRDE2RHZid2tKejFzeUgyWXpTYmlOcHhrYWFzVlp3T2VrbThjZWQ1dVVQdHJEY1dNT0R5SQ?oc=5",
-      "source": "HackerNoon",
-      "category": "tech",
-      "published_at": "2026-11-25T05:06:24+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "The Architect Shift",
-        "Why AI Is Redefining",
-        "Software Engineering",
-        "HackerNoon The Architect Shift",
-        "Software Engineering HackerNoon"
-      ],
-      "summary_method": "rss_fallback"
-    },
-    {
-      "id": "52ce8db1ef9329c9",
-      "title": "AI is changing software engineering — and some developers miss the struggle - CNBC",
-      "summary": "AI is changing software engineering — and some developers miss the struggle CNBC",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xZ3daQTFBaFgtR0dYSEhMLWJpNEtpUXBkQndxTXl2R2RFQk0zTWVNeU5ScWtXR0FZRnBKUndzcWp0bkZWMWZtRFJNdUp3YkFIYkVheV9wYi1yM2JSbEFrQkN0djJqVjdXekxOVUE5NDl3bWdlNW16U3loNNIBgAFBVV95cUxQeUhOYUhHVmhIcjFia2pWb25hM3VYdWVTSDExSW85NEluYW5CbW53bVRUcXVKdXRTbXZ3NVU1VFhnSmZ0WHBIWXp6WEV1bk1EbkNvQnk2bE8wWUo4UFlvbXlfemo5RERQeVdMekNqeDkweEdfTE5FRWlEaTNfdFQ4Yw?oc=5",
-      "source": "CNBC",
-      "category": "tech",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "importance": 6,
-      "personal_score": 6.0,
-      "entities": [
-        "CNBC AI",
-        "CNBC"
       ],
       "summary_method": "rss_fallback"
     },
@@ -1997,24 +1980,23 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
-      "id": "e98b14be415ca28d",
-      "title": "MNRE Proposes Cybersecurity Framework to Strengthen Safety and Security of Green Electrolysers - Energetica India Magazine",
-      "summary": "MNRE Proposes Cybersecurity Framework to Strengthen Safety and Security of Green Electrolysers Energetica India Magazine",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaDk5d1lILTFJVUxSX2JReHE3UXp4NTNyYU5zX0xhOE1YeW5uM1llMjVjOXJxTVg1REx5LTE3SFpDRlJiUEFEUzhxVUlQcW9TSVBCSHM5M2tuRWI1WmZMLXpmV09uZGNLWW1rN1NXcXBINUJSc3hWeDQ1XzR2RVl4SVFxZHpXeHRtUmo3SjBVQVpZa0R1SDFxLTB5d1JGT3JrRWN6dVM2MUExMi1nbmt2ZkREa1hzRzY1bDVwTUdPS2ZLSDVWczU1WGxnV1E?oc=5",
-      "source": "Energetica India Magazine",
+      "id": "0c966421143b37bb",
+      "title": "SEALSQ Expands Quantum Highway Across the US, India & Europe to Strengthen Data Center Cybersecurity - The Fast Mode",
+      "summary": "SEALSQ Expands Quantum Highway Across the US, India & Europe to Strengthen Data Center Cybersecurity The Fast Mode",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMTY5VFVVUC0yVUtHZlZTcUdzTDNxRWJxS09Bb2d0ZVZ5VjRYMElWeElOTExvSGZ0UlNyZGpDVEN6WTFfc1JZTWJOTHMwSjJqcHEzQzBacld5TXotV3pTQnBhSFRIcGNUVnJYZ0JnLUM2dWVkRWZHTGMzLXFVMHVZUzV1VWVaQ2RjRnNIejJ6VUhvSVg4Y2tyQ2lNZUc2QUFnbHI4bU8zbkJBcFRxVmFUYWtReTVKYVNhd0c4eHRmdUVySXVBdUlHbU1fOWx0d3dkS1RTd1R2VlpGZGU5ODZ4MmlKY0xhVGs?oc=5",
+      "source": "The Fast Mode",
       "category": "tech",
-      "published_at": "2026-11-27T08:04:28+00:00",
-      "importance": 4,
-      "personal_score": 4.0,
+      "published_at": "2026-11-30T00:01:07+00:00",
+      "importance": 5,
+      "personal_score": 5.0,
       "entities": [
-        "MNRE Proposes Cybersecurity Framework",
-        "Strengthen Safety",
-        "Security",
-        "Green Electrolysers",
-        "Energetica India Magazine MNRE",
-        "Proposes Cybersecurity Framework",
-        "Green Electrolysers Energetica India",
-        "Magazine"
+        "SEALSQ Expands Quantum Highway",
+        "Across",
+        "Europe",
+        "Strengthen Data Center Cybersecurity",
+        "The Fast Mode SEALSQ",
+        "Expands Quantum Highway Across",
+        "The Fast Mode"
       ],
       "summary_method": "rss_fallback"
     },
@@ -2043,6 +2025,28 @@
       "summary_method": "tfidf_extractive_full_article"
     },
     {
+      "id": "e98b14be415ca28d",
+      "title": "MNRE Proposes Cybersecurity Framework to Strengthen Safety and Security of Green Electrolysers - Energetica India Magazine",
+      "summary": "MNRE Proposes Cybersecurity Framework to Strengthen Safety and Security of Green Electrolysers Energetica India Magazine",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaDk5d1lILTFJVUxSX2JReHE3UXp4NTNyYU5zX0xhOE1YeW5uM1llMjVjOXJxTVg1REx5LTE3SFpDRlJiUEFEUzhxVUlQcW9TSVBCSHM5M2tuRWI1WmZMLXpmV09uZGNLWW1rN1NXcXBINUJSc3hWeDQ1XzR2RVl4SVFxZHpXeHRtUmo3SjBVQVpZa0R1SDFxLTB5d1JGT3JrRWN6dVM2MUExMi1nbmt2ZkREa1hzRzY1bDVwTUdPS2ZLSDVWczU1WGxnV1E?oc=5",
+      "source": "Energetica India Magazine",
+      "category": "tech",
+      "published_at": "2026-11-27T08:04:28+00:00",
+      "importance": 4,
+      "personal_score": 4.0,
+      "entities": [
+        "MNRE Proposes Cybersecurity Framework",
+        "Strengthen Safety",
+        "Security",
+        "Green Electrolysers",
+        "Energetica India Magazine MNRE",
+        "Proposes Cybersecurity Framework",
+        "Green Electrolysers Energetica India",
+        "Magazine"
+      ],
+      "summary_method": "rss_fallback"
+    },
+    {
       "id": "00ee01449edec7e2",
       "title": "Keralam govt. issues order reconstituting endosulfan cell",
       "summary": "An order reconstituting the cell was issued in the wake of decisions taken during the talks held in Kasaragod on November 20 by Chief Minister V.D. The endosulfan survivors alleged that they had lost a platform to voice their grievances in the absence of the meetings of the cell. The delay in reconstituting the cell despite the United Democratic Front (UDF) government assuming power in May had caused a lot of concern. In June this year, the District Collector had written to the new UDF government urging it to reconstitute the cell.",
@@ -2057,19 +2061,6 @@
         "Chief Minister V.D. Satheesan",
         "Kasaragod"
       ],
-      "summary_method": "tfidf_extractive_full_article"
-    },
-    {
-      "id": "3afecefe2ce4340e",
-      "title": "India’s satellite supply chain ‘highly dependent on imports’, says space body",
-      "summary": "NEW DELHI India’s satellite supply chain is “highly dependent” on imports for critical components and the private sector’s contribution is limited to “structural assemblies” and “propulsion components” largely supplied by established public sector firms and vintage private firms, said a report by IN-SPACe, India’s regulatory-cum-promotional body for the private space sector. Orbital computing could let scientists rent ‘brainpower’ in space Orbital computing could let scientists rent ‘brainpower’ in space To bridge the gap between data being recorded by satellites and data being available to users on the ground, operators are pursuing a solution called in-orbit computing: the basic idea is to analyse some data onboard the satellite and only send back the most relevant information Orbital computing could let scientists rent ‘brainpower’ in space storyline 1 Science Minister Jitendra Singh earlier this week said that India’s space economy is currently valued at nearly $9 billion and is set to increase to $40-45 billion in less than a decade, with the private sector set to grow from a a few startups “to nearly 400-500 companies in just a few years”. Indian space companies sign largest-of-its-kind deal on satellite systems Indian space companies sign largest-of-its-kind deal on satellite systems Bellatrix Aerospace to supply in-space propulsion systems for GalaxEye’s 30 satellites Indian space companies sign largest-of-its-kind deal on satellite systems storyline 1 It then lists 53 Indian suppliers and 162 foreign suppliers of these products, with the latter including companies from the United States, Germany, Japan, France and the Netherlands. “India’s private sector has the potential to transition from being primarily a satellite assembler to a leading exporter of satellite systems and subsystems with the rapidly growing global demand for low-cost small satellites, advanced communication payloads, and high-resolution imaging systems,” the report concludes.",
-      "url": "https://www.thehindu.com/sci-tech/science/indias-satellite-supply-chain-highly-dependent-on-imports-says-space-body/article71743312.ece",
-      "source": "The Hindu Science",
-      "category": "tech",
-      "published_at": "2026-11-26T01:26:45+00:00",
-      "importance": 3,
-      "personal_score": 3.0,
-      "entities": [],
       "summary_method": "tfidf_extractive_full_article"
     }
   ]
